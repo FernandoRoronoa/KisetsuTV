@@ -878,7 +878,7 @@ function pintarTemporadas() {
       S.season = i; S.fmt.clear(); S.plat.clear(); S.genre = "";
       location.hash = slug(t.nombre);
       box.querySelectorAll(".season-tab").forEach((n, j) => n.setAttribute("aria-selected", j === i ? "true" : "false"));
-      pintarCabecera(); pintarFiltros(); render();
+      pintarCabecera(); pintarFiltros(); render(); sondearFechas();
       window.scrollTo({top: 0, behavior: "smooth"});
     });
     box.appendChild(b);
@@ -921,7 +921,7 @@ function irATemporada(i) {
   if (i !== S.season) {
     S.season = i; S.fmt.clear(); S.plat.clear(); S.genre = "";
     location.hash = slug(S.data.temporadas[i].nombre);
-    pintarTemporadas(); pintarCabecera(); pintarFiltros(); render();
+    pintarTemporadas(); pintarCabecera(); pintarFiltros(); render(); sondearFechas();
   }
   window.scrollTo({top: 0, behavior: "smooth"});
 }
@@ -933,7 +933,7 @@ $("#ir-actual").addEventListener("click", () => {
 window.addEventListener("hashchange", () => {
   const h = location.hash.replace("#", "");
   const i = S.data ? S.data.temporadas.findIndex(t => slug(t.nombre) === h) : -1;
-  if (i >= 0 && i !== S.season) { S.season = i; pintarTemporadas(); pintarCabecera(); pintarFiltros(); render(); }
+  if (i >= 0 && i !== S.season) { S.season = i; pintarTemporadas(); pintarCabecera(); pintarFiltros(); render(); sondearFechas(); }
 });
 
 /* ---------- arranque ---------- */
@@ -959,7 +959,8 @@ function haceCuanto(iso) {
 
 /* ---------- datos en vivo desde AniList ---------- */
 const API = "https://graphql.anilist.co";
-const TTL = 5 * 60 * 60 * 1000;            // 5 horas
+const TTL = 30 * 60 * 1000;                // catálogo completo: cada 30 min
+const TTL_FECHAS = 60 * 1000;              // fechas aún sin confirmar: cada minuto
 const CACHE = "kisetsu.cache.v1";
 const ES_SEASON = {WINTER:"Invierno", SPRING:"Primavera", SUMMER:"Verano", FALL:"Otoño"};
 
@@ -976,6 +977,12 @@ const CAMPOS = `id title{romaji english native} description(asHtml:false) format
   startDate{year month day} genres averageScore popularity countryOfOrigin source siteUrl
   coverImage{large color} trailer{id site} studios{edges{isMain node{name}}}
   nextAiringEpisode{airingAt episode} airingSchedule(notYetAired:true, perPage:1){nodes{airingAt episode}}
+  externalLinks{site url type language color}`;
+
+/* solo lo que cambia cuando se confirma una fecha: consulta mínima y barata */
+const CAMPOS_FECHA = `id status episodes duration startDate{year month day}
+  nextAiringEpisode{airingAt episode}
+  airingSchedule(notYetAired:true, perPage:1){nodes{airingAt episode}}
   externalLinks{site url type language color}`;
 
 async function consulta(temps, page, perPage) {
@@ -996,17 +1003,28 @@ function limpia(t) {
     .replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
 }
-function mapea(m) {
-  const eds = (m.studios && m.studios.edges) || [];
-  const streams = (m.externalLinks || [])
+function mapeaStreams(links) {
+  return (links || [])
     .filter(l => l.type === "STREAMING" && typeof l.url === "string" && l.url.startsWith("https://"))
     .map(l => ({site:l.site, url:l.url, color:l.color, lang:l.language}))
     .sort((a, b) => {
       const ia = ORDEN_PLAT.indexOf(a.site), ib = ORDEN_PLAT.indexOf(b.site);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.site.localeCompare(b.site);
     });
-  const info = (m.externalLinks || []).find(l => l.type === "INFO" && l.site === "Official Site" && typeof l.url === "string" && l.url.startsWith("https://"));
-  const prog = m.nextAiringEpisode || ((m.airingSchedule && m.airingSchedule.nodes && m.airingSchedule.nodes[0]) || null);
+}
+function mapeaOficial(links) {
+  const info = (links || []).find(l => l.type === "INFO" && l.site === "Official Site" && typeof l.url === "string" && l.url.startsWith("https://"));
+  return info ? info.url : null;
+}
+function mapeaProg(m) {
+  const p = m.nextAiringEpisode || ((m.airingSchedule && m.airingSchedule.nodes && m.airingSchedule.nodes[0]) || null);
+  return p ? {ts: p.airingAt, ep: p.episode} : null;
+}
+function mapea(m) {
+  const eds = (m.studios && m.studios.edges) || [];
+  const streams = mapeaStreams(m.externalLinks);
+  const info = mapeaOficial(m.externalLinks);
+  const prog = mapeaProg(m);
   const d = m.startDate || {};
   return {
     id: m.id,
@@ -1023,10 +1041,10 @@ function mapea(m) {
     productoras: eds.filter(e => !e.isMain).map(e => e.node.name).slice(0, 4),
     streams,
     siteUrl: m.siteUrl,
-    oficial: info ? info.url : null,
+    oficial: info,
     trailer: (m.trailer && m.trailer.site === "youtube" && m.trailer.id) ? "https://www.youtube.com/watch?v=" + m.trailer.id : null,
     color: m.coverImage && m.coverImage.color,
-    siguiente: prog ? {ts: prog.airingAt, ep: prog.episode} : null,
+    siguiente: prog,
     portada: (m.coverImage && m.coverImage.large) || null
   };
 }
@@ -1084,7 +1102,7 @@ function pintarTodo(mantenerTemporada) {
 function pintarSello(aviso) {
   const u = $("#upd"); u.innerHTML = "";
   u.appendChild(el("span", "pulse"));
-  u.append(document.createTextNode(aviso || ("Datos de hace " + haceCuanto(S.data.generado).replace(/^hace /, "") + " · se actualizan solos cada 5 h")));
+  u.append(document.createTextNode(aviso || ("Datos de hace " + haceCuanto(S.data.generado).replace(/^hace /, "") + " · fechas nuevas, cada minuto")));
 }
 
 let cargando = false;
@@ -1094,17 +1112,130 @@ async function refrescar(manual) {
   const btn = $("#recargar");
   if (btn) { btn.disabled = true; btn.textContent = "Actualizando…"; }
   try {
+    const previas = new Map();
+    (S.data ? S.data.temporadas : []).forEach(t => t.animes.forEach(a => previas.set(a.id, !!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d))));
     const datos = await descargar();
     S.data = datos; guardarCache(datos);
     pintarTodo(true);
-    if (manual) toast("Datos actualizados");
+    const nuevas = [];
+    datos.temporadas.forEach(t => t.animes.forEach(a => {
+      if (previas.get(a.id) === false && a.estreno && a.estreno.y && a.estreno.m && a.estreno.d) nuevas.push(a);
+    }));
+    if (nuevas.length === 1) toast("Fecha confirmada · " + titulo(nuevas[0]));
+    else if (nuevas.length > 1) toast(nuevas.length + " fechas de estreno confirmadas");
+    else if (manual) toast("Datos actualizados");
   } catch (e) {
     if (manual) toast("AniList no responde ahora mismo");
     if (S.data) pintarSello("Último intento falló · mostrando datos de hace " + haceCuanto(S.data.generado).replace(/^hace /, ""));
+    fallos++;
   } finally {
     cargando = false;
     if (btn) { btn.disabled = false; btn.textContent = "Actualizar ahora"; }
   }
+}
+
+/* ---------- sondeo de fechas: lo que falta por confirmar, cada minuto ---------- */
+/* AniList no ofrece avisos push, así que se pregunta solo por los títulos cuya
+   fecha u horario no está confirmado todavía: una petición pequeña por ciclo. */
+function pendientes() {
+  if (!S.data) return [];
+  const ahora = Date.now();
+  const grupos = [[], [], []];   // 0: temporada en pantalla · 1: temporada en curso y la siguiente · 2: resto
+  S.data.temporadas.forEach((t, i) => {
+    const g = i === S.season ? 0 : (i <= 1 ? 1 : 2);
+    t.animes.forEach(a => {
+      if (a.estado !== "NOT_YET_RELEASED" && a.estado !== "RELEASING") return;
+      const conFecha = !!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d);
+      const caduco = !!(a.siguiente && a.siguiente.ts * 1000 < ahora);
+      if (!conFecha) grupos[g].push([0, -(a.popularidad || 0), a.id]);
+      else if (!a.siguiente || caduco) grupos[g].push([1, -(a.popularidad || 0), a.id]);
+    });
+  });
+  const vistos = new Set(), orden = [];
+  grupos.forEach(g => {
+    g.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+    g.forEach(e => { if (!vistos.has(e[2])) { vistos.add(e[2]); orden.push(e[2]); } });
+  });
+  return orden;
+}
+
+let cursorPend = 0;
+function lotePendientes() {
+  const lista = pendientes();
+  if (!lista.length) return [];
+  const cabeza = lista.slice(0, 40);               // los más relevantes, en cada ciclo
+  const cola = lista.slice(40);
+  if (!cola.length) return cabeza;
+  if (cursorPend >= cola.length) cursorPend = 0;   // el resto rota para no dejar nada sin mirar
+  const extra = cola.slice(cursorPend, cursorPend + 10);
+  cursorPend += 10;
+  return cabeza.concat(extra);
+}
+
+async function consultaFechas(ids) {
+  const limpios = ids.map(Number).filter(n => Number.isFinite(n)).slice(0, 50);
+  const q = `query{Page(page:1, perPage:50){media(id_in:[${limpios.join(",")}], type:ANIME){${CAMPOS_FECHA}}}}`;
+  const r = await fetch(API, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/json"}, body:JSON.stringify({query:q})});
+  if (r.status === 429) { const e = new Error("límite de peticiones"); e.espera = 70000; throw e; }
+  if (!r.ok) throw new Error("AniList respondió " + r.status);
+  const j = await r.json();
+  if (!j.data || !j.data.Page) throw new Error((j.errors && j.errors[0] && j.errors[0].message) || "respuesta vacía de AniList");
+  return j.data.Page.media || [];
+}
+
+const firma = a => [a.estado, a.episodios, a.duracion, a.estreno && a.estreno.y, a.estreno && a.estreno.m,
+  a.estreno && a.estreno.d, a.siguiente && a.siguiente.ts, a.siguiente && a.siguiente.ep,
+  (a.streams || []).map(s => s.site).join("|")].join("/");
+
+let sondeando = false, ultimoSondeo = 0, pausaHasta = 0, fallos = 0, relojFechas = null;
+async function sondearFechas(forzar) {
+  const ahora = Date.now();
+  if (!S.data || cargando || sondeando) return;
+  if (!forzar && (ahora < pausaHasta || ahora - ultimoSondeo < 4000)) return;
+  const ids = lotePendientes();
+  if (!ids.length) return;
+  sondeando = true; ultimoSondeo = ahora;
+  try {
+    const medios = await consultaFechas(ids);
+    const porId = new Map(medios.map(m => [m.id, m]));
+    const cambiados = new Set(), estrenos = new Map();
+    S.data.temporadas.forEach(t => t.animes.forEach(a => {
+      const m = porId.get(a.id);
+      if (!m) return;
+      const antes = firma(a);
+      const teniaFecha = !!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d);
+      const d = m.startDate || {};
+      a.estreno = {y: d.year, m: d.month, d: d.day};
+      a.estado = m.status;
+      if (m.episodes != null) a.episodios = m.episodes;
+      if (m.duration != null) a.duracion = m.duration;
+      a.siguiente = mapeaProg(m);
+      a.streams = mapeaStreams(m.externalLinks);
+      const of = mapeaOficial(m.externalLinks); if (of) a.oficial = of;
+      if (firma(a) === antes) return;
+      cambiados.add(a.id);
+      if (!teniaFecha && a.estreno.y && a.estreno.m && a.estreno.d) estrenos.set(a.id, a);
+    }));
+    fallos = 0;
+    if (cambiados.size) {
+      guardarCache(S.data);
+      pintarCabecera(); pintarFiltros(); render(); pintarSello();
+      if (abierto && cambiados.has(abierto.id)) abrir(abierto);
+      const avisa = [...estrenos.values()];
+      if (avisa.length === 1) toast("Fecha confirmada · " + titulo(avisa[0]));
+      else if (avisa.length > 1) toast(avisa.length + " fechas de estreno confirmadas");
+    }
+  } catch (e) {
+    fallos++;
+    pausaHasta = Date.now() + (e && e.espera ? e.espera : Math.min(5, fallos) * 60000);
+  } finally {
+    sondeando = false;
+  }
+}
+
+function arrancarSondeo() {
+  if (relojFechas) clearInterval(relojFechas);
+  relojFechas = setInterval(() => { if (document.visibilityState === "visible") sondearFechas(); }, TTL_FECHAS);
 }
 
 (async function init() {
@@ -1142,13 +1273,17 @@ async function refrescar(manual) {
       pintarSello("Mostrando datos guardados · AniList no respondió");
     }
   }
-  // refresco automático cada 5 h con la pestaña abierta, y al volver a ella si ya caducó
+  // catálogo completo cada 30 min; fechas sin confirmar, cada minuto y al instante al volver
   setInterval(() => refrescar(false), TTL);
+  arrancarSondeo();
+  sondearFechas(true);
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState !== "visible") return;
     const c = leerCache();
     if (!c || (Date.now() - c.ts) > TTL) refrescar(false);
+    sondearFechas(true);
   });
+  window.addEventListener("online", () => { pausaHasta = 0; fallos = 0; sondearFechas(true); });
   const btn = $("#recargar");
   if (btn) btn.addEventListener("click", () => refrescar(true));
 })();
