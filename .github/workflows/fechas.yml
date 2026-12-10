@@ -1,0 +1,58 @@
+name: Fechas de estreno
+
+# Lee AniList y AnimeSchedule y publica fechas.json con los estrenos que AniList
+# todavía no confirma. La página lo lee y rellena solo los huecos.
+
+on:
+  schedule:
+    # Cada 10 minutos. GitHub no admite menos de 5 y suele retrasarse entre 3 y 10
+    # minutos, así que bajar de aquí no gana nada. Minutos descentrados a propósito:
+    # la hora en punto es cuando más cola hay.
+    - cron: "7,17,27,37,47,57 * * * *"
+    # Dos veces al mes fuerza un commit aunque no cambie nada: GitHub desactiva los
+    # workflows programados tras 60 días sin actividad en el repositorio, y en silencio.
+    - cron: "23 5 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fechas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generar fechas.json
+        env:
+          # Opcional. Sin él se usa el endpoint público de AnimeSchedule, que tiene un
+          # límite más estricto. Para crearlo: animeschedule.net → ajustes → API.
+          ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
+        run: node scripts/fechas.mjs
+
+      - name: Publicar si han cambiado las fechas
+        env:
+          FORZADO: ${{ github.event.schedule == '23 5 1,15 * *' || github.event_name == 'workflow_dispatch' }}
+        run: |
+          set -euo pipefail
+          nuevo=$(jq -Sc '.fechas' fechas.json)
+          viejo=$(git show HEAD:fechas.json 2>/dev/null | jq -Sc '.fechas' 2>/dev/null || echo "sin-version-previa")
+          if [ "$nuevo" = "$viejo" ] && [ "$FORZADO" != "true" ]; then
+            echo "Las fechas no han cambiado; no se comete nada."
+            git checkout -- fechas.json 2>/dev/null || true
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fechas.json
+          git commit -m "Fechas de estreno actualizadas"
+          git push

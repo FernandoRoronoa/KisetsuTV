@@ -1,0 +1,39 @@
+{
+ "generado": "2026-12-10T23:42:48.824Z",
+ "fuente": "AnimeSchedule",
+ "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
+ "fechas": {
+  "196333": {
+   "y": 2027,
+   "m": 1,
+   "d": 9,
+   "ts": 1799505900,
+   "ruta": "hirayasumi",
+   "titulo": "Hirayasumi"
+  },
+  "209661": {
+   "y": 2027,
+   "m": 1,
+   "d": 4,
+   "ts": 1799020800,
+   "ruta": "zatsuyou-fuyo-jutsushi-ga-jibun-no-saikyou-ni-kizuku-made",
+   "titulo": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made"
+  },
+  "216624": {
+   "y": 2027,
+   "m": 1,
+   "d": 7,
+   "ts": 1799250300,
+   "ruta": "sss-class-revival-hunter",
+   "titulo": "SSS-Class Revival Hunter"
+  },
+  "217070": {
+   "y": 2027,
+   "m": 1,
+   "d": 10,
+   "ts": 1799592300,
+   "ruta": "futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2",
+   "titulo": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2"
+  }
+ }
+}

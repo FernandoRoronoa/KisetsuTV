@@ -1,0 +1,158 @@
+#!/usr/bin/env node
+/**
+ * Genera fechas.json: estrenos que AniList todavía no confirma y AnimeSchedule sí.
+ *
+ * AniList manda siempre. Aquí solo se recogen los huecos: títulos cuya fecha o cuya
+ * hora de emisión AniList aún no publica. Si AniList ya tiene fecha y AnimeSchedule
+ * dice otra, se descarta: no inventamos discrepancias.
+ *
+ * Detalle importante del formato de AnimeSchedule:
+ *   premier  → la FECHA del estreno, en UTC, con la hora a cero.
+ *   jpnTime  → la HORA japonesa de emisión (en UTC); su fecha no significa nada.
+ * El instante real es fecha(premier) + hora(jpnTime). Sin esto, todo el anime de
+ * madrugada japonesa se iría un día atrás, que es casi todo el anime.
+ */
+
+const API_AL = "https://graphql.anilist.co";
+const API_AS = "https://animeschedule.net/api/v3/anime";
+const TOKEN = (process.env.ANIMESCHEDULE_TOKEN || "").trim();
+const SALIDA = process.env.SALIDA || "fechas.json";
+const TEMPORADAS_ENRIQUECIDAS = Number(process.env.TEMPORADAS || 4);   // las lejanas aún no tienen fechas
+const ORDEN = ["WINTER", "SPRING", "SUMMER", "FALL"];
+const LENTO = 1200;                                                     // ms entre peticiones a AnimeSchedule
+
+const espera = ms => new Promise(r => setTimeout(r, ms));
+const norm = s => (s || "").toLowerCase().normalize("NFKD")
+  .replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "");
+
+function temporadasObjetivo(n) {
+  const hoy = new Date(); let y = hoy.getUTCFullYear(); const m = hoy.getUTCMonth() + 1; let i;
+  if (m === 12) { i = 0; y++; } else if (m <= 2) i = 0; else if (m <= 5) i = 1; else if (m <= 8) i = 2; else i = 3;
+  const out = [];
+  for (let k = 0; k < n; k++) { const j = i + k; out.push({season: ORDEN[j % 4], year: y + Math.floor(j / 4)}); }
+  return out;
+}
+
+const CAMPOS = `id title{romaji english native} synonyms status startDate{year month day}
+  nextAiringEpisode{airingAt episode} airingSchedule(perPage:1){nodes{airingAt episode}}`;
+
+async function anilist(temps, page, perPage) {
+  const q = "query{" + temps.map((t, i) =>
+    `s${i}: Page(page:${page}, perPage:${perPage}){media(season:${t.season}, seasonYear:${t.year}, type:ANIME, sort:POPULARITY_DESC, isAdult:false){${CAMPOS}}}`
+  ).join(" ") + "}";
+  const r = await fetch(API_AL, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/json"}, body:JSON.stringify({query:q})});
+  if (!r.ok) throw new Error("AniList respondió " + r.status);
+  const j = await r.json();
+  if (!j.data) throw new Error((j.errors && j.errors[0] && j.errors[0].message) || "AniList devolvió una respuesta vacía");
+  return j.data;
+}
+
+async function animeschedule(slug) {
+  const salida = [];
+  let page = 1, total = 1;
+  while (salida.length < total && page <= 8) {
+    const url = `${API_AS}?seasons=${slug}&page=${page}`;
+    const cab = {"Accept": "application/json"};
+    if (TOKEN) cab.Authorization = "Bearer " + TOKEN;
+    let r = await fetch(url, {headers: cab});
+    if ((r.status === 401 || r.status === 403) && TOKEN) r = await fetch(url, {headers:{"Accept":"application/json"}});
+    if (r.status === 429) { await espera(20000); continue; }
+    if (!r.ok) throw new Error(`AnimeSchedule respondió ${r.status} en ${slug} p${page}`);
+    const j = await r.json();
+    total = j.totalAmount || 0;
+    const lote = j.anime || [];
+    if (!lote.length) break;
+    salida.push(...lote);
+    page++;
+    await espera(LENTO);
+  }
+  return salida;
+}
+
+/** Instante real del estreno a partir de premier (fecha UTC) + jpnTime (hora japonesa). */
+function instante(a) {
+  const p = a.premier || "";
+  if (!p || p.startsWith("0001")) return null;
+  const hora = (a.jpnTime && a.jpnTime.length >= 19) ? a.jpnTime.slice(11, 19) : "00:00:00";
+  const ms = Date.parse(p.slice(0, 10) + "T" + hora + "Z");
+  return Number.isFinite(ms) ? Math.floor(ms / 1000) : null;
+}
+/** Fecha japonesa (JST = UTC+9) de ese instante: la que usa AniList y la que espera la página. */
+function fechaJaponesa(ts) {
+  const d = new Date(ts * 1000 + 9 * 3600 * 1000);
+  return {y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate()};
+}
+
+export async function main() {
+  const temps = temporadasObjetivo(8);
+  const [a, b, c] = await Promise.all([
+    anilist(temps.slice(0, 4), 1, 50),
+    anilist(temps.slice(4, 8), 1, 50),
+    anilist(temps.slice(0, 3), 6, 10)
+  ]);
+
+  const porTemporada = temps.map((t, i) => {
+    const base = (i < 4 ? a["s" + i] : b["s" + (i - 4)]) || {};
+    const extra = (i < 3 ? c["s" + i] : {}) || {};
+    const vistos = new Set();
+    const animes = [].concat(base.media || [], extra.media || []).filter(m => !vistos.has(m.id) && vistos.add(m.id));
+    return {...t, slug: t.season.toLowerCase() + "-" + t.year, animes};
+  });
+
+  const fechas = {};
+  let consultadas = 0, parejas = 0, descartadas = 0;
+
+  for (const t of porTemporada.slice(0, TEMPORADAS_ENRIQUECIDAS)) {
+    const faltan = t.animes.filter(m => {
+      const d = m.startDate || {};
+      const conFecha = !!(d.year && d.month && d.day);
+      const prog = m.nextAiringEpisode || (m.airingSchedule && m.airingSchedule.nodes && m.airingSchedule.nodes[0]);
+      return (m.status === "NOT_YET_RELEASED" || m.status === "RELEASING") && (!conFecha || !prog);
+    });
+    if (!faltan.length) { console.log(`· ${t.slug}: AniList ya lo tiene todo`); continue; }
+
+    let lista;
+    try { lista = await animeschedule(t.slug); consultadas++; }
+    catch (e) { console.log(`· ${t.slug}: ${e.message} — se omite`); continue; }
+
+    const idx = new Map();
+    for (const x of lista) {
+      const claves = [x.title, x.preferredTitle, x.names && x.names.native, ...(((x.names || {}).synonyms) || [])];
+      for (const k of claves.filter(Boolean)) { const n = norm(k); if (n && !idx.has(n)) idx.set(n, x); }
+    }
+
+    for (const m of faltan) {
+      const claves = [m.title.romaji, m.title.english, m.title.native, ...(m.synonyms || [])].filter(Boolean);
+      const x = claves.map(k => idx.get(norm(k))).find(Boolean);
+      if (!x) continue;
+      const ts = instante(x);
+      if (!ts) continue;
+      parejas++;
+      const f = fechaJaponesa(ts);
+      const d = m.startDate || {};
+      if (d.year && d.month && d.day) {
+        // AniList ya tiene fecha: solo aportamos la hora, y únicamente si coinciden en el día
+        if (d.year !== f.y || d.month !== f.m || d.day !== f.d) { descartadas++; continue; }
+      } else if (d.year && d.month && (d.year !== f.y || d.month !== f.m)) {
+        descartadas++; continue;                       // ni siquiera coincide el mes: no nos fiamos
+      }
+      fechas[String(m.id)] = {y: f.y, m: f.m, d: f.d, ts, ruta: x.route, titulo: x.title};
+      console.log(`  + ${m.title.romaji.slice(0, 44)} → ${f.y}-${String(f.m).padStart(2,"0")}-${String(f.d).padStart(2,"0")} (${x.route})`);
+    }
+  }
+
+  const salida = {
+    generado: new Date().toISOString(),
+    fuente: "AnimeSchedule",
+    nota: "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
+    fechas
+  };
+  const { writeFile } = await import("node:fs/promises");
+  await writeFile(SALIDA, JSON.stringify(salida, null, 1) + "\n");
+  console.log(`\n${Object.keys(fechas).length} fechas escritas en ${SALIDA} · temporadas consultadas: ${consultadas} · parejas: ${parejas} · descartadas por discrepancia: ${descartadas}`);
+  return salida;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  main().catch(e => { console.error("Falló:", e.message); process.exit(1); });
+}

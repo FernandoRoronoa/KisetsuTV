@@ -357,7 +357,7 @@ footer a{color:var(--text)}
 
   <footer>
     <span class="upd" id="upd"></span>
-    <span>Datos en vivo de <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>, en inglés tal y como los publica su API. <button class="relink" id="recargar" type="button">Actualizar ahora</button></span>
+    <span>Datos en vivo de <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>, en inglés tal y como los publica su API, y fechas de estreno de <a href="https://animeschedule.net" target="_blank" rel="noopener">AnimeSchedule</a>. <button class="relink" id="recargar" type="button">Actualizar ahora</button></span>
   </footer>
 </main>
 
@@ -1091,6 +1091,7 @@ function guardarCache(datos) {
 }
 
 function pintarTodo(mantenerTemporada) {
+  aplicarExtra();
   const antes = mantenerTemporada && S.data.temporadas[S.season] ? S.data.temporadas[S.season].clave : null;
   if (antes) {
     const i = S.data.temporadas.findIndex(t => t.clave === antes);
@@ -1134,6 +1135,47 @@ async function refrescar(manual) {
   }
 }
 
+/* ---------- segunda fuente: fechas.json que publica la GitHub Action ---------- */
+/* AniList manda siempre. Esto solo rellena huecos, y en cuanto AniList confirma su
+   fecha, la suya gana. Si el archivo no existe o falla, la página sigue igual. */
+const FUENTE_EXTRA = "fechas.json";   // misma carpeta que este archivo; si lo sirves
+                                      // desde otro sitio, pon aquí la URL completa
+                                      // (https://usuario.github.io/repo/fechas.json)
+const TTL_EXTRA = 5 * 60 * 1000;
+let EXTRA = null;
+
+async function leerExtra() {
+  try {
+    const r = await fetch(FUENTE_EXTRA + "?v=" + Math.floor(Date.now() / 60000),
+      {cache: "no-store", signal: AbortSignal.timeout(4000)});
+    if (!r.ok) return false;
+    const j = await r.json();
+    if (!j || typeof j.fechas !== "object" || !j.fechas) return false;
+    EXTRA = j.fechas;
+    return true;
+  } catch (e) { return false; }
+}
+
+function aplicarExtraA(a) {
+  const e = EXTRA && EXTRA[String(a.id)];
+  if (!e) return false;
+  let cambio = false;
+  if (!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d) && e.y && e.m && e.d) {
+    a.estreno = {y: e.y, m: e.m, d: e.d}; cambio = true;
+  }
+  if (!a.siguiente && e.ts && e.ts * 1000 > Date.now()) {
+    a.siguiente = {ts: e.ts, ep: 1}; cambio = true;
+  }
+  if (cambio) a.extra = true;        // provisional: se sigue preguntando a AniList
+  return cambio;
+}
+
+function aplicarExtra() {
+  let n = 0;
+  if (EXTRA && S.data) S.data.temporadas.forEach(t => t.animes.forEach(a => { if (aplicarExtraA(a)) n++; }));
+  return n;
+}
+
 /* ---------- sondeo de fechas: lo que falta por confirmar, cada minuto ---------- */
 /* AniList no ofrece avisos push, así que se pregunta solo por los títulos cuya
    fecha u horario no está confirmado todavía: una petición pequeña por ciclo. */
@@ -1147,7 +1189,7 @@ function pendientes() {
       if (a.estado !== "NOT_YET_RELEASED" && a.estado !== "RELEASING") return;
       const conFecha = !!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d);
       const caduco = !!(a.siguiente && a.siguiente.ts * 1000 < ahora);
-      if (!conFecha) grupos[g].push([0, -(a.popularidad || 0), a.id]);
+      if (!conFecha || a.extra) grupos[g].push([0, -(a.popularidad || 0), a.id]);
       else if (!a.siguiente || caduco) grupos[g].push([1, -(a.popularidad || 0), a.id]);
     });
   });
@@ -1212,6 +1254,7 @@ async function sondearFechas(forzar) {
       a.siguiente = mapeaProg(m);
       a.streams = mapeaStreams(m.externalLinks);
       const of = mapeaOficial(m.externalLinks); if (of) a.oficial = of;
+      a.extra = false; aplicarExtraA(a);      // lo de AniList manda; el relleno vuelve solo si sigue faltando
       if (firma(a) === antes) return;
       cambiados.add(a.id);
       if (!teniaFecha && a.estreno.y && a.estreno.m && a.estreno.d) estrenos.set(a.id, a);
@@ -1240,6 +1283,7 @@ function arrancarSondeo() {
 
 (async function init() {
   esqueleto();
+  await leerExtra();
   const cache = leerCache();
   if (cache) {
     S.data = cache.datos;
@@ -1284,6 +1328,13 @@ function arrancarSondeo() {
     sondearFechas(true);
   });
   window.addEventListener("online", () => { pausaHasta = 0; fallos = 0; sondearFechas(true); });
+  // el archivo de la Action se regenera cada 10 min: se relee cada 5
+  const repasarExtra = async () => {
+    if (!await leerExtra()) return;
+    if (aplicarExtra()) { guardarCache(S.data); pintarCabecera(); pintarFiltros(); render(); }
+  };
+  setInterval(() => { if (document.visibilityState === "visible") repasarExtra(); }, TTL_EXTRA);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") repasarExtra(); });
   const btn = $("#recargar");
   if (btn) btn.addEventListener("click", () => refrescar(true));
 })();
