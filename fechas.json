@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T23:53:01.260Z",
+ "generado": "2026-12-11T12:22:53.078Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
@@ -26,14 +26,6 @@
    "ts": 1799250300,
    "ruta": "sss-class-revival-hunter",
    "titulo": "SSS-Class Revival Hunter"
-  },
-  "217070": {
-   "y": 2027,
-   "m": 1,
-   "d": 10,
-   "ts": 1799592300,
-   "ruta": "futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2",
-   "titulo": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2"
   }
  }
 }
