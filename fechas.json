@@ -1,8 +1,16 @@
 {
- "generado": "2026-12-11T12:22:53.078Z",
+ "generado": "2026-12-12T21:58:11.254Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
+  "185697": {
+   "y": 2027,
+   "m": 1,
+   "d": 10,
+   "ts": 1799512200,
+   "ruta": "arcanadea",
+   "titulo": "Arcanadea"
+  },
   "196333": {
    "y": 2027,
    "m": 1,
@@ -18,6 +26,14 @@
    "ts": 1799020800,
    "ruta": "zatsuyou-fuyo-jutsushi-ga-jibun-no-saikyou-ni-kizuku-made",
    "titulo": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made"
+  },
+  "209980": {
+   "y": 2027,
+   "m": 1,
+   "d": 12,
+   "ts": 1799681400,
+   "ruta": "isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-2nd-season",
+   "titulo": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season"
   },
   "216624": {
    "y": 2027,
