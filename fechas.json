@@ -1,16 +1,8 @@
 {
- "generado": "2026-12-13T09:34:09.616Z",
+ "generado": "2026-12-14T01:18:30.914Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
-  "185697": {
-   "y": 2027,
-   "m": 1,
-   "d": 10,
-   "ts": 1799512200,
-   "ruta": "arcanadea",
-   "titulo": "Arcanadea"
-  },
   "196333": {
    "y": 2027,
    "m": 1,
@@ -18,6 +10,22 @@
    "ts": 1799505900,
    "ruta": "hirayasumi",
    "titulo": "Hirayasumi"
+  },
+  "199590": {
+   "y": 2027,
+   "m": 1,
+   "d": 5,
+   "ts": 1799157600,
+   "ruta": "matsurika-kanriden",
+   "titulo": "Matsurika Kanriden"
+  },
+  "200578": {
+   "y": 2027,
+   "m": 1,
+   "d": 7,
+   "ts": 1799325000,
+   "ruta": "isshiki-san-wa-koi-wo-shiritai",
+   "titulo": "Isshiki-san wa Koi wo Shiritai."
   },
   "209661": {
    "y": 2027,
