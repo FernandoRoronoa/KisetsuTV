@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T03:41:20.490Z",
+ "generado": "2026-12-16T17:01:10.371Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -133,7 +133,7 @@
   },
   "159042": {
    "ruta": "tensei-shitara-ken-deshita-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790780400,
     "conHora": true
@@ -224,6 +224,11 @@
    "jpn": {
     "ts": 1799847000,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799798400,
+    "conHora": false
    },
    "episodios": 12
   },
@@ -342,7 +347,7 @@
   },
   "176314": {
    "ruta": "tensei-shitara-ken-deshita-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790780400,
     "conHora": true
@@ -398,6 +403,11 @@
    "jpn": {
     "ts": 1799506800,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799452800,
+    "conHora": false
    }
   },
   "178083": {
@@ -1018,6 +1028,11 @@
    "jpn": {
     "ts": 1799568000,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799539200,
+    "conHora": false
    }
   },
   "190569": {
@@ -1414,6 +1429,10 @@
   "197620": {
    "ruta": "sekiro-no-defeat",
    "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799366400,
+    "conHora": true
+   },
    "episodios": 8
   },
   "197715": {
@@ -1824,6 +1843,11 @@
    "jpn": {
     "ts": 1799847000,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799798400,
+    "conHora": false
    },
    "episodios": 12
   },
@@ -2400,6 +2424,11 @@
    "jpn": {
     "ts": 1799418600,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799366400,
+    "conHora": false
    }
   },
   "209219": {
@@ -2863,13 +2892,26 @@
    "episodios": 12,
    "duracion": 23
   },
+  "213020": {
+   "ruta": "juuheisou-gata-joshikousei",
+   "estado": "Upcoming"
+  },
   "213052": {
    "ruta": "dengeki-daisy",
    "estado": "Upcoming",
    "jpn": {
     "ts": 1799505000,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799452800,
+    "conHora": false
    }
+  },
+  "213106": {
+   "ruta": "saikyou-mahoushi-no-inton-keikaku",
+   "estado": "Upcoming"
   },
   "213360": {
    "ruta": "akane-banashi-2nd-season",
@@ -2908,6 +2950,11 @@
    "jpn": {
     "ts": 1799073000,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799020800,
+    "conHora": false
    }
   },
   "213655": {
@@ -3008,6 +3055,14 @@
   "214484": {
    "ruta": "senren-banka",
    "estado": "Upcoming"
+  },
+  "214725": {
+   "ruta": "digimon-ao-no-akashi",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1806796800,
+    "conHora": true
+   }
   },
   "215791": {
    "ruta": "maiden-blood",
