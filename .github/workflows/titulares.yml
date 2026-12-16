@@ -1,0 +1,55 @@
+name: Titulares de prensa
+
+# Busca noticias de cada serie en el RSS de Google Noticias y publica titulares.json.
+# Va por su cuenta y a ritmo lento: una consulta por título, con pausa entre ellas.
+
+on:
+  schedule:
+    # Cuatro veces al día. Las noticias no cambian por minutos y cada ejecución
+    # hace decenas de peticiones, así que no tiene sentido apretar más.
+    - cron: "41 2,8,14,20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: titulares
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generar titulares.json
+        env:
+          NEWS_LOCALE: es-419      # idioma de las noticias
+          NEWS_COUNTRY: MX         # país de la edición
+          NEWS_POR_TEMPORADA: "40"
+          NEWS_TEMPORADAS: "2"
+        run: node scripts/titulares.mjs
+
+      - name: Publicar si han cambiado los titulares
+        env:
+          FORZADO: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          set -euo pipefail
+          nuevo=$(jq -Sc '.anime' titulares.json)
+          viejo=$(git show HEAD:titulares.json 2>/dev/null | jq -Sc '.anime' 2>/dev/null || echo "sin-version-previa")
+          if [ "$nuevo" = "$viejo" ] && [ "$FORZADO" != "true" ]; then
+            echo "Sin titulares nuevos; no se comete nada."
+            git checkout -- titulares.json 2>/dev/null || true
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add titulares.json
+          git commit -m "Titulares actualizados"
+          git push

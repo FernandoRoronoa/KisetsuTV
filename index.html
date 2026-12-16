@@ -287,6 +287,69 @@ dl.facts dd{margin:0}
 .cd .u b{display:block;font-family:var(--display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
 .cd .u i{font-style:normal;color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em}
 
+/* ---------- pestañas de la ficha ---------- */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:2px 0 16px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:0;background:none;color:var(--muted);font:inherit;font-size:13px;font-weight:700;
+  padding:9px 13px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;
+  transition:color .18s,border-color .18s}
+.tab:hover{color:var(--text)}
+.tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--shu)}
+.panel{min-height:120px}
+.cargando{color:var(--muted);font-size:13px;padding:14px 0}
+.vacio{color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:10px;padding:16px;text-align:center}
+
+/* horarios */
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:12px}
+.sc{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sc.hoy{border-color:var(--shu)}
+.sc h5{margin:0;padding:11px 14px 9px;text-align:center;background:#0d0c1259;border-bottom:1px solid var(--line);
+  font-size:14.5px;font-weight:700;font-variant-numeric:tabular-nums}
+.sc h5 small{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:.02em}
+.sc-b{padding:11px 14px 13px;display:flex;flex-direction:column;gap:7px}
+.sc-k{font-size:13.5px;font-weight:700}
+.sc-k.sub{color:var(--soon)} .sc-k.dub{color:var(--amber)} .sc-k.jpn{color:var(--live)}
+.sc-m{color:var(--muted);font-size:12px}
+.sc-m b{color:var(--text);font-weight:700}
+.langs{display:flex;gap:4px;flex-wrap:wrap;margin-top:1px}
+.lang{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:2px 6px;border-radius:4px;
+  background:#0d0c12;border:1px solid var(--line);color:var(--muted)}
+.lang.ja{color:var(--live);border-color:#48d6a04d}
+.lang.si{color:var(--text);border-color:#ffffff2b}
+.eps-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(166px,1fr));gap:6px;margin-top:16px}
+.ep-i{display:flex;justify-content:space-between;gap:10px;align-items:baseline;background:var(--panel-2);
+  border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:12.5px;font-variant-numeric:tabular-nums}
+.ep-i i{font-style:normal;color:var(--muted)}
+.ep-i.pasado{opacity:.5}
+.ep-i.sig{border-color:var(--shu)}
+
+/* vídeos */
+.vid{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0d0c12;border:1px solid var(--line)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.eps-v{display:grid;grid-template-columns:repeat(auto-fill,minmax(166px,1fr));gap:11px;margin-top:16px}
+.eps-v a{text-decoration:none;color:var(--text);font-size:12px;line-height:1.32;display:block}
+.eps-v img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px;display:block;background:#0d0c12;margin-bottom:6px;
+  transition:transform .25s}
+.eps-v a:hover img{transform:scale(1.03)}
+
+/* visuales */
+.vis{display:flex;flex-direction:column;gap:16px}
+.vis img.banner,.vis img.poster-g{width:100%;border-radius:12px;display:block;background:#0d0c12}
+.vis img.poster-g{max-width:260px}
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:11px}
+.chars figure{margin:0}
+.chars img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:#0d0c12;display:block}
+.chars figcaption{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.3}
+.chars figcaption b{color:var(--text);font-weight:700;display:block}
+
+/* titulares */
+.news{display:flex;flex-direction:column;gap:8px}
+.news a{display:block;text-decoration:none;background:var(--panel-2);border:1px solid var(--line);
+  border-left:3px solid var(--shu);border-radius:10px;padding:10px 13px;transition:transform .18s,background .2s}
+.news a:hover{transform:translateX(3px);background:#2f2b3b}
+.news .nt{color:var(--text);font-size:13.5px;font-weight:700;line-height:1.35}
+.news .nm{color:var(--muted);font-size:11.5px;margin-top:4px}
+
 /* ---------- pie ---------- */
 footer{border-top:1px solid var(--line);margin-top:46px;padding:22px 0 0;color:var(--muted);font-size:12.5px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--text)}
@@ -401,6 +464,8 @@ const saveFavs = () => { try { localStorage.setItem("anitemp.favs", JSON.stringi
 
 /* ---------- utilidades ---------- */
 const fechaLarga = d => (d && d.y && d.m) ? `${d.d ? d.d + " de " : ""}${MES[d.m - 1]} de ${d.y}` : null;
+const fechaJap = ts => { const d = new Date(ts * 1000 + 9 * 3600 * 1000);
+  return {y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate()}; };
 const fechaCorta = d => (d && d.m && d.d) ? `${d.d} ${MES[d.m - 1].slice(0, 3)}` : (d && d.y ? String(d.y) : null);
 
 function cuando(a) {
@@ -659,7 +724,317 @@ function calendario(arr, out) {
 
 /* ---------- ficha ---------- */
 let abierto = null;
+const PESTANAS = [["info","Info"], ["horarios","Horarios"], ["videos","Vídeos"],
+  ["streams","Streams"], ["visuales","Visuales"], ["titulares","Titulares"]];
+let pestana = "info";
+
+/* detalle de un solo anime, pedido a AniList la primera vez que hace falta */
+const FICHAS = new Map();
+function fichaAniList(id) {
+  if (FICHAS.has(id)) return FICHAS.get(id);
+  const q = `query($id:Int){Media(id:$id,type:ANIME){
+    bannerImage coverImage{extraLarge} trailer{id site}
+    streamingEpisodes{title thumbnail url site}
+    airingSchedule(perPage:50){nodes{episode airingAt}}
+    characters(sort:[ROLE,RELEVANCE], perPage:12){edges{role node{name{full native} image{large}}}}
+  }}`;
+  const prom = fetch(API, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/json"},
+      body: JSON.stringify({query:q, variables:{id}})})
+    .then(r => r.ok ? r.json() : null)
+    .then(j => (j && j.data && j.data.Media) || null)
+    .catch(() => null)
+    .then(d => { if (!d) FICHAS.delete(id); return d; });
+  FICHAS.set(id, prom);
+  return prom;
+}
+
+/* pinta cuando llega el detalle, y solo si el panel sigue en pantalla */
+function conFicha(a, nodo, pinta) {
+  const c = el("div", "cargando", "Cargando de AniList…");
+  nodo.appendChild(c);
+  fichaAniList(a.id).then(d => {
+    if (!abierto || abierto.id !== a.id || !nodo.isConnected) return;
+    c.remove();
+    try { pinta(d); } catch (e) { nodo.appendChild(el("div", "vacio", "No se pudo mostrar esta sección.")); }
+  });
+}
+
+const vacio = txt => el("div", "vacio", txt);
+
+/* ---- panel: Info ---- */
+function panelInfo(a) {
+  const n = el("div");
+  const hay = a.sinopsis && a.sinopsis.length > 2;
+  const syn = el("p", "syn" + (hay ? "" : " empty-txt"), hay ? a.sinopsis : "AniList todavía no publica sinopsis de esta serie.");
+  n.appendChild(syn);
+  if (hay) {
+    const esTexto = TRAD_ES[String(a.id)] || null;
+    const bt = el("button", "tr-btn", "Traducir al español");
+    let enEspanol = false;
+    bt.addEventListener("click", () => {
+      if (!esTexto) { bt.disabled = true; bt.textContent = "Traducción no disponible todavía"; return; }
+      enEspanol = !enEspanol;
+      syn.textContent = enEspanol ? esTexto : a.sinopsis;
+      bt.textContent = enEspanol ? "Ver original en inglés" : "Traducir al español";
+    });
+    n.appendChild(bt);
+  }
+  const dl = el("dl", "facts");
+  const add = (k, v) => { if (!v) return; dl.appendChild(el("dt", null, k)); dl.appendChild(el("dd", null, v)); };
+  add("Estudio", (a.estudios || []).join(" · ") || "Por confirmar");
+  add("Productoras", (a.productoras || []).join(" · "));
+  add("Episodios", a.episodios ? a.episodios + (a.duracion ? ` × ${a.duracion} min` : "") : "Por confirmar");
+  add("Estreno", fechaLarga(a.estreno) || "Fecha por confirmar");
+  const c = cuando(a);
+  if (c.dia != null && c.exacta) add("Emisión", DIAS[c.dia] + " a las " + c.hora + " (tu hora)");
+  add("Origen", SRC[a.fuente] || a.fuente || "—");
+  add("País", PAIS[a.pais] || a.pais || "—");
+  add("Temporada", S.data.temporadas[S.season].nombre);
+  n.appendChild(dl);
+  return n;
+}
+
+/* ---- panel: Horarios ---- */
+function tarjetaHorario(cab, nota, linea, cls, detalles, idiomas) {
+  const t = el("div", "sc");
+  const h = el("h5"); h.appendChild(cab);
+  if (nota) h.appendChild(el("small", null, nota));
+  t.appendChild(h);
+  const b = el("div", "sc-b");
+  b.appendChild(el("div", "sc-k " + (cls || ""), linea));
+  (detalles || []).forEach(d => { if (d) b.appendChild(el("div", "sc-m", d)); });
+  if (idiomas && idiomas.length) {
+    const box = el("div", "langs");
+    idiomas.forEach(([code, destacado]) => box.appendChild(el("span", "lang " + (destacado || ""), etiqLang(code))));
+    b.appendChild(box);
+  }
+  t.appendChild(b);
+  return t;
+}
+
+function cuentaAtras(ts, ep, live) {
+  const r = restante(new Date(ts * 1000));
+  const sp = el("span", null, r ? ((live ? `Ep. ${ep} en ` : "Estreno en ") + corto(r)) : (live ? "Emitiendo ahora" : "Ya disponible"));
+  if (r) { sp.dataset.ts = ts; sp.dataset.ep = ep || ""; sp.dataset.live = live ? "1" : ""; }
+  return sp;
+}
+
+function panelHorarios(a) {
+  const n = el("div");
+  const grid = el("div", "sc-grid");
+  const d = detDe(a), idi = idiomasDe(a) || {};
+  const c = cuando(a);
+
+  // 1 · emisión en Japón
+  const jpnTs = (d && d.jpn && d.jpn.ts) || (c.ts ? Math.floor(c.ts.getTime() / 1000) : null);
+  if (jpnTs) {
+    grid.appendChild(tarjetaHorario(
+      cuentaAtras(jpnTs, c.ep || 1, a.estado === "RELEASING"),
+      "Este horario puede no coincidir con tu región",
+      "Emisión (Japón)", "jpn",
+      [c.exacta ? DIAS[c.dia] + " a las " + c.hora + " (tu hora)" : null],
+      [["ja", "ja"]]
+    ));
+  } else {
+    grid.appendChild(tarjetaHorario(el("span", null, "Sin fecha"), null, "Emisión (Japón)", "jpn",
+      ["Todavía no hay día de emisión anunciado"], [["ja", "ja"]]));
+  }
+
+  // 2 · simulcast subtitulado
+  const plats = (d && d.plataformas) || [];
+  const nomPlat = plats.length ? plats.map(x => x[0].toUpperCase() + x.slice(1)).join(" · ")
+    : ((a.streams || []).map(x => x.site).slice(0, 3).join(" · ") || null);
+  const subIdi = (idi.sub || []).map(x => [x, "si"]);
+  if (d && d.sub && d.sub.existe) {
+    const cab = d.sub.ts ? cuentaAtras(d.sub.ts, 1, false) : el("span", null, "Confirmado");
+    grid.appendChild(tarjetaHorario(cab, d.sub.conHora ? null : "Hora sin confirmar", "Simulcast: subtitulado", "sub",
+      [nomPlat, d.sub.ts ? fechaLarga(fechaJap(d.sub.ts)) : null], subIdi));
+  } else if (subIdi.length) {
+    grid.appendChild(tarjetaHorario(el("span", null, "Confirmado"), null, "Simulcast: subtitulado", "sub",
+      [nomPlat], subIdi));
+  } else {
+    grid.appendChild(tarjetaHorario(el("span", null, "Sin anunciar"), null, "Simulcast: subtitulado", "sub",
+      [nomPlat, "AnimeSchedule aún no confirma el simulcast"], []));
+  }
+
+  // 3 · doblaje: una tarjeta por idioma cuando se conocen
+  const dubs = idi.dub || [];
+  if (dubs.length) {
+    dubs.forEach(code => {
+      const cab = (d && d.dub && d.dub.ts) ? cuentaAtras(d.dub.ts, 1, false) : el("span", null, "Confirmado");
+      grid.appendChild(tarjetaHorario(cab, null, "Streaming: doblado", "dub", [nomPlat], [[code, "si"]]));
+    });
+  } else if (d && d.dub && d.dub.existe) {
+    const cab = d.dub.ts ? cuentaAtras(d.dub.ts, 1, false) : el("span", null, "Confirmado");
+    grid.appendChild(tarjetaHorario(cab, d.dub.conHora ? null : "Hora sin confirmar", "Streaming: doblado", "dub",
+      [nomPlat, d.dub.ts ? fechaLarga(fechaJap(d.dub.ts)) : null], []));
+  } else {
+    grid.appendChild(tarjetaHorario(el("span", null, "Sin anunciar"), null, "Streaming: doblado", "dub",
+      ["Todavía no hay doblaje confirmado"], []));
+  }
+  n.appendChild(grid);
+
+  // lista de episodios, de AniList
+  conFicha(a, n, det => {
+    const nodos = ((det && det.airingSchedule && det.airingSchedule.nodes) || []).slice().sort((x, y) => x.episode - y.episode);
+    if (!nodos.length) { n.appendChild(vacio("AniList todavía no publica el calendario de episodios.")); return; }
+    n.appendChild(el("h4", null, "Episodios"));
+    const lista = el("div", "eps-list");
+    const ahora = Date.now() / 1000;
+    let marcado = false;
+    nodos.forEach(e => {
+      const pasado = e.airingAt < ahora;
+      const sig = !pasado && !marcado; if (sig) marcado = true;
+      const it = el("div", "ep-i" + (pasado ? " pasado" : "") + (sig ? " sig" : ""));
+      it.appendChild(el("b", null, "Ep. " + e.episode));
+      it.appendChild(el("i", null, fechaCorta(fechaJap(e.airingAt)) || ""));
+      lista.appendChild(it);
+    });
+    n.appendChild(lista);
+  });
+  return n;
+}
+
+/* ---- panel: Vídeos ---- */
+function panelVideos(a) {
+  const n = el("div");
+  const tr = safeUrl(a.trailer);
+  if (tr && /youtube\.com\/watch\?v=([\w-]+)/.test(tr)) {
+    const id = tr.match(/v=([\w-]+)/)[1];
+    const box = el("div", "vid");
+    const f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id;
+    f.title = "Tráiler de " + titulo(a);
+    f.loading = "lazy"; f.allow = "accelerometer; clipboard-write; encrypted-media; picture-in-picture";
+    f.setAttribute("allowfullscreen", "");
+    box.appendChild(f); n.appendChild(box);
+  } else if (tr) {
+    const l = el("a", "wl ghost", "▶ Ver tráiler"); l.href = tr; l.target = "_blank"; l.rel = "noopener";
+    n.appendChild(l);
+  } else {
+    n.appendChild(vacio("AniList no tiene tráiler de esta serie."));
+  }
+  conFicha(a, n, det => {
+    const eps = (det && det.streamingEpisodes) || [];
+    if (!eps.length) return;
+    n.appendChild(el("h4", null, "Episodios en streaming"));
+    const g = el("div", "eps-v");
+    eps.slice(0, 12).forEach(e => {
+      const u = safeUrl(e.url); if (!u) return;
+      const l = el("a"); l.href = u; l.target = "_blank"; l.rel = "noopener";
+      if (e.thumbnail) { const i = el("img"); i.src = e.thumbnail; i.alt = ""; i.loading = "lazy"; l.appendChild(i); }
+      l.appendChild(document.createTextNode(e.title || "Episodio"));
+      g.appendChild(l);
+    });
+    n.appendChild(g);
+  });
+  return n;
+}
+
+/* ---- panel: Streams ---- */
+function panelStreams(a) {
+  const n = el("div");
+  const links = el("div", "links");
+  const streams = a.streams || [];
+  streams.forEach(x => {
+    const u = safeUrl(x.url); if (!u) return;
+    const l = el("a", "wl", x.site);
+    l.href = u; l.target = "_blank"; l.rel = "noopener";
+    l.style.setProperty("--c", x.color || platColor(x.site));
+    links.appendChild(l);
+  });
+  if (!links.childElementCount) links.appendChild(el("span", "plat-none", "Ninguna plataforma anunciada todavía. Se añadirá en cuanto AniList lo confirme."));
+  n.appendChild(links);
+
+  const d = detDe(a);
+  const sueltas = ((d && d.plataformas) || []).filter(x => !streams.some(y => y.site.toLowerCase().replace(/[^a-z]/g, "").includes(x)));
+  if (sueltas.length) {
+    n.appendChild(el("h4", null, "También anunciadas en AnimeSchedule"));
+    const box = el("div", "plats");
+    sueltas.forEach(x => box.appendChild(el("span", "plat-none", x[0].toUpperCase() + x.slice(1))));
+    n.appendChild(box);
+  }
+  const extra = el("div", "links"); extra.style.marginTop = "14px";
+  const of = safeUrl(a.oficial);
+  if (of) { const l = el("a", "wl ghost", "Web oficial"); l.href = of; l.target = "_blank"; l.rel = "noopener"; extra.appendChild(l); }
+  const an = safeUrl(a.siteUrl);
+  if (an) { const l = el("a", "wl ghost", "Ficha en AniList"); l.href = an; l.target = "_blank"; l.rel = "noopener"; extra.appendChild(l); }
+  if (d && d.ruta) { const l = el("a", "wl ghost", "Horarios en AnimeSchedule"); l.href = "https://animeschedule.net/anime/" + d.ruta; l.target = "_blank"; l.rel = "noopener"; extra.appendChild(l); }
+  if (extra.childElementCount) n.appendChild(extra);
+  return n;
+}
+
+/* ---- panel: Visuales ---- */
+function panelVisuales(a) {
+  const n = el("div");
+  const caja = el("div", "vis");
+  n.appendChild(caja);
+  conFicha(a, n, det => {
+    if (det && det.bannerImage) {
+      const i = el("img", "banner"); i.src = det.bannerImage; i.alt = "Banner de " + titulo(a); i.loading = "lazy";
+      caja.appendChild(i);
+    }
+    const portada = (det && det.coverImage && det.coverImage.extraLarge) || a.portada;
+    if (portada) {
+      const i = el("img", "poster-g"); i.src = portada; i.alt = "Póster de " + titulo(a); i.loading = "lazy";
+      caja.appendChild(i);
+    }
+    const chars = ((det && det.characters && det.characters.edges) || []).filter(e => e.node && e.node.image && e.node.image.large);
+    if (chars.length) {
+      caja.appendChild(el("h4", null, "Personajes"));
+      const g = el("div", "chars");
+      chars.forEach(e => {
+        const f = document.createElement("figure");
+        const i = el("img"); i.src = e.node.image.large; i.alt = e.node.name.full || ""; i.loading = "lazy";
+        const cap = el("figcaption");
+        cap.appendChild(el("b", null, e.node.name.full || "—"));
+        cap.appendChild(document.createTextNode(e.role === "MAIN" ? "Principal" : (e.role === "SUPPORTING" ? "Secundario" : "")));
+        f.appendChild(i); f.appendChild(cap); g.appendChild(f);
+      });
+      caja.appendChild(g);
+    }
+    if (!caja.childElementCount) caja.appendChild(vacio("AniList no tiene imágenes extra de esta serie."));
+  });
+  return n;
+}
+
+/* ---- panel: Titulares ---- */
+function panelTitulares(a) {
+  const n = el("div");
+  const pinta = () => {
+    const lista = (NEWS && NEWS[String(a.id)]) || [];
+    if (!lista.length) {
+      n.appendChild(vacio(NEWS ? "Todavía no hay titulares de prensa para esta serie."
+        : "Los titulares los publica la Action en titulares.json; aún no está disponible."));
+      return;
+    }
+    const box = el("div", "news");
+    lista.slice(0, 12).forEach(x => {
+      const u = safeUrl(x.u); if (!u) return;
+      const l = el("a"); l.href = u; l.target = "_blank"; l.rel = "noopener";
+      l.appendChild(el("div", "nt", x.t || ""));
+      l.appendChild(el("div", "nm", [x.f, x.d ? haceCuanto(x.d) : null].filter(Boolean).join(" · ")));
+      box.appendChild(l);
+    });
+    n.appendChild(box);
+  };
+  if (NEWS || newsPedido) { pinta(); return n; }
+  newsPedido = true;
+  const c = el("div", "cargando", "Buscando titulares…");
+  n.appendChild(c);
+  leerJSON(FUENTE_NEWS).then(j => {
+    NEWS = (j && j.anime) || {};
+    if (!abierto || abierto.id !== a.id || !n.isConnected) return;
+    c.remove(); pinta();
+  });
+  return n;
+}
+
+const PANELES = {info: panelInfo, horarios: panelHorarios, videos: panelVideos,
+  streams: panelStreams, visuales: panelVisuales, titulares: panelTitulares};
+
 function abrir(a) {
+  if (!abierto || abierto.id !== a.id) pestana = "info";
   abierto = a;
   const sheet = $("#sheet");
   sheet.innerHTML = "";
@@ -704,58 +1079,29 @@ function abrir(a) {
   generosEs(a).forEach(g => mk(g));
   right.appendChild(bs);
 
-  const sin = a.sinopsis && a.sinopsis.length > 2;
-  const syn = el("p", "syn" + (sin ? "" : " empty-txt"), sin ? a.sinopsis : "AniList todavía no publica sinopsis de esta serie.");
-  right.appendChild(syn);
-  if (sin) {
-    const esTexto = TRAD_ES[String(a.id)] || null;
-    const bt = el("button", "tr-btn", "Traducir al español");
-    let enEspanol = false;
-    bt.addEventListener("click", () => {
-      if (!esTexto) { bt.disabled = true; bt.textContent = "Traducción no disponible todavía"; return; }
-      enEspanol = !enEspanol;
-      syn.textContent = enEspanol ? esTexto : a.sinopsis;
-      bt.textContent = enEspanol ? "Ver original en inglés" : "Traducir al español";
+  const tabs = el("div", "tabs"); tabs.setAttribute("role", "tablist");
+  const panel = el("div", "panel");
+  const pinta = () => {
+    panel.innerHTML = "";
+    panel.appendChild((PANELES[pestana] || panelInfo)(a));
+    tick();
+  };
+  PESTANAS.forEach(([k, lab]) => {
+    const b = el("button", "tab", lab);
+    b.type = "button"; b.setAttribute("role", "tab");
+    b.setAttribute("aria-selected", k === pestana ? "true" : "false");
+    b.addEventListener("click", () => {
+      if (pestana === k) return;
+      pestana = k;
+      tabs.querySelectorAll(".tab").forEach((o, j) => o.setAttribute("aria-selected", PESTANAS[j][0] === k ? "true" : "false"));
+      pinta();
     });
-    right.appendChild(bt);
-  }
+    tabs.appendChild(b);
+  });
+  right.appendChild(tabs);
+  right.appendChild(panel);
+  pinta();
 
-  const dl = el("dl", "facts");
-  const add = (k, v) => { if (!v) return; dl.appendChild(el("dt", null, k)); dl.appendChild(el("dd", null, v)); };
-  add("Estudio", (a.estudios || []).join(" · ") || "Por confirmar");
-  add("Productoras", (a.productoras || []).join(" · "));
-  add("Episodios", a.episodios ? a.episodios + (a.duracion ? ` × ${a.duracion} min` : "") : "Por confirmar");
-  add("Estreno", fechaLarga(a.estreno) || "Fecha por confirmar");
-  const c = cuando(a);
-  if (c.dia != null && c.exacta) add("Emisión", DIAS[c.dia] + " a las " + c.hora + " (tu hora)");
-  add("Origen", SRC[a.fuente] || a.fuente || "—");
-  add("País", PAIS[a.pais] || a.pais || "—");
-  add("Temporada", S.data.temporadas[S.season].nombre);
-  right.appendChild(dl);
-
-  const w = el("div", "where");
-  w.appendChild(el("h4", null, "Dónde verlo"));
-  const links = el("div", "links");
-  const streams = a.streams || [];
-  if (streams.length) {
-    streams.forEach(s => {
-      const u = safeUrl(s.url); if (!u) return;
-      const l = el("a", "wl", s.site);
-      l.href = u; l.target = "_blank"; l.rel = "noopener";
-      l.style.setProperty("--c", s.color || platColor(s.site));
-      links.appendChild(l);
-    });
-  } else {
-    links.appendChild(el("span", "plat-none", "Ninguna plataforma anunciada todavía. Se añadirá en cuanto AniList lo confirme."));
-  }
-  const tr = safeUrl(a.trailer);
-  if (tr) { const l = el("a", "wl ghost", "▶ Tráiler"); l.href = tr; l.target = "_blank"; l.rel = "noopener"; links.appendChild(l); }
-  const of = safeUrl(a.oficial);
-  if (of) { const l = el("a", "wl ghost", "Web oficial"); l.href = of; l.target = "_blank"; l.rel = "noopener"; links.appendChild(l); }
-  const an = safeUrl(a.siteUrl);
-  if (an) { const l = el("a", "wl ghost", "Ficha en AniList"); l.href = an; l.target = "_blank"; l.rel = "noopener"; links.appendChild(l); }
-  w.appendChild(links);
-  right.appendChild(w);
   inn.appendChild(right);
   sheet.appendChild(inn);
 
@@ -1144,6 +1490,27 @@ const FUENTE_EXTRA = "fechas.json";   // misma carpeta que este archivo; si lo s
 const TTL_EXTRA = 5 * 60 * 1000;
 let EXTRA = null;
 
+/* fuentes de la ficha: las publica la Action; si faltan, la ficha funciona igual */
+const FUENTE_DET = "detalles.json";       // pistas de emisión (sub/dub) de AnimeSchedule
+const FUENTE_NEWS = "titulares.json";     // titulares de prensa
+const FUENTE_IDIOMAS = "idiomas.json";    // idiomas confirmados, a mano
+let DET = null, NEWS = null, IDIOMAS = null, newsPedido = false;
+
+async function leerJSON(u) {
+  try {
+    const r = await fetch(u + "?v=" + Math.floor(Date.now() / 60000), {cache: "no-store", signal: AbortSignal.timeout(5000)});
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (e) { return null; }
+}
+
+const LANG = {ja:"JA", en:"EN", "es-419":"ES (LA)", es:"ES", "es-es":"ES (ES)", "pt-br":"PT (BR)", pt:"PT",
+  fr:"FR", de:"DE", it:"IT", ru:"RU", ar:"AR", hi:"HI", ta:"TA", te:"TE", ko:"KO", zh:"ZH", th:"TH",
+  id:"ID", ms:"MS", vi:"VI", tr:"TR", pl:"PL"};
+const etiqLang = c => LANG[String(c).toLowerCase()] || String(c).toUpperCase();
+const detDe = a => (DET && DET[String(a.id)]) || null;
+const idiomasDe = a => (IDIOMAS && IDIOMAS[String(a.id)]) || null;
+
 async function leerExtra() {
   try {
     const r = await fetch(FUENTE_EXTRA + "?v=" + Math.floor(Date.now() / 60000),
@@ -1284,6 +1651,8 @@ function arrancarSondeo() {
 (async function init() {
   esqueleto();
   await leerExtra();
+  leerJSON(FUENTE_DET).then(j => { DET = (j && j.anime) || {}; });
+  leerJSON(FUENTE_IDIOMAS).then(j => { IDIOMAS = (j && j.anime) || {}; });
   const cache = leerCache();
   if (cache) {
     S.data = cache.datos;

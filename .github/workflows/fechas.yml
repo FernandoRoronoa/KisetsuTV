@@ -39,20 +39,23 @@ jobs:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
         run: node scripts/fechas.mjs
 
-      - name: Publicar si han cambiado las fechas
+      - name: Publicar si han cambiado las fechas o las pistas de emisión
         env:
           FORZADO: ${{ github.event.schedule == '23 5 1,15 * *' || github.event_name == 'workflow_dispatch' }}
         run: |
           set -euo pipefail
-          nuevo=$(jq -Sc '.fechas' fechas.json)
-          viejo=$(git show HEAD:fechas.json 2>/dev/null | jq -Sc '.fechas' 2>/dev/null || echo "sin-version-previa")
-          if [ "$nuevo" = "$viejo" ] && [ "$FORZADO" != "true" ]; then
-            echo "Las fechas no han cambiado; no se comete nada."
-            git checkout -- fechas.json 2>/dev/null || true
+          # Se comparan los dos archivos por su contenido útil, ignorando el sello de tiempo
+          nuevoF=$(jq -Sc '.fechas' fechas.json)
+          viejoF=$(git show HEAD:fechas.json 2>/dev/null | jq -Sc '.fechas' 2>/dev/null || echo "sin-version-previa")
+          nuevoD=$(jq -Sc '.anime' detalles.json)
+          viejoD=$(git show HEAD:detalles.json 2>/dev/null | jq -Sc '.anime' 2>/dev/null || echo "sin-version-previa")
+          if [ "$nuevoF" = "$viejoF" ] && [ "$nuevoD" = "$viejoD" ] && [ "$FORZADO" != "true" ]; then
+            echo "Ni las fechas ni las pistas de emisión han cambiado; no se comete nada."
+            git checkout -- fechas.json detalles.json 2>/dev/null || true
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fechas.json
-          git commit -m "Fechas de estreno actualizadas"
+          git add fechas.json detalles.json
+          git commit -m "Fechas y pistas de emisión actualizadas"
           git push

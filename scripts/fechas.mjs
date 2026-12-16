@@ -17,6 +17,7 @@ const API_AL = "https://graphql.anilist.co";
 const API_AS = "https://animeschedule.net/api/v3/anime";
 const TOKEN = (process.env.ANIMESCHEDULE_TOKEN || "").trim();
 const SALIDA = process.env.SALIDA || "fechas.json";
+const SALIDA_DET = process.env.SALIDA_DET || "detalles.json";
 const TEMPORADAS_ENRIQUECIDAS = Number(process.env.TEMPORADAS || 4);   // las lejanas aún no tienen fechas
 const ORDEN = ["WINTER", "SPRING", "SUMMER", "FALL"];
 const LENTO = 1200;                                                     // ms entre peticiones a AnimeSchedule
@@ -77,6 +78,16 @@ function instante(a) {
   const ms = Date.parse(p.slice(0, 10) + "T" + hora + "Z");
   return Number.isFinite(ms) ? Math.floor(ms / 1000) : null;
 }
+/** Instante de una pista (sub o dub): su fecha propia si la tiene, si no la del estreno. */
+function instantePista(a, fechaPista, horaPista) {
+  const p = (fechaPista && !fechaPista.startsWith("0001")) ? fechaPista : a.premier;
+  if (!p || p.startsWith("0001")) return null;
+  const hora = (horaPista && horaPista.length >= 19) ? horaPista.slice(11, 19) : null;
+  const ms = Date.parse(p.slice(0, 10) + "T" + (hora || "00:00:00") + "Z");
+  if (!Number.isFinite(ms)) return null;
+  return {ts: Math.floor(ms / 1000), conHora: !!hora};
+}
+
 /** Fecha japonesa (JST = UTC+9) de ese instante: la que usa AniList y la que espera la página. */
 function fechaJaponesa(ts) {
   const d = new Date(ts * 1000 + 9 * 3600 * 1000);
@@ -100,6 +111,7 @@ export async function main() {
   });
 
   const fechas = {};
+  const detalles = {};
   let consultadas = 0, parejas = 0, descartadas = 0;
 
   for (const t of porTemporada.slice(0, TEMPORADAS_ENRIQUECIDAS)) {
@@ -114,6 +126,31 @@ export async function main() {
     let lista;
     try { lista = await animeschedule(t.slug); consultadas++; }
     catch (e) { console.log(`· ${t.slug}: ${e.message} — se omite`); continue; }
+
+    // los detalles se sacan de la misma descarga: no cuesta ni una petición más
+    const idxTodos = new Map();
+    for (const x of lista) {
+      const claves = [x.title, x.preferredTitle, x.names && x.names.native, ...(((x.names || {}).synonyms) || [])];
+      for (const k of claves.filter(Boolean)) { const n = norm(k); if (n && !idxTodos.has(n)) idxTodos.set(n, x); }
+    }
+    for (const m of t.animes) {
+      const claves = [m.title.romaji, m.title.english, m.title.native, ...(m.synonyms || [])].filter(Boolean);
+      const x = claves.map(k => idxTodos.get(norm(k))).find(Boolean);
+      if (!x) continue;
+      const sub = x.subExists ? instantePista(x, x.subPremier, x.subTime) : null;
+      const dub = x.dubExists ? instantePista(x, x.dubPremier, x.dubTime) : null;
+      const jpn = instantePista(x, x.premier, x.jpnTime);
+      const plataformas = (((x.websites || {}).streams) || []).map(z => z.platform).filter(Boolean);
+      const d = {ruta: x.route, estado: x.status};
+      if (jpn) d.jpn = jpn;
+      if (x.subExists) d.sub = Object.assign({existe: true}, sub || {});
+      if (x.dubExists) d.dub = Object.assign({existe: true}, dub || {});
+      if (plataformas.length) d.plataformas = plataformas;
+      if (x.episodes) d.episodios = x.episodes;
+      if (x.lengthMin) d.duracion = x.lengthMin;
+      if (x.delayedTimetable || x.delayedDesc) d.retraso = {desde: x.delayedFrom || null, hasta: x.delayedUntil || null, texto: x.delayedDesc || null};
+      detalles[String(m.id)] = d;
+    }
 
     const idx = new Map();
     for (const x of lista) {
@@ -147,8 +184,16 @@ export async function main() {
     nota: "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
     fechas
   };
+  const det = {
+    generado: new Date().toISOString(),
+    fuente: "AnimeSchedule",
+    nota: "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
+    anime: detalles
+  };
   const { writeFile } = await import("node:fs/promises");
   await writeFile(SALIDA, JSON.stringify(salida, null, 1) + "\n");
+  await writeFile(SALIDA_DET, JSON.stringify(det, null, 1) + "\n");
+  console.log(`${Object.keys(detalles).length} fichas de emisión escritas en ${SALIDA_DET}`);
   console.log(`\n${Object.keys(fechas).length} fechas escritas en ${SALIDA} · temporadas consultadas: ${consultadas} · parejas: ${parejas} · descartadas por discrepancia: ${descartadas}`);
   return salida;
 }

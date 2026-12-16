@@ -1,0 +1,686 @@
+{
+ "generado": "2026-12-16T03:25:36.604Z",
+ "fuente": "AnimeSchedule",
+ "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
+ "anime": {
+  "98476": {
+   "ruta": "biblia-koshodou-no-jiken-techou",
+   "estado": "Upcoming"
+  },
+  "141922": {
+   "ruta": "shang-shan",
+   "estado": "Upcoming"
+  },
+  "169579": {
+   "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799847000,
+    "conHora": true
+   },
+   "episodios": 12
+  },
+  "171630": {
+   "ruta": "the-one-piece",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1801728000,
+    "conHora": true
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 7,
+   "duracion": 43
+  },
+  "171952": {
+   "ruta": "kage-no-jitsuryokusha-ni-naritakute-movie-zankyou-hen",
+   "estado": "Upcoming",
+   "episodios": 1
+  },
+  "174427": {
+   "ruta": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798819200,
+    "conHora": true
+   }
+  },
+  "177704": {
+   "ruta": "mashle-3rd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799506800,
+    "conHora": true
+   }
+  },
+  "178031": {
+   "ruta": "dungeon-meshi-2nd-season",
+   "estado": "Upcoming",
+   "plataformas": [
+    "netflix"
+   ]
+  },
+  "179088": {
+   "ruta": "minami-ke-shin-series",
+   "estado": "Upcoming"
+  },
+  "179294": {
+   "ruta": "watari-tori-to-katatsumuri",
+   "estado": "Upcoming"
+  },
+  "181951": {
+   "ruta": "ookami-to-koushinryou-merchant-meets-the-wise-wolf-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799852400,
+    "conHora": true
+   }
+  },
+  "183960": {
+   "ruta": "isekai-munchkin-hp1-no-mama-de-saikyou-saisoku-dungeon-kouryaku",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799335800,
+    "conHora": true
+   }
+  },
+  "184072": {
+   "ruta": "yuru-camp-4",
+   "estado": "Upcoming"
+  },
+  "184141": {
+   "ruta": "boukyaku-battery-tv-2nd-season",
+   "estado": "Upcoming"
+  },
+  "185543": {
+   "ruta": "nozomanu-fushi-no-boukensha-2nd-season",
+   "estado": "Upcoming"
+  },
+  "185657": {
+   "ruta": "skip-to-loafer-2nd-season",
+   "estado": "Upcoming"
+  },
+  "185697": {
+   "ruta": "arcanadea",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799512200,
+    "conHora": true
+   }
+  },
+  "186057": {
+   "ruta": "otome-game-no-heroine-de-saikyou-survival",
+   "estado": "Upcoming"
+  },
+  "186741": {
+   "ruta": "himekishi-sama-no-himo",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798986600,
+    "conHora": true
+   }
+  },
+  "186822": {
+   "ruta": "kininatteru-hito-ga-otoko-ja-nakatta",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799416800,
+    "conHora": true
+   }
+  },
+  "187303": {
+   "ruta": "giant-ojousama",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799685000,
+    "conHora": true
+   }
+  },
+  "187361": {
+   "ruta": "garena-free-fire",
+   "estado": "Upcoming"
+  },
+  "187918": {
+   "ruta": "houkago-kitaku-biyori",
+   "estado": "Upcoming"
+  },
+  "188546": {
+   "ruta": "ore-to-yuu-nii",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799586000,
+    "conHora": true
+   }
+  },
+  "188892": {
+   "ruta": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799161200,
+    "conHora": true
+   }
+  },
+  "189323": {
+   "ruta": "shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su-3rd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799568000,
+    "conHora": true
+   }
+  },
+  "193296": {
+   "ruta": "tenkaichi",
+   "estado": "Upcoming"
+  },
+  "194030": {
+   "ruta": "gacha-wo-mawashite-nakama-wo-fuyasu-saikyou-no-bishoujo-gundan-wo-tsukuriagero",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799324700,
+    "conHora": true
+   }
+  },
+  "194213": {
+   "ruta": "ghost",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1802304000,
+    "conHora": true
+   },
+   "episodios": 1
+  },
+  "195787": {
+   "ruta": "unmei-no-makimodoshi",
+   "estado": "Upcoming"
+  },
+  "195881": {
+   "ruta": "fanren-xiu-xian-zhuan-movie",
+   "estado": "Upcoming",
+   "episodios": 1
+  },
+  "196333": {
+   "ruta": "hirayasumi",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799505900,
+    "conHora": true
+   }
+  },
+  "197095": {
+   "ruta": "kaketa-tsuki-no-mercedes-kyuuketsuki-no-kizoku-ni-tensei-shita-kedo-suteraresou-nanode-dungeon-wo-seiha-suru",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799566200,
+    "conHora": true
+   }
+  },
+  "197619": {
+   "ruta": "kekkaishi-no-ichirinka",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799244000,
+    "conHora": true
+   }
+  },
+  "197620": {
+   "ruta": "sekiro-no-defeat",
+   "estado": "Upcoming",
+   "episodios": 8
+  },
+  "198728": {
+   "ruta": "kaze-wo-tsugumono",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799591400,
+    "conHora": true
+   },
+   "episodios": 13
+  },
+  "199152": {
+   "ruta": "girls-band-cry-movie",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1810857600,
+    "conHora": true
+   },
+   "episodios": 1
+  },
+  "199337": {
+   "ruta": "shin-samurai-den-yaiba-kaguya-hen",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799483400,
+    "conHora": true
+   }
+  },
+  "199590": {
+   "ruta": "matsurika-kanriden",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799157600,
+    "conHora": true
+   },
+   "episodios": 13
+  },
+  "199597": {
+   "ruta": "youchien-wars",
+   "estado": "Upcoming"
+  },
+  "200578": {
+   "ruta": "isshiki-san-wa-koi-wo-shiritai",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799325000,
+    "conHora": true
+   },
+   "episodios": 12
+  },
+  "200927": {
+   "ruta": "kusuriya-no-hitorigoto-3rd-season-part-2",
+   "estado": "Upcoming",
+   "episodios": 12
+  },
+  "202282": {
+   "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799847000,
+    "conHora": true
+   },
+   "episodios": 12
+  },
+  "202503": {
+   "ruta": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798642800,
+    "conHora": true
+   }
+  },
+  "202564": {
+   "ruta": "kakunaru-ue-wa",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799422200,
+    "conHora": true
+   }
+  },
+  "204363": {
+   "ruta": "sakamoto-days-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1800284400,
+    "conHora": true
+   }
+  },
+  "204579": {
+   "ruta": "jirai-nan-desu-ka-chihara-san",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799335560,
+    "conHora": true
+   }
+  },
+  "204747": {
+   "ruta": "one-punch-man-3-part-2",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799503200,
+    "conHora": true
+   }
+  },
+  "205130": {
+   "ruta": "historie",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799425380,
+    "conHora": true
+   }
+  },
+  "205430": {
+   "ruta": "boukensha-license-wo-hakudatsu-sareta-ossan-dakedo-manamusume-ga-dekita-no-de-nonbiri-jinsei-wo-ouka-suru",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799334000,
+    "conHora": true
+   }
+  },
+  "206298": {
+   "ruta": "medalist-movie",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1802995200,
+    "conHora": true
+   },
+   "episodios": 1
+  },
+  "206798": {
+   "ruta": "doukyo-shiteiru-kensei-no-onna-shishou-ga-kawaisugite-mainichi-shiawase-desu",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798992300,
+    "conHora": true
+   }
+  },
+  "207251": {
+   "ruta": "mairimashita-iruma-kun-if-episode-of-mafia",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799071200,
+    "conHora": true
+   },
+   "episodios": 12
+  },
+  "207328": {
+   "ruta": "yuukyuu-no-gusha-asley-no-kenja-no-susume",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798981200,
+    "conHora": true
+   }
+  },
+  "207692": {
+   "ruta": "namidaame-to-serenade",
+   "estado": "Upcoming"
+  },
+  "207782": {
+   "ruta": "odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798810200,
+    "conHora": true
+   }
+  },
+  "208369": {
+   "ruta": "zeikin-de-katta-hon",
+   "estado": "Upcoming"
+  },
+  "208766": {
+   "ruta": "bless",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799418600,
+    "conHora": true
+   }
+  },
+  "209221": {
+   "ruta": "isekai-tensei-soudouki",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799240400,
+    "conHora": true
+   }
+  },
+  "209224": {
+   "ruta": "game-sekai-tensei-dankatsu-gamer-wa-dungeon-shuukatsu-no-susume-wo-hajime-kara-play-suru",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799515800,
+    "conHora": true
+   }
+  },
+  "209247": {
+   "ruta": "boku-no-kokoro-no-yabai-yatsu-3rd-season",
+   "estado": "Upcoming"
+  },
+  "209661": {
+   "ruta": "zatsuyou-fuyo-jutsushi-ga-jibun-no-saikyou-ni-kizuku-made",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799020800,
+    "conHora": true
+   }
+  },
+  "209980": {
+   "ruta": "isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799681400,
+    "conHora": true
+   },
+   "episodios": 12
+  },
+  "210199": {
+   "ruta": "the-fable-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799510100,
+    "conHora": true
+   }
+  },
+  "210945": {
+   "ruta": "majo-to-youhei",
+   "estado": "Upcoming"
+  },
+  "211070": {
+   "ruta": "pen-to-wappa-to-jijitsukon",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799510400,
+    "conHora": true
+   }
+  },
+  "211258": {
+   "ruta": "around-40-kenja-no-isekai-seikatsu-nikki",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799065800,
+    "conHora": true
+   }
+  },
+  "211304": {
+   "ruta": "megane-tokidoki-yankee-kun",
+   "estado": "Upcoming"
+  },
+  "211495": {
+   "ruta": "boushoku-no-berserk-2nd-season",
+   "estado": "Upcoming"
+  },
+  "211496": {
+   "ruta": "kagurabachi",
+   "estado": "Upcoming"
+  },
+  "213052": {
+   "ruta": "dengeki-daisy",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799505000,
+    "conHora": true
+   }
+  },
+  "213360": {
+   "ruta": "akane-banashi-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799505000,
+    "conHora": true
+   }
+  },
+  "213497": {
+   "ruta": "sudachi-no-maoujou",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799073000,
+    "conHora": true
+   }
+  },
+  "213655": {
+   "ruta": "lona",
+   "estado": "Upcoming"
+  },
+  "213752": {
+   "ruta": "marriagetoxin-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799157600,
+    "conHora": true
+   }
+  },
+  "213877": {
+   "ruta": "murcielago",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799501400,
+    "conHora": true
+   }
+  },
+  "214049": {
+   "ruta": "kizuguchi-to-houtai",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799503200,
+    "conHora": true
+   }
+  },
+  "214055": {
+   "ruta": "toratsugumi-tsugumi-project",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799332200,
+    "conHora": true
+   }
+  },
+  "214246": {
+   "ruta": "yurayura-q",
+   "estado": "Upcoming"
+  },
+  "214368": {
+   "ruta": "kusunoki-san-wa-koukou-debut-ni-shippaishiteiru",
+   "estado": "Upcoming"
+  },
+  "214461": {
+   "ruta": "shin-no-seijo-de-aru-watashi-wa-tsuihou-saremashita-dakara-kono-kuni-wa-mou-owari-desu",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799589600,
+    "conHora": true
+   }
+  },
+  "214484": {
+   "ruta": "senren-banka",
+   "estado": "Upcoming"
+  },
+  "215791": {
+   "ruta": "maiden-blood",
+   "estado": "Upcoming"
+  },
+  "216167": {
+   "ruta": "pokemon-wild-card",
+   "estado": "Upcoming",
+   "episodios": 1
+  },
+  "216312": {
+   "ruta": "boku-no-suki-na-hito-ga-suki-na-hito",
+   "estado": "Upcoming"
+  },
+  "216624": {
+   "ruta": "sss-class-revival-hunter",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799250300,
+    "conHora": true
+   }
+  },
+  "217011": {
+   "ruta": "neko-to-ryuu-2nd-season",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798893000,
+    "conHora": true
+   }
+  },
+  "217070": {
+   "ruta": "futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799592300,
+    "conHora": true
+   }
+  },
+  "217330": {
+   "ruta": "tensei-shitara-slime-datta-ken-clayman-revenge",
+   "estado": "Upcoming"
+  },
+  "217331": {
+   "ruta": "tensei-shitara-slime-datta-ken-4th-season-part-2",
+   "estado": "Upcoming"
+  },
+  "217457": {
+   "ruta": "houkago-no-idol-ni-wa-himitsu-ga-aru",
+   "estado": "Upcoming"
+  },
+  "218216": {
+   "ruta": "nue-no-onmyouji",
+   "estado": "Upcoming"
+  },
+  "218439": {
+   "ruta": "shiawase-kanako-no-koroshiya-seikatsu",
+   "estado": "Upcoming"
+  },
+  "219243": {
+   "ruta": "romelia-senki-part-2",
+   "estado": "Upcoming",
+   "episodios": 12,
+   "duracion": 23
+  },
+  "219265": {
+   "ruta": "shibatsuki-bukken",
+   "estado": "Upcoming"
+  },
+  "219548": {
+   "ruta": "spirit-circle",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798381800,
+    "conHora": true
+   },
+   "episodios": 18
+  },
+  "220167": {
+   "ruta": "hidan-no-aria-corto",
+   "estado": "Upcoming"
+  },
+  "220558": {
+   "ruta": "koudo-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai",
+   "estado": "Upcoming"
+  },
+  "220559": {
+   "ruta": "esper-mami-2027",
+   "estado": "Upcoming",
+   "episodios": 24,
+   "duracion": 25
+  },
+  "220599": {
+   "ruta": "meitantei-conan-futari-no-sherlock",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1807833600,
+    "conHora": true
+   },
+   "episodios": 1
+  },
+  "220622": {
+   "ruta": "jojo-no-kimyou-na-bouken-4th-6th-stage",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1813910400,
+    "conHora": true
+   },
+   "episodios": 12,
+   "duracion": 27
+  },
+  "220722": {
+   "ruta": "kuru-hi-mo-neko-me-waku",
+   "estado": "Upcoming"
+  },
+  "220877": {
+   "ruta": "sumida-penguin-renai-hakusho",
+   "estado": "Upcoming"
+  },
+  "220957": {
+   "ruta": "futsuu-no-keion-bu",
+   "estado": "Upcoming"
+  }
+ }
+}

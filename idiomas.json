@@ -1,0 +1,19 @@
+{
+ "nota": "Idiomas confirmados de subtítulos y doblaje, a mano. Ninguna API pública los publica: AnimeSchedule los muestra en su web pero no los expone, y AniList deja el campo de idioma vacío. Rellena aquí los que te importen y la pestaña Horarios los pintará como etiquetas.",
+ "formato": "Cada clave es el id de AniList del anime (el número que aparece en anilist.co/anime/XXXXX). 'sub' son los idiomas de subtítulos; 'dub', los de doblaje. Códigos admitidos: ja, en, es-419, es-es, pt-br, fr, de, it, ru, ar, hi, ta, te, ko, zh, th, id, ms, vi, tr, pl.",
+ "ejemploDeFormato": {
+  "0": {
+   "sub": [
+    "ja",
+    "es-419",
+    "en"
+   ],
+   "dub": [
+    "es-419",
+    "en",
+    "de"
+   ]
+  }
+ },
+ "anime": {}
+}
