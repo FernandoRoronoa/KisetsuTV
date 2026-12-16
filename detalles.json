@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T03:25:36.604Z",
+ "generado": "2026-12-16T03:41:20.490Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -7,9 +7,216 @@
    "ruta": "biblia-koshodou-no-jiken-techou",
    "estado": "Upcoming"
   },
+  "128757": {
+   "ruta": "tai-ari-deshita-ojou-sama-wa-kakutou-game-nante-shinai",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783423800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783423860,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "133007": {
+   "ruta": "mahou-shoujo-madoka-magica-walpurgis-no-kaiten",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1787875200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1800122400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1800057600,
+    "conHora": false
+   },
+   "episodios": 1,
+   "duracion": 120
+  },
+  "135865": {
+   "ruta": "youjo-senki-ii",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783513800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783517400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1788912000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "141922": {
    "ruta": "shang-shan",
    "estado": "Upcoming"
+  },
+  "141953": {
+   "ruta": "jiyi-guanli-ju-2",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1785643200,
+    "conHora": true
+   },
+   "episodios": 7,
+   "duracion": 25
+  },
+  "143103": {
+   "ruta": "mahoutsukai-no-yoru",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1795132800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1801155600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1801094400,
+    "conHora": false
+   },
+   "episodios": 1,
+   "duracion": 130
+  },
+  "152677": {
+   "ruta": "tantei-wa-mou-shindeiru-season-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791376200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791379800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "159042": {
+   "ruta": "tensei-shitara-ken-deshita-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790780400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790782200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "amazon",
+    "hidive",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "159309": {
+   "ruta": "otomege-sekai-wa-mob-ni-kibishii-sekai-desu-2nd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783521000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783524600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784678400,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "160275": {
+   "ruta": "made-in-abyss-mezameru-shinpi",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1792713600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1796490000,
+    "conHora": true
+   },
+   "episodios": 1,
+   "duracion": 71
+  },
+  "160803": {
+   "ruta": "mahou-shoujo-ikusei-keikaku-restart",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791219600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791221400,
+    "conHora": true
+   },
+   "plataformas": [
+    "oceanveil",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 24
   },
   "169579": {
    "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
@@ -19,6 +226,68 @@
     "conHora": true
    },
    "episodios": 12
+  },
+  "169581": {
+   "ruta": "magical-explorer",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791039600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791045000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790985600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "169582": {
+   "ruta": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783339020,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783342800,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "169583": {
+   "ruta": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783348200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783350000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 24
   },
   "171630": {
    "ruta": "the-one-piece",
@@ -38,6 +307,31 @@
    "estado": "Upcoming",
    "episodios": 1
   },
+  "172192": {
+   "ruta": "kikansha-no-mahou-wa-tokubetsu-desu-season-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791387900,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791393300,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791331200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "174427": {
    "ruta": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai",
    "estado": "Upcoming",
@@ -45,6 +339,58 @@
     "ts": 1798819200,
     "conHora": true
    }
+  },
+  "176314": {
+   "ruta": "tensei-shitara-ken-deshita-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790780400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790782200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "amazon",
+    "hidive",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "177637": {
+   "ruta": "sayonara-lara",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783265400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783265460,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783209600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 24
   },
   "177704": {
    "ruta": "mashle-3rd-season",
@@ -54,20 +400,150 @@
     "conHora": true
    }
   },
-  "178031": {
-   "ruta": "dungeon-meshi-2nd-season",
-   "estado": "Upcoming",
+  "178083": {
+   "ruta": "tokyo-revengers-zoku-hen",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790958180,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790960400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790899200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hulu",
+    "disney"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "178789": {
+   "ruta": "mushoku-tensei-iii-isekai-ittara-honki-dasu",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783177200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783177260,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784419200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "netflix",
+    "bilibili"
+   ],
+   "episodios": 14,
+   "duracion": 23
+  },
+  "178868": {
+   "ruta": "magic-knight-rayearth-shin-anime",
+   "estado": "Delayed",
+   "jpn": {
+    "ts": 1791384300,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791386100,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "duracion": 23
+  },
+  "178972": {
+   "ruta": "grotesqqque",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1793923200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1798185600,
+    "conHora": true
+   },
    "plataformas": [
     "netflix"
-   ]
+   ],
+   "episodios": 3,
+   "duracion": 34
   },
   "179088": {
    "ruta": "minami-ke-shin-series",
    "estado": "Upcoming"
   },
-  "179294": {
-   "ruta": "watari-tori-to-katatsumuri",
-   "estado": "Upcoming"
+  "180136": {
+   "ruta": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1783005960,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783008000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784160000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 26,
+   "duracion": 23
+  },
+  "180894": {
+   "ruta": "romelia-senki",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791028800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791032400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "181951": {
    "ruta": "ookami-to-koushinryou-merchant-meets-the-wise-wolf-2nd-season",
@@ -76,6 +552,31 @@
     "ts": 1799852400,
     "conHora": true
    }
+  },
+  "182616": {
+   "ruta": "nige-jouzu-no-wakagimi-2nd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1784298600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1784304000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1787270400,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "183960": {
    "ruta": "isekai-munchkin-hp1-no-mama-de-saikyou-saisoku-dungeon-kouryaku",
@@ -93,6 +594,59 @@
    "ruta": "boukyaku-battery-tv-2nd-season",
    "estado": "Upcoming"
   },
+  "184356": {
+   "ruta": "dogul-wang",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783527300,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783531200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784678400,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "185542": {
+   "ruta": "gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783177200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783170000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783123200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "185543": {
    "ruta": "nozomanu-fushi-no-boukensha-2nd-season",
    "estado": "Upcoming"
@@ -109,9 +663,100 @@
     "conHora": true
    }
   },
-  "186057": {
-   "ruta": "otome-game-no-heroine-de-saikyou-survival",
-   "estado": "Upcoming"
+  "185756": {
+   "ruta": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1790521200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790521260,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791676800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "185874": {
+   "ruta": "bleach-sennen-kessen-hen-kashin-tan",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1784991600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1784993400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1787961600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hulu",
+    "youtube",
+    "disney"
+   ],
+   "episodios": 10,
+   "duracion": 24
+  },
+  "185875": {
+   "ruta": "mahou-shoujo-lyrical-nanoha-exceeds-gun-blaze-vengeance",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783180800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783184400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 26
+  },
+  "186541": {
+   "ruta": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791117000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791122400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791072000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 13,
+   "duracion": 23
   },
   "186741": {
    "ruta": "himekishi-sama-no-himo",
@@ -121,6 +766,27 @@
     "conHora": true
    }
   },
+  "186742": {
+   "ruta": "toaru-anbu-no-item",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791036000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791559800,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 11,
+   "duracion": 23
+  },
   "186822": {
    "ruta": "kininatteru-hito-ga-otoko-ja-nakatta",
    "estado": "Upcoming",
@@ -128,6 +794,45 @@
     "ts": 1799416800,
     "conHora": true
    }
+  },
+  "186863": {
+   "ruta": "neko-to-ryuu",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782563400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782567000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "187260": {
+   "ruta": "kimi-ga-shinu-made-koi-wo-shitai",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783427400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783427460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 13,
+   "duracion": 23
   },
   "187303": {
    "ruta": "giant-ojousama",
@@ -137,13 +842,134 @@
     "conHora": true
    }
   },
+  "187316": {
+   "ruta": "gensou-suikoden",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791037800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791037860,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube"
+   ],
+   "episodios": 23,
+   "duracion": 25
+  },
   "187361": {
    "ruta": "garena-free-fire",
    "estado": "Upcoming"
   },
+  "187402": {
+   "ruta": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791032400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791032460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "bilibili",
+    "youtube"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "187538": {
+   "ruta": "black-torch",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783170000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783170060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783123200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "187918": {
    "ruta": "houkago-kitaku-biyori",
    "estado": "Upcoming"
+  },
+  "188139": {
+   "ruta": "futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783867500,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783871100,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1785024000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "hulu",
+    "disney",
+    "bilibili",
+    "netflix"
+   ],
+   "episodios": 11,
+   "duracion": 23
+  },
+  "188525": {
+   "ruta": "kore-kaite-shine",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783089000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783092600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783036800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "netflix"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "188546": {
    "ruta": "ore-to-yuu-nii",
@@ -161,6 +987,31 @@
     "conHora": true
    }
   },
+  "189123": {
+   "ruta": "tantei-wa-mou-shindeiru-season-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791376200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791379800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
   "189323": {
    "ruta": "shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su-3rd-season",
    "estado": "Upcoming",
@@ -168,6 +1019,100 @@
     "ts": 1799568000,
     "conHora": true
    }
+  },
+  "190569": {
+   "ruta": "tenmaku-no-jaadugar",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783175400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783180800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784332800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "191656": {
+   "ruta": "seitokai-ni-mo-ana-wa-aru",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791041400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791046800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1793404800,
+    "conHora": false
+   },
+   "plataformas": [
+    "oceanveil",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "191788": {
+   "ruta": "ao-ashi-2nd-season",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791100800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791104400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792281600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 24,
+   "duracion": 24
+  },
+  "192800": {
+   "ruta": "heroine-seijo-iie-all-works-maid-desu-hokori",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782307800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782311400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "193296": {
    "ruta": "tenkaichi",
@@ -190,6 +1135,141 @@
    },
    "episodios": 1
   },
+  "194219": {
+   "ruta": "oni-no-hanayome",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783179000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783184400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
+  "194829": {
+   "ruta": "youjo-senki-ii",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783513800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783517400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1788912000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "195516": {
+   "ruta": "kusuriya-no-hitorigoto-zoku-hen",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790949600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790953200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792108800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "netflix"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
+  "195539": {
+   "ruta": "cyberpunk-edgerunners-ii",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1792479600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1792479660,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792454400,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 10
+  },
+  "195571": {
+   "ruta": "shuiro-no-kamen",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791621000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791624600,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "duracion": 23
+  },
+  "195604": {
+   "ruta": "black-clover-2nd-season",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791036000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791039600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792195200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "bilibili"
+   ],
+   "duracion": 23
+  },
   "195787": {
    "ruta": "unmei-no-makimodoshi",
    "estado": "Upcoming"
@@ -199,6 +1279,69 @@
    "estado": "Upcoming",
    "episodios": 1
   },
+  "196017": {
+   "ruta": "grow-up-show-himawari-no-circus-dan",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783177200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783180800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783123200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "196218": {
+   "ruta": "ryoumin-0-nin-start-no-henkyou-ryoushu-sama",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783085400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783085460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "196219": {
+   "ruta": "mujikaku-seijo-wa-kyou-mo-muishiki-ni-chikara-wo-tare-nagasu",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782824400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782826200,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
   "196333": {
    "ruta": "hirayasumi",
    "estado": "Upcoming",
@@ -207,6 +1350,26 @@
     "conHora": true
    }
   },
+  "196356": {
+   "ruta": "ibitte-konai-gibo-to-gishi",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783531380,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783531680,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "youtube",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "197095": {
    "ruta": "kaketa-tsuki-no-mercedes-kyuuketsuki-no-kizoku-ni-tensei-shita-kedo-suteraresou-nanode-dungeon-wo-seiha-suru",
    "estado": "Upcoming",
@@ -214,6 +1377,31 @@
     "ts": 1799566200,
     "conHora": true
    }
+  },
+  "197178": {
+   "ruta": "one-piece-heroines",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783260900,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783267200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791849600,
+    "conHora": false
+   },
+   "plataformas": [
+    "crunchyroll",
+    "netflix",
+    "bilibili"
+   ],
+   "episodios": 1,
+   "duracion": 24
   },
   "197619": {
    "ruta": "kekkaishi-no-ichirinka",
@@ -228,6 +1416,90 @@
    "estado": "Upcoming",
    "episodios": 8
   },
+  "197715": {
+   "ruta": "lv999-no-murabito",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782918000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782921600,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "198409": {
+   "ruta": "sekai-saikyou-no-kouei-meikyuukoku-no-shinjin-tansakusha",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783256400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783256460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "198709": {
+   "ruta": "tefuda-ga-oome-no-victoria",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783436400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783436460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 9,
+   "duracion": 23
+  },
+  "198727": {
+   "ruta": "chitose-kun-wa-ramune-bin-no-naka-part-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791900000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791909000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 11,
+   "duracion": 23
+  },
   "198728": {
    "ruta": "kaze-wo-tsugumono",
    "estado": "Upcoming",
@@ -236,6 +1508,83 @@
     "conHora": true
    },
    "episodios": 13
+  },
+  "198946": {
+   "ruta": "clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783512000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783512060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783468800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "199007": {
+   "ruta": "zombie-sagashitemasu",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791037800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791039600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790985600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "199066": {
+   "ruta": "hanaori-san-wa-tensei-shite-mo-kenka-ga-shitai",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783789200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783791000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783728000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 24
   },
   "199152": {
    "ruta": "girls-band-cry-movie",
@@ -254,6 +1603,45 @@
     "conHora": true
    }
   },
+  "199340": {
+   "ruta": "seishun-buta-yarou-wa-dear-friend-no-yume-wo-minai",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1792108800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1803186000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1803168000,
+    "conHora": false
+   },
+   "episodios": 1,
+   "duracion": 118
+  },
+  "199408": {
+   "ruta": "buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tatakitsubushimasu",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783344600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783348200,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "199590": {
    "ruta": "matsurika-kanriden",
    "estado": "Upcoming",
@@ -267,6 +1655,65 @@
    "ruta": "youchien-wars",
    "estado": "Upcoming"
   },
+  "199748": {
+   "ruta": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783085400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783087200,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "200294": {
+   "ruta": "choujun-choujou-senpai",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791295200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791297000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "200455": {
+   "ruta": "yowaki-max-reijou-nano-ni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791124200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791124260,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "200578": {
    "ruta": "isshiki-san-wa-koi-wo-shiritai",
    "estado": "Upcoming",
@@ -276,10 +1723,100 @@
    },
    "episodios": 12
   },
+  "200637": {
+   "ruta": "kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-3rd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783258200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783260000,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784419200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "200927": {
    "ruta": "kusuriya-no-hitorigoto-3rd-season-part-2",
    "estado": "Upcoming",
    "episodios": 12
+  },
+  "201514": {
+   "ruta": "saijo-no-osewa-takane-no-hanadarake-na-meimonkou-de-gakuin-ichi-no-ojousama-seikatsu-nouryoku-kaimu-wo-kagenagara-osewa-suru-koto-ni-narimashita",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783186080,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783188600,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "202250": {
+   "ruta": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791045000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791050400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "202269": {
+   "ruta": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783339200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783341000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 24
   },
   "202282": {
    "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
@@ -306,6 +1843,109 @@
     "conHora": true
    }
   },
+  "203275": {
+   "ruta": "demons-crest",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1793966400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1793966460,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1793923200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "amazon"
+   ],
+   "duracion": 23
+  },
+  "203490": {
+   "ruta": "uchi-no-otouto-domo-ga-sumimasen",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1783090800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783096200,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 24,
+   "duracion": 23
+  },
+  "203880": {
+   "ruta": "reiwa-no-dara-san",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782995400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782995460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "204011": {
+   "ruta": "psyren",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791208800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791210600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792368000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "duracion": 23
+  },
+  "204060": {
+   "ruta": "tetsunabe-no-jan",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783240200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783242000,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "204363": {
    "ruta": "sakamoto-days-2nd-season",
    "estado": "Upcoming",
@@ -314,6 +1954,26 @@
     "conHora": true
    }
   },
+  "204389": {
+   "ruta": "yasei-no-last-boss-ga-arawareta-2nd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1790429400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790429460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "204579": {
    "ruta": "jirai-nan-desu-ka-chihara-san",
    "estado": "Upcoming",
@@ -321,6 +1981,34 @@
     "ts": 1799335560,
     "conHora": true
    }
+  },
+  "204650": {
+   "ruta": "tougen-anki-nikko-kegon-no-taki-hen",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790951400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790956800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792713600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "netflix",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "204747": {
    "ruta": "one-punch-man-3-part-2",
@@ -346,6 +2034,56 @@
     "conHora": true
    }
   },
+  "205896": {
+   "ruta": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791729000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791729060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792886400,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "205909": {
+   "ruta": "hotaru-no-yomeiri",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791556200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791561600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792713600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "206298": {
    "ruta": "medalist-movie",
    "estado": "Upcoming",
@@ -355,6 +2093,56 @@
    },
    "episodios": 1
   },
+  "206401": {
+   "ruta": "fx-senshi-kurumi-chan",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790857800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790857860,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790812800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "206521": {
+   "ruta": "world-is-dancing",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782738000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782739800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1787702400,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hidive",
+    "youtube"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
   "206798": {
    "ruta": "doukyo-shiteiru-kensei-no-onna-shishou-ga-kawaisugite-mainichi-shiawase-desu",
    "estado": "Upcoming",
@@ -362,6 +2150,74 @@
     "ts": 1798992300,
     "conHora": true
    }
+  },
+  "206814": {
+   "ruta": "dragon-ball-super-beerus",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791728160,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791734400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1794441600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "hulu",
+    "netflix"
+   ],
+   "duracion": 23
+  },
+  "207141": {
+   "ruta": "yani-neko",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783008000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783009800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784160000,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix",
+    "oceanveil"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "207191": {
+   "ruta": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791203400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791203460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "207251": {
    "ruta": "mairimashita-iruma-kun-if-episode-of-mafia",
@@ -372,6 +2228,16 @@
    },
    "episodios": 12
   },
+  "207327": {
+   "ruta": "doko-yori-mo-tooi-basho-ni-iru-kimi-e",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1791504000,
+    "conHora": true
+   },
+   "episodios": 1,
+   "duracion": 116
+  },
   "207328": {
    "ruta": "yuukyuu-no-gusha-asley-no-kenja-no-susume",
    "estado": "Upcoming",
@@ -379,6 +2245,55 @@
     "ts": 1798981200,
     "conHora": true
    }
+  },
+  "207329": {
+   "ruta": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791298800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791300600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791244800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "207674": {
+   "ruta": "ushiro-no-shoumen-kamui-san",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783096200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783096260,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1789603200,
+    "conHora": false
+   },
+   "plataformas": [
+    "oceanveil"
+   ],
+   "episodios": 12,
+   "duracion": 12
   },
   "207692": {
    "ruta": "namidaame-to-serenade",
@@ -392,6 +2307,89 @@
     "conHora": true
    }
   },
+  "207809": {
+   "ruta": "sora-wa-akai-kawa-no-hotori",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783441740,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783445400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 24,
+   "duracion": 23
+  },
+  "208025": {
+   "ruta": "dark-summoner-to-dekiteiru",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791130800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791130860,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1798588800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hidive"
+   ],
+   "episodios": 12,
+   "duracion": 12
+  },
+  "208044": {
+   "ruta": "rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1782399600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1782399660,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "208225": {
+   "ruta": "kimi-wo-aisuru-ki-wa-nai-to-itta-jiki-koushaku-sama-ga-nazeka-dekiai-shitekimasu",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783182600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783184400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "208369": {
    "ruta": "zeikin-de-katta-hon",
    "estado": "Upcoming"
@@ -403,6 +2401,27 @@
     "ts": 1799418600,
     "conHora": true
    }
+  },
+  "209219": {
+   "ruta": "tensei-goblin-dakedo-shitsumon-aru",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791205200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791205260,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "209221": {
    "ruta": "isekai-tensei-soudouki",
@@ -424,6 +2443,76 @@
    "ruta": "boku-no-kokoro-no-yabai-yatsu-3rd-season",
    "estado": "Upcoming"
   },
+  "209499": {
+   "ruta": "tank-chair",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791122400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791124200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1791072000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "amazon"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
+  "209502": {
+   "ruta": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791286200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791293400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "209504": {
+   "ruta": "suterare-seijo-no-isekai-gohan-tabi-kakure-skill-de-camping-car-wo-shoukan-shimashita",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783346400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783348200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1787097600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hidive",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
   "209661": {
    "ruta": "zatsuyou-fuyo-jutsushi-ga-jibun-no-saikyou-ni-kizuku-made",
    "estado": "Upcoming",
@@ -431,6 +2520,56 @@
     "ts": 1799020800,
     "conHora": true
    }
+  },
+  "209872": {
+   "ruta": "ranma-2024-3rd-season",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791042900,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791046800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790985600,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "209961": {
+   "ruta": "shibou-yuugi-de-meshi-wo-kuu-44-cloudy-beach",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783609200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783951200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1783900800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube",
+    "netflix"
+   ],
+   "episodios": 1,
+   "duracion": 89
   },
   "209980": {
    "ruta": "isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-2nd-season",
@@ -441,6 +2580,56 @@
    },
    "episodios": 12
   },
+  "209983": {
+   "ruta": "hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-2nd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783094400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783096200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1785888000,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "hidive"
+   ],
+   "episodios": 13,
+   "duracion": 23
+  },
+  "210031": {
+   "ruta": "seihantai-na-kimi-to-boku-2nd-season",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1783238400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1783240200,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1784419200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "amazon",
+    "youtube"
+   ],
+   "episodios": 13,
+   "duracion": 24
+  },
   "210199": {
    "ruta": "the-fable-2nd-season",
    "estado": "Upcoming",
@@ -448,6 +2637,29 @@
     "ts": 1799510100,
     "conHora": true
    }
+  },
+  "210482": {
+   "ruta": "jojo-no-kimyou-na-bouken-part-7-steel-ball-run-2nd-stage",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1790323200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790323260,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790294400,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 11,
+   "duracion": 25
   },
   "210945": {
    "ruta": "majo-to-youhei",
@@ -473,6 +2685,29 @@
    "ruta": "megane-tokidoki-yankee-kun",
    "estado": "Upcoming"
   },
+  "211308": {
+   "ruta": "the-ribbon-hero",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1786172400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1786172460,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1786147200,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 1,
+   "duracion": 109
+  },
   "211495": {
    "ruta": "boushoku-no-berserk-2nd-season",
    "estado": "Upcoming"
@@ -480,6 +2715,153 @@
   "211496": {
    "ruta": "kagurabachi",
    "estado": "Upcoming"
+  },
+  "211711": {
+   "ruta": "boku-no-hero-academia-i-am-a-hero-too",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1785682800,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1785686400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1785628800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 1,
+   "duracion": 6
+  },
+  "211778": {
+   "ruta": "sekai-saikyou-no-majo-hajimemashita",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791378000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791378060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792540800,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 23
+  },
+  "211877": {
+   "ruta": "kanojo-no-tomodachi",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791129900,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791129960,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1797638400,
+    "conHora": false
+   },
+   "plataformas": [
+    "oceanveil"
+   ],
+   "episodios": 12,
+   "duracion": 12
+  },
+  "212503": {
+   "ruta": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791476880,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791478800,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792627200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
+  "212799": {
+   "ruta": "marronnier-oukoku-no-shichinin-no-kishi",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791019500,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791039600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790985600,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "amazon"
+   ],
+   "episodios": 20,
+   "duracion": 25
+  },
+  "212888": {
+   "ruta": "overgeared",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1790519400,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790519460,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790467200,
+    "conHora": false
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 23
   },
   "213052": {
    "ruta": "dengeki-daisy",
@@ -497,6 +2879,29 @@
     "conHora": true
    }
   },
+  "213457": {
+   "ruta": "fool-night",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1795680000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1795680060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1795651200,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 12,
+   "duracion": 26
+  },
   "213497": {
    "ruta": "sudachi-no-maoujou",
    "estado": "Upcoming",
@@ -509,6 +2914,26 @@
    "ruta": "lona",
    "estado": "Upcoming"
   },
+  "213657": {
+   "ruta": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1791705600,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791707400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "hulu",
+    "disney"
+   ],
+   "episodios": 12,
+   "duracion": 24
+  },
   "213752": {
    "ruta": "marriagetoxin-2nd-season",
    "estado": "Upcoming",
@@ -516,6 +2941,29 @@
     "ts": 1799157600,
     "conHora": true
    }
+  },
+  "213805": {
+   "ruta": "koori-no-jouheki-2nd-season",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1790866560,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1790868600,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1790812800,
+    "conHora": false
+   },
+   "plataformas": [
+    "netflix"
+   ],
+   "episodios": 13,
+   "duracion": 23
   },
   "213877": {
    "ruta": "murcielago",
@@ -565,11 +3013,6 @@
    "ruta": "maiden-blood",
    "estado": "Upcoming"
   },
-  "216167": {
-   "ruta": "pokemon-wild-card",
-   "estado": "Upcoming",
-   "episodios": 1
-  },
   "216312": {
    "ruta": "boku-no-suki-na-hito-ga-suki-na-hito",
    "estado": "Upcoming"
@@ -602,17 +3045,21 @@
    "ruta": "tensei-shitara-slime-datta-ken-clayman-revenge",
    "estado": "Upcoming"
   },
-  "217331": {
-   "ruta": "tensei-shitara-slime-datta-ken-4th-season-part-2",
-   "estado": "Upcoming"
-  },
   "217457": {
    "ruta": "houkago-no-idol-ni-wa-himitsu-ga-aru",
    "estado": "Upcoming"
   },
-  "218216": {
-   "ruta": "nue-no-onmyouji",
-   "estado": "Upcoming"
+  "218039": {
+   "ruta": "demvamps",
+   "estado": "Ongoing",
+   "jpn": {
+    "ts": 1796988600,
+    "conHora": true
+   },
+   "plataformas": [
+    "youtube"
+   ],
+   "duracion": 1
   },
   "218439": {
    "ruta": "shiawase-kanako-no-koroshiya-seikatsu",
@@ -623,10 +3070,6 @@
    "estado": "Upcoming",
    "episodios": 12,
    "duracion": 23
-  },
-  "219265": {
-   "ruta": "shibatsuki-bukken",
-   "estado": "Upcoming"
   },
   "219548": {
    "ruta": "spirit-circle",
@@ -641,16 +3084,6 @@
    "ruta": "hidan-no-aria-corto",
    "estado": "Upcoming"
   },
-  "220558": {
-   "ruta": "koudo-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai",
-   "estado": "Upcoming"
-  },
-  "220559": {
-   "ruta": "esper-mami-2027",
-   "estado": "Upcoming",
-   "episodios": 24,
-   "duracion": 25
-  },
   "220599": {
    "ruta": "meitantei-conan-futari-no-sherlock",
    "estado": "Upcoming",
@@ -660,26 +3093,12 @@
    },
    "episodios": 1
   },
-  "220622": {
-   "ruta": "jojo-no-kimyou-na-bouken-4th-6th-stage",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1813910400,
-    "conHora": true
-   },
-   "episodios": 12,
-   "duracion": 27
-  },
   "220722": {
    "ruta": "kuru-hi-mo-neko-me-waku",
    "estado": "Upcoming"
   },
   "220877": {
    "ruta": "sumida-penguin-renai-hakusho",
-   "estado": "Upcoming"
-  },
-  "220957": {
-   "ruta": "futsuu-no-keion-bu",
    "estado": "Upcoming"
   }
  }

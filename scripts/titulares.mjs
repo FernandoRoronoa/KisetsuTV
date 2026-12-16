@@ -22,11 +22,13 @@ const ESPERA_429 = 20000;
 const espera = ms => new Promise(r => setTimeout(r, ms));
 const ORDEN = ["WINTER", "SPRING", "SUMMER", "FALL"];
 
+/** Aquí interesan la temporada en antena y las siguientes: lo que acabó ya no da titulares. */
 function temporadasObjetivo(n) {
-  const hoy = new Date(); let y = hoy.getUTCFullYear(); const m = hoy.getUTCMonth() + 1; let i;
-  if (m === 12) { i = 0; y++; } else if (m <= 2) i = 0; else if (m <= 5) i = 1; else if (m <= 8) i = 2; else i = 3;
+  const hoy = new Date(); const m = hoy.getUTCMonth() + 1;
+  const i = m <= 3 ? 0 : (m <= 6 ? 1 : (m <= 9 ? 2 : 3));
+  const y = hoy.getUTCFullYear();
   const out = [];
-  for (let k = 0; k < n; k++) { const j = i + k; out.push({season: ORDEN[j % 4], year: y + Math.floor(j / 4)}); }
+  for (let k = 0; k < n; k++) { const t = i + k; out.push({season: ORDEN[t % 4], year: y + Math.floor(t / 4)}); }
   return out;
 }
 

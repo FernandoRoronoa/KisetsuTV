@@ -26,11 +26,19 @@ const espera = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => (s || "").toLowerCase().normalize("NFKD")
   .replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "");
 
+/** Temporada en antena: invierno ene-mar, primavera abr-jun, verano jul-sep, otoño oct-dic. */
+function temporadaEnEmision() {
+  const hoy = new Date(); const m = hoy.getUTCMonth() + 1;
+  return {i: m <= 3 ? 0 : (m <= 6 ? 1 : (m <= 9 ? 2 : 3)), y: hoy.getUTCFullYear()};
+}
+
+/** Igual que la página: empieza una temporada antes de la que se emite. */
 function temporadasObjetivo(n) {
-  const hoy = new Date(); let y = hoy.getUTCFullYear(); const m = hoy.getUTCMonth() + 1; let i;
-  if (m === 12) { i = 0; y++; } else if (m <= 2) i = 0; else if (m <= 5) i = 1; else if (m <= 8) i = 2; else i = 3;
+  const a = temporadaEnEmision();
+  let j = a.i - 1, y = a.y;
+  if (j < 0) { j = 3; y--; }
   const out = [];
-  for (let k = 0; k < n; k++) { const j = i + k; out.push({season: ORDEN[j % 4], year: y + Math.floor(j / 4)}); }
+  for (let k = 0; k < n; k++) { const t = j + k; out.push({season: ORDEN[t % 4], year: y + Math.floor(t / 4)}); }
   return out;
 }
 
@@ -121,11 +129,12 @@ export async function main() {
       const prog = m.nextAiringEpisode || (m.airingSchedule && m.airingSchedule.nodes && m.airingSchedule.nodes[0]);
       return (m.status === "NOT_YET_RELEASED" || m.status === "RELEASING") && (!conFecha || !prog);
     });
-    if (!faltan.length) { console.log(`· ${t.slug}: AniList ya lo tiene todo`); continue; }
-
+    // La temporada se descarga igual aunque AniList tenga todas las fechas:
+    // de aquí salen también las pistas de emisión (sub, doblaje, plataformas).
     let lista;
     try { lista = await animeschedule(t.slug); consultadas++; }
     catch (e) { console.log(`· ${t.slug}: ${e.message} — se omite`); continue; }
+    if (!faltan.length) console.log(`· ${t.slug}: AniList ya tiene todas las fechas; solo pistas de emisión`);
 
     // los detalles se sacan de la misma descarga: no cuesta ni una petición más
     const idxTodos = new Map();

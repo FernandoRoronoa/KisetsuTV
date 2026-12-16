@@ -826,7 +826,8 @@ function panelHorarios(a) {
   const c = cuando(a);
 
   // 1 · emisión en Japón
-  const jpnTs = (d && d.jpn && d.jpn.ts) || (c.ts ? Math.floor(c.ts.getTime() / 1000) : null);
+  // manda el próximo episodio de AniList; el estreno de AnimeSchedule es el respaldo
+  const jpnTs = (c.ts ? Math.floor(c.ts.getTime() / 1000) : null) || (d && d.jpn && d.jpn.ts) || null;
   if (jpnTs) {
     grid.appendChild(tarjetaHorario(
       cuentaAtras(jpnTs, c.ep || 1, a.estado === "RELEASING"),
@@ -1258,9 +1259,13 @@ try { const v = localStorage.getItem("anitemp.view"); if (v) { S.view = v; const
 function indiceTemporadaActual() {
   if (!S.data) return -1;
   const orden = ["WINTER", "SPRING", "SUMMER", "FALL"];
-  const hoy = new Date(); let y = hoy.getFullYear(); const m = hoy.getMonth() + 1; let i;
-  if (m === 12) { i = 0; y++; } else if (m <= 2) i = 0; else if (m <= 5) i = 1; else if (m <= 8) i = 2; else i = 3;
-  return S.data.temporadas.findIndex(t => t.season === orden[i] && t.year === y);
+  const a = temporadaEnEmision();
+  return S.data.temporadas.findIndex(t => t.season === orden[a.i] && t.year === a.y);
+}
+/* Con qué temporada abrir: la que se emite; si no estuviera, la primera. */
+function temporadaInicial() {
+  const i = indiceTemporadaActual();
+  return i >= 0 ? i : 0;
 }
 function irATemporada(i) {
   if (!S.data || i < 0) return;
@@ -1310,12 +1315,25 @@ const TTL_FECHAS = 60 * 1000;              // fechas aún sin confirmar: cada mi
 const CACHE = "kisetsu.cache.v1";
 const ES_SEASON = {WINTER:"Invierno", SPRING:"Primavera", SUMMER:"Verano", FALL:"Otoño"};
 
+/* Temporada que se está emitiendo: invierno ene-mar, primavera abr-jun,
+   verano jul-sep, otoño oct-dic. */
+function temporadaEnEmision(hoy) {
+  const m = (hoy || new Date()).getMonth() + 1;
+  const y = (hoy || new Date()).getFullYear();
+  const i = m <= 3 ? 0 : (m <= 6 ? 1 : (m <= 9 ? 2 : 3));
+  return {i, y};
+}
+
+/* La lista arranca una temporada antes de la que se emite, para no perder de
+   vista la que acaba de terminar. Así, la que está en antena queda siempre la
+   segunda, y al cambiar de trimestre la anterior sigue ahí. */
 function temporadasObjetivo(n) {
   const orden = ["WINTER", "SPRING", "SUMMER", "FALL"];
-  const hoy = new Date(); let y = hoy.getFullYear(); const m = hoy.getMonth() + 1; let i;
-  if (m === 12) { i = 0; y++; } else if (m <= 2) i = 0; else if (m <= 5) i = 1; else if (m <= 8) i = 2; else i = 3;
+  const act = temporadaEnEmision();
+  let j = act.i - 1, y = act.y;
+  if (j < 0) { j = 3; y--; }
   const out = [];
-  for (let k = 0; k < n; k++) { const j = i + k; out.push({season: orden[j % 4], year: y + Math.floor(j / 4)}); }
+  for (let k = 0; k < n; k++) { const t = j + k; out.push({season: orden[t % 4], year: y + Math.floor(t / 4)}); }
   return out;
 }
 
@@ -1549,9 +1567,9 @@ function aplicarExtra() {
 function pendientes() {
   if (!S.data) return [];
   const ahora = Date.now();
-  const grupos = [[], [], []];   // 0: temporada en pantalla · 1: temporada en curso y la siguiente · 2: resto
+  const grupos = [[], [], []];   // 0: temporada en pantalla · 1: la que se emite y la siguiente · 2: resto
   S.data.temporadas.forEach((t, i) => {
-    const g = i === S.season ? 0 : (i <= 1 ? 1 : 2);
+    const g = i === S.season ? 0 : (i <= 2 ? 1 : 2);
     t.animes.forEach(a => {
       if (a.estado !== "NOT_YET_RELEASED" && a.estado !== "RELEASING") return;
       const conFecha = !!(a.estreno && a.estreno.y && a.estreno.m && a.estreno.d);
@@ -1658,7 +1676,7 @@ function arrancarSondeo() {
     S.data = cache.datos;
     const h0 = location.hash.replace("#", "");
     const i0 = S.data.temporadas.findIndex(t => slug(t.nombre) === h0);
-    S.season = i0 >= 0 ? i0 : 0;
+    S.season = i0 >= 0 ? i0 : temporadaInicial();
     $("#out").innerHTML = "";
     pintarTodo(false);
   }
@@ -1668,7 +1686,7 @@ function arrancarSondeo() {
       S.data = datos; guardarCache(datos);
       const h = location.hash.replace("#", "");
       const i = S.data.temporadas.findIndex(t => slug(t.nombre) === h);
-      if (i >= 0) S.season = i;
+      S.season = i >= 0 ? i : (cache ? S.season : temporadaInicial());
       $("#out").innerHTML = "";
       pintarTodo(!!cache);
     } catch (e) {
