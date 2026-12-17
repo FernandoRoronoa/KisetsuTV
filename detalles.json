@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:01:10.371Z",
+ "generado": "2026-12-17T10:11:41.352Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -2261,14 +2261,6 @@
    },
    "episodios": 1,
    "duracion": 116
-  },
-  "207328": {
-   "ruta": "yuukyuu-no-gusha-asley-no-kenja-no-susume",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1798981200,
-    "conHora": true
-   }
   },
   "207329": {
    "ruta": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
