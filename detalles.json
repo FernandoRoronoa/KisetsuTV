@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:11:41.352Z",
+ "generado": "2026-12-17T16:32:39.149Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -225,11 +225,6 @@
     "ts": 1799847000,
     "conHora": true
    },
-   "dub": {
-    "existe": true,
-    "ts": 1799798400,
-    "conHora": false
-   },
    "episodios": 12
   },
   "169581": {
@@ -403,11 +398,6 @@
    "jpn": {
     "ts": 1799506800,
     "conHora": true
-   },
-   "dub": {
-    "existe": true,
-    "ts": 1799452800,
-    "conHora": false
    }
   },
   "178083": {
@@ -997,6 +987,14 @@
     "conHora": true
    }
   },
+  "189121": {
+   "ruta": "bang-dream-it-s-mygo-ave-mujica-zoku-hen",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799418600,
+    "conHora": true
+   }
+  },
   "189123": {
    "ruta": "tantei-wa-mou-shindeiru-season-2",
    "estado": "Ongoing",
@@ -1028,11 +1026,6 @@
    "jpn": {
     "ts": 1799568000,
     "conHora": true
-   },
-   "dub": {
-    "existe": true,
-    "ts": 1799539200,
-    "conHora": false
    }
   },
   "190569": {
@@ -1844,11 +1837,6 @@
     "ts": 1799847000,
     "conHora": true
    },
-   "dub": {
-    "existe": true,
-    "ts": 1799798400,
-    "conHora": false
-   },
    "episodios": 12
   },
   "202503": {
@@ -2119,7 +2107,7 @@
   },
   "206401": {
    "ruta": "fx-senshi-kurumi-chan",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790857800,
     "conHora": true
@@ -2416,11 +2404,6 @@
    "jpn": {
     "ts": 1799418600,
     "conHora": true
-   },
-   "dub": {
-    "existe": true,
-    "ts": 1799366400,
-    "conHora": false
    }
   },
   "209219": {
@@ -2894,11 +2877,6 @@
    "jpn": {
     "ts": 1799505000,
     "conHora": true
-   },
-   "dub": {
-    "existe": true,
-    "ts": 1799452800,
-    "conHora": false
    }
   },
   "213106": {
@@ -2942,11 +2920,6 @@
    "jpn": {
     "ts": 1799073000,
     "conHora": true
-   },
-   "dub": {
-    "existe": true,
-    "ts": 1799020800,
-    "conHora": false
    }
   },
   "213655": {
