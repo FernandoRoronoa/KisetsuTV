@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:32:39.149Z",
+ "generado": "2026-12-18T09:25:18.426Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -2937,6 +2937,11 @@
     "existe": true,
     "ts": 1791707400,
     "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1800576000,
+    "conHora": false
    },
    "plataformas": [
     "apple",

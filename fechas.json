@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:32:39.149Z",
+ "generado": "2026-12-18T09:25:18.426Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
@@ -18,14 +18,6 @@
    "ts": 1799366400,
    "ruta": "sekiro-no-defeat",
    "titulo": "Sekiro: No Defeat"
-  },
-  "199590": {
-   "y": 2027,
-   "m": 1,
-   "d": 5,
-   "ts": 1799157600,
-   "ruta": "matsurika-kanriden",
-   "titulo": "Matsurika Kanriden"
   },
   "209661": {
    "y": 2027,
