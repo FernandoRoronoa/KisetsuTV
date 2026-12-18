@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T09:25:18.426Z",
+ "generado": "2026-12-18T15:53:43.421Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1190,7 +1190,7 @@
   },
   "195516": {
    "ruta": "kusuriya-no-hitorigoto-zoku-hen",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790949600,
     "conHora": true
@@ -1880,7 +1880,7 @@
   },
   "203490": {
    "ruta": "uchi-no-otouto-domo-ga-sumimasen",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1783090800,
     "conHora": true
@@ -1996,7 +1996,7 @@
   },
   "204650": {
    "ruta": "tougen-anki-nikko-kegon-no-taki-hen",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790951400,
     "conHora": true
