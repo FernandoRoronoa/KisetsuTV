@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T14:36:56.173Z",
+ "generado": "2026-12-19T18:46:44.425Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -229,7 +229,7 @@
   },
   "169581": {
    "ruta": "magical-explorer",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791039600,
     "conHora": true
@@ -1790,7 +1790,7 @@
   },
   "202250": {
    "ruta": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791045000,
     "conHora": true
@@ -2540,7 +2540,7 @@
   },
   "209872": {
    "ruta": "ranma-2024-3rd-season",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791042900,
     "conHora": true
