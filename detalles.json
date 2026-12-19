@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T23:42:57.884Z",
+ "generado": "2026-12-19T14:36:56.173Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -528,7 +528,7 @@
   },
   "180894": {
    "ruta": "romelia-senki",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791028800,
     "conHora": true
@@ -654,14 +654,6 @@
   "185657": {
    "ruta": "skip-to-loafer-2nd-season",
    "estado": "Upcoming"
-  },
-  "185697": {
-   "ruta": "arcanadea",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1799512200,
-    "conHora": true
-   }
   },
   "185756": {
    "ruta": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
@@ -869,7 +861,7 @@
   },
   "187402": {
    "ruta": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791032400,
     "conHora": true
@@ -1665,7 +1657,11 @@
   },
   "199597": {
    "ruta": "youchien-wars",
-   "estado": "Upcoming"
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1807365600,
+    "conHora": true
+   }
   },
   "199748": {
    "ruta": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
@@ -1765,6 +1761,10 @@
   "200927": {
    "ruta": "kusuriya-no-hitorigoto-3rd-season-part-2",
    "estado": "Upcoming",
+   "jpn": {
+    "ts": 1806674400,
+    "conHora": true
+   },
    "episodios": 12
   },
   "201514": {
@@ -1957,6 +1957,11 @@
    ],
    "episodios": 12,
    "duracion": 23
+  },
+  "204361": {
+   "ruta": "shin-kochira-katsushikaku-kameari-kouenmae-hashutsujo",
+   "estado": "Upcoming",
+   "episodios": 12
   },
   "204363": {
    "ruta": "sakamoto-days-2nd-season",
@@ -2249,6 +2254,14 @@
    },
    "episodios": 1,
    "duracion": 116
+  },
+  "207328": {
+   "ruta": "yuukyuu-no-gusha-asley-no-kenja-no-susume",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798981200,
+    "conHora": true
+   }
   },
   "207329": {
    "ruta": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
@@ -2718,7 +2731,11 @@
   },
   "211496": {
    "ruta": "kagurabachi",
-   "estado": "Upcoming"
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1806759000,
+    "conHora": true
+   }
   },
   "211711": {
    "ruta": "boku-no-hero-academia-i-am-a-hero-too",
@@ -2990,6 +3007,10 @@
     "conHora": true
    }
   },
+  "213929": {
+   "ruta": "7-nin-no-nemuri-hime",
+   "estado": "Upcoming"
+  },
   "214049": {
    "ruta": "kizuguchi-to-houtai",
    "estado": "Upcoming",
@@ -3127,8 +3148,9 @@
    "estado": "Upcoming"
   },
   "221292": {
-   "ruta": "nozomanu-fushi-no-boukensha-2nd-season",
-   "estado": "Upcoming"
+   "ruta": "tougen-anki-nikko-kegon-no-taki-hen-part-2",
+   "estado": "Upcoming",
+   "episodios": 12
   }
  }
 }
