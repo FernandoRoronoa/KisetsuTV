@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T18:46:44.425Z",
+ "generado": "2026-12-20T10:27:19.131Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1268,6 +1268,7 @@
     "crunchyroll",
     "bilibili"
    ],
+   "episodios": 13,
    "duracion": 23
   },
   "195787": {
