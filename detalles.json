@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T15:45:32.297Z",
+ "generado": "2026-12-20T19:37:36.725Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -2347,7 +2347,7 @@
   },
   "208025": {
    "ruta": "dark-summoner-to-dekiteiru",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791130800,
     "conHora": true
@@ -2790,7 +2790,7 @@
   },
   "211877": {
    "ruta": "kanojo-no-tomodachi",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791129900,
     "conHora": true
