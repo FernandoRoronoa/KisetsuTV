@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T10:27:19.131Z",
+ "generado": "2026-12-20T15:45:32.297Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1706,7 +1706,7 @@
   },
   "200455": {
    "ruta": "yowaki-max-reijou-nano-ni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791124200,
     "conHora": true
@@ -2463,7 +2463,7 @@
   },
   "209499": {
    "ruta": "tank-chair",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791122400,
     "conHora": true
