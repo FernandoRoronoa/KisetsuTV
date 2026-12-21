@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T23:53:07.901Z",
+ "generado": "2026-12-21T09:40:17.783Z",
  "fuente": "Google Noticias",
  "idioma": "es-419/MX",
  "anime": {
@@ -17,6 +17,12 @@
     "d": "2026-12-17T12:46:31.000Z"
    },
    {
+    "t": "Witch on the Holy Night: la nueva imagen de ufotable enfrenta a Aoko y Soujyuro | #Anime #WitchOnTheHolyNight #ufotable - MultiAnime.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1hNSVdXWU1ZU0VDNGFMNlR5dU14a2VSamlNNGIxM0NKT29Fclc2UVFycHhZQnctX3k5Mm1UTXdDZzA5OU1CSTZkSjQ5VmRCOEIxWFFJaU5ZNUdLdnJ3a0FOWXhxRTVTa3FzMl9uUkRsNnZDWVVtLXZWcUdzQ25VWnB2SjRRUzUwV3VRTVJlY2dqcExHaDJrNk9fMDg2MWlsWXJEYg?oc=5",
+    "f": "MultiAnime.com.mx",
+    "d": "2026-12-18T09:57:05.000Z"
+   },
+   {
     "t": "El anime Witch on the Holy Night anuncia una secuela - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGdRcGxwX1czWHh4Rk03VHUydF9fZDJOUF9zNWFQdEFMR1I0a1pqSkhkZ3Q5VUJOclFIczhic3FYUzdzOGhFbnlNc0tnRElvNVBWWl9EcHZsRjdjZGRRYUpFZFlraHQxblVJeXc1TDRaS1FPQ0NUWElhaGtzaldQNHZ3UVIyNVN4bVhkRi15SlV5NnNkRXllZTdR?oc=5",
     "f": "Crunchyroll",
@@ -27,12 +33,6 @@
     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPME8xN1FDeUtDblZLdDV3cnB2RHU2ZmV0RTZlbmllUGw0TjFTUi1yUHlnVXlDSExfWWtLQ2dYSmF5ZEQxMWZsUWJGc3lpaXc3N282Z19QaHpxM1N4ZkV4VlhYVHJ6TXg2SWZkalVGUGxITlF6QWozeDROMjZZak9VUi1OcU9ZZWplNmNSajE5Zy1WN3VaTjhibWl2aVJLMFNkMXBvSUNYbGRFLUNKRmtiVWlYYm56NUhUT3E2aF9ENA?oc=5",
     "f": "Animation Magazine",
     "d": "2026-09-10T07:00:00.000Z"
-   },
-   {
-    "t": "Witch on the Holy Night estrena tráiler con doblaje en inglés: reparto y fecha en México | #Anime #WitchOnTheHolyNight #ufotable - MultiAnime.com.mx",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMXAzcVh0UXBXT2tlemlMeWROMnhVcHVkYzAwRWtQaVRkM3oxLThiMEZ4OURVXzFGNzRub3lQTWdic19MNUZUdFlyVFd2T2xKYmJjU01JbUY2dElXd0lTSE1iZXpJUHZLTzhkV0NaM0lqOXBjRndKXzE0bTFQOTdqeDhrUmgtN1ZUci1CWVJZbkJUUHA0dXdsSG1YVGprSVhzMVFKTkIyNnBacFk?oc=5",
-    "f": "MultiAnime.com.mx",
-    "d": "2026-12-11T16:44:18.000Z"
    },
    {
     "t": "Los creadores de 'Kimetsu no Yaiba' cambian los demonios por brujas en su nueva película. 'Witch on The Holy Night' confirma su fecha de estreno en pantalla grande - Espinof",
@@ -50,7 +50,7 @@
     "t": "[España] Witch on the Holy Night estrena el tráiler de su doblaje al castellano - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlZpVVEzbjkzY2ZtbHlTRjF0bEM5MlRkZFktRlBjQVlGZG5VbU90T05BNFRDd1loaEdzazV1OTJMcWJqSXhYYklic1MyTU5jaW9LVzBFdGlVdW9vS1UtVHNISjhVT05tcC0yT0JKNlZuY3V3SG5aVTlfajBjdUtpanZGeWl6T1YyWjVUeEJtVzg5S1VrWTREWkpmV0d1NnFaTkFxZGk5YjlkNlRMSGJRb245UQ?oc=5",
     "f": "Crunchyroll",
-    "d": "2026-12-11T14:30:00.000Z"
+    "d": "2026-12-11T08:00:00.000Z"
    }
   ],
   "152677": [
@@ -307,12 +307,6 @@
     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFBxQWM3SE14ZnEtMTcyTjdJSHczZEdGZ2pqeXdxRDRGV2dYcmxQZ2pFNXYxTVFKRVZYVGh3RzZrX3RNUDZqbWpVSHNSTWp6MXpFS0NHSVpQa1pIbzhJMk9DaTRzUWsxVGxSS3VUSkxHSVZhWS1mWDdDSUZwR2xldjJ4TzZOQ1dXSHBtbUJfZm41WS1wYXlkUXpSNi13NVBQM2pMeFRtVlYyWDREcGxIZVQzVUowSzhXb0ktaWRuZFbSAcYBQVVfeXFMT3R6VWJSQ0tfWGl4OVNfU0MxMk1MbXNrcFRkT2twUC1CU2RvM05IbzBpeHkteEczOExFaUlTTnRKdkNUNDNNQTlzN1hBSERpemZUNzVKa2xLb1BHbXdRbldqWTdhc0N5Q0lUdEJsTUJOcVNocWo2dkw4YUF5TG1hUlA3Z1dsLVRuV0sxQXd3dzJVSTNSUW9oeW02Y0loSVVseVpuUWk0N00xaUtVbjN5aUctQVR3bEVYUXdWWEIxc2VMMm9zMUhB?oc=5",
     "f": "Las Provincias",
     "d": "2026-10-29T07:00:00.000Z"
-   },
-   {
-    "t": "'Mashle: Magic and Muscles' estrenará su tercera temporada en Crunchyroll en enero de 2027 - Best Movie España",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96S0M4VzE4RTA2eWdXR1B3Nzd3XzMtRWR0UWppRWlNSEhkVTRIU2c1czIwaktocmpZZkpRYlRqZVJyZXJEZFdXdHQ5dExNNUtVMV9BeTdsa3J4RWxLNy1INS1sTm16SjB1a0FtYkVseGo?oc=5",
-    "f": "Best Movie España",
-    "d": "2026-10-30T07:00:00.000Z"
    },
    {
     "t": "MASHLE: Magic And Muscles: The Tri-Magicathlon Divine Visionary Final Exam Arc: Crunchyroll presenta un nuevo avance - Anime, Manga y TV",
@@ -598,7 +592,7 @@
     "t": "A Tale of the Secret Saint presenta nueva imagen del arco Sutherland | #Anime #SecretSaint #SutherlandArc - MultiAnime.com.mx",
     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWY2bVBpTjNJX1dRX0lzWHkxcEZ2cFkydHc5RzRnQk5XeXBCdzNOcm5YS0pIbDVXRm5uaGd0SW9HaGI1UkNvM2Q2RXRrTUk0N29ZZk1KbDJsYzhQRXozZ0thUjFMSzlxMFl5ekpGNGN3RlNKNnJ6b3h4Q2JER2NyQjZfNkV2b0R6SlZ4bE0yekNSRHA0LWhyUA?oc=5",
     "f": "MultiAnime.com.mx",
-    "d": "2026-11-21T23:42:46.000Z"
+    "d": "2026-11-21T08:00:00.000Z"
    },
    {
     "t": "A Tale of the Secret Saint estrena imagen referente al arco Sutherland - Crunchyroll",
@@ -650,7 +644,7 @@
    },
    {
     "t": "Blue Box muestra fragmentos de opening y ending para la temporada 2 - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEw3bU5KYWlNQ1dOblllbmthMHFoQWJ0ZDEwRlhTVWVfeXhISWNnOVFZa053TWNNTFg1MzJrSnRyRlhCX3F0UGMxcldXY3phd3R1ejFqZDE0bXRqRGZIYzhUakRKR2Z2c3VsRklGRVlRYy1wemtsdnlRWVZyek1Zcy1UZUdrdDNSQ3JEWERuWmRpNUUwMmNCRHlsZHRvb2lhbmpweQ?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGRuUnBtSTJLQi11bjkwdmtZZkloUEFPLTU2ejRwU2NZM0dFOHVRRTBUc3NtQ1hGT1NpNm1FV1FUQVd3akJuWUdiUWJDSk5aeWo3N0w1a0ZLUXNhX1BNSHEwVmtHWmwtWUE5NnF0MURBTUZlRVQ2M0U1RGdOUnpTcTBteEJxRnoyTm8teEs4dEduRG9Rby1wSy0tLVpkMU43?oc=5",
     "f": "Crunchyroll",
     "d": "2026-08-25T07:00:00.000Z"
    },
@@ -765,16 +759,16 @@
   ],
   "191788": [
    {
-    "t": "AOASHI Season 2 Second Cour Set for April 2027 - AnimeTV チェーン",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42RjF5bEpETHkxVDlVN0NILVV1Nk5CaGRWWng5T2tqNG53dEo2ZkJSbXdDRVRTMXhuNjlFTmJhdXB1TGZ5VFpxVTBnemRJM0hlOTN1cTdmMWtLa1dTUGRYMGVELVVzYkJHZGNhS1lmakdTVDYzdDVJNUdB?oc=5",
-    "f": "AnimeTV チェーン",
-    "d": "2026-12-20T09:33:39.000Z"
-   },
-   {
     "t": "Aoashi muestra fragmentos de opening y ending para su temporada 2 (parte 1) en un nuevo tráiler - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYld1TUJNOUhuVlhyanRSVVNSbGE4TEFSZDdaT0U2WTlYNTBrdVNNeDNBMmZTYnhuRmhCeHg1QnhKWVJuNHFONjlRWlllWkRQS0xEaE1iWGw2dnNKRnhjTnhab0g0S0FaM2hRNU1sTnRfdnRhN1NPSFdlenV1eF9Fci11N2FLZHps?oc=5",
     "f": "Crunchyroll",
     "d": "2026-09-01T07:00:00.000Z"
+   },
+   {
+    "t": "AOASHI Season 2 Second Cour Set for April 2027 - AnimeTV チェーン",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42RjF5bEpETHkxVDlVN0NILVV1Nk5CaGRWWng5T2tqNG53dEo2ZkJSbXdDRVRTMXhuNjlFTmJhdXB1TGZ5VFpxVTBnemRJM0hlOTN1cTdmMWtLa1dTUGRYMGVELVVzYkJHZGNhS1lmakdTVDYzdDVJNUdB?oc=5",
+    "f": "AnimeTV チェーン",
+    "d": "2026-12-20T09:33:39.000Z"
    },
    {
     "t": "Aoashi Season 2 presenta sus nuevas canciones antes del estreno japonés del 4 de octubre - jeu.video",
@@ -799,6 +793,18 @@
     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hdzNkbFlvS2ptbGotUzhIWmtWV052a1l6a0stUzF4LVVzTm1zM2ZueWFfY2tYZU00eGh5VFlQQWNuSFRWX1JRYnZlSU5vd2JCczhNMDJ2XzI?oc=5",
     "f": "ABEMA TIMES",
     "d": "2026-09-04T07:00:00.000Z"
+   },
+   {
+    "t": "Todo lo que necesitas saber antes de Aoashi Temporada 2 - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0FFRjJTNS1MOUJLTjFsczhGM0dtYjBmdl94cXRZaUhGNVJXaVdIUDZQMGNFVHNlQjJJRkJjYTBzeS1maG9CWXIwemxNN2hUQTMwbTZhSlBhZHFYY1R2YTVwOV93LTVqVVpKbW1TLVF6WlJJdmpQM3dyckNOUkxfMm42N3dzLUtHRWV1ZUExNWNON2t3NlNYU2w1Qk9ETU8zS3pQNUJwSQ?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-10-04T07:00:00.000Z"
+   },
+   {
+    "t": "Aoashi temporada 2 parte 1 estrena ending sin créditos - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdkphTzBkb2F4SFppRm5TQTBpYWZkVWNneGdxak9vM2FsZTJFejd1OGl6QS12X3VlYlBHM2lMSkpVaDdnSXRkbjM2Tm1CempKc0lxRjAtUzExcS1fUERfb0psUFRoQ0VXZGhkblNZUlpLamVFckFEeEFfdmw2anZpTUdjVkZaV0pMblNlaWJTX0hBdw?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-10-06T07:00:00.000Z"
    }
   ],
   "194213": [
@@ -889,16 +895,16 @@
     "d": "2026-12-05T08:00:00.000Z"
    },
    {
-    "t": "¿Cuándo se estrena La temporada 3 de The Apothecary Diaries en Crunchyroll? - MUNDIARIO",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmdBbm5jN3dVRTgwSFlSdEdtdWZDWGQxSmVwNEl1VkcxQnhQbFJfQ1lLWG5ST3ZxeXRVdF9hcWhhclpiZXFTN3FOQmhTNi13ZnM5WS1NZ3liSWZ0b19hcVptZ3lIRE5PaG9XWjRWWlJ5QTJFWUdMYTZiaVUyUGV4c2tENG5jNUlfck9UekJnWTRQSXgtYXRLcl9xRDBFTzM1MVZNZlprZm9qbHhwUTNKY3hwRnZUOUcyODRjQTVJXzjSAcYBQVVfeXFMT0tTSlAtRGRuRXZjM1QzZnJ5VndjbVEya2ZRYUFWWVhKdllCdEZ4d1lBZjJkMGdEZjdfZTl1OWs3TGZubHp2Z0JIZVF4NUg0bHVGaDBPa0FUUVJvTGluTWNDYXVtYTRmeDNTZEI1Sm5lUjVxWkpTMDMzaldsdkdLeUo3OHRhLXlIZlYwOGtqS1Bsd0MtVnpfLWhIWjR5Q1F4NnBaWFEtX3BtSWQ1cXVrYU1BTEg2ckhjMHI0QVY3V1R3a0dDTHVR?oc=5",
-    "f": "MUNDIARIO",
-    "d": "2026-08-23T07:00:00.000Z"
-   },
-   {
     "t": "The Apothecary Diaries Temporada 3 presenta su ending en un nuevo tráiler - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3BVM1ZuSmNsSXIxX0NRNUF1a1lYb2Uzb1JqaXE4R3o1alVJTndJR2pyNlJqZ1hHeGRTRUhDZmxfVEFuV040SGd6b0VNdjF0bmt6OTVtOW15Ym5CNDJDZzNNRFRSanBzVDdYU21hWVRTcVFJSFdER3BKSzYxU3NIaFMtWmtVNjI4YUxKLUNzZEFaZXpPcnNJMnhJN0FfUThpeFNEVGQzd1JJcnZuS1RaNnVB?oc=5",
     "f": "Crunchyroll",
     "d": "2026-09-25T07:00:00.000Z"
+   },
+   {
+    "t": "The Apothecary Diaries Season 3, Episode 9 Recap, “Problems Accumulate” - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54RUZWMmRkaHJ3ak9NdzN5cFFMSkY2cmN6WWZTQzFGSThmNm9lcjhYR3djTkcwUmJxN3gtUG9GS1dyNnpkd3JHS3lmMG81RXAtakxGOFNtbTRmVHpCMVl4ZG55cG5JZw?oc=5",
+    "f": "IMDb",
+    "d": "2026-12-01T00:53:05.000Z"
    }
   ],
   "195539": [
@@ -906,7 +912,7 @@
     "t": "Cyberpunk: Edgerunners 2 vuelve a ser el anime más visto de Netflix - Softonic",
     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXpxQmRySms3TmlfN2tuNk9ndkhQWkwwYWh6M1ZvVjdhMURjdEZZd0FYNzgyWUJvVlc4VWEyMmpTUXI0Yjl2WHJHUElyYlBPdW9zRWlDWmEyS1EtalRPbG5QWUt5MXBqbEhvMUxkZUdRYUVkSmZDZTRSVGZZTG5OTWhzMnJBSG9xajFCWUdfbENHNF9WcW81TzE0M0ZEWXpJTW9N?oc=5",
     "f": "Softonic",
-    "d": "2026-12-11T10:21:36.000Z"
+    "d": "2026-12-11T08:00:00.000Z"
    },
    {
     "t": "'Cyberpunk Edgerunners 2' deslumbra a nivel visual, pero me apena que el anime de Netflix no me haya enganchado tanto como la anterior temporada - Espinof",
@@ -1003,12 +1009,6 @@
   ],
   "195604": [
    {
-    "t": "Black Clover estrena imagen de Yami y Nacht peleando en la temporada 2 - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0x1dVhaOHhuMTBmaGY1ZTZ0bnZlelgxbjNHM1hRZFNxM1cwRUlHRjZxUmF5Y0N6RThpNV9fdDRNQlRsZEg4aEd1OFgyTFVQXzFkaWd1WWdlS3k5N3NmWW9DLUZsaExsbTBVYTRvTFRVRmVjQVc4ZWJzWGF6b2N6RnNlb1hRUldHeFJEeE5KQWpLdEJDQU1VNXZxcUxWMzlz?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-12-19T19:44:00.000Z"
-   },
-   {
     "t": "Black Clover Season 2 Anime Visual Has Yuno Ready to Finish the Fight - IMDb",
     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VMjc2Y1ZoMC1UQjlBZjdpbEF6RnNQdlFuUTJndzR3TVgwZWg2VkxaelpmNFpfTHNUSEhxT1NabGZOcU5UUmhGNDB1S040MnFhQmw4dFpR?oc=5",
     "f": "IMDb",
@@ -1019,6 +1019,12 @@
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXhDcjhpSTQtTzUzMmhwbi1hWEw5X0xKV0xnWnR4VS1ocUEyODg2Q1NnNG1McWhqdDdyVk1JSnhPV0xwMUtZWVY4QXRBNlg1THZlUW1acmtRUlA3UUhUb2hicEFDQkF5YkdjYU9TbEs2bFhnSFRSVFlaT1AtaVR0Ui1oWUNoMlRDbmhVajVKdm4tUDZfRGMtejBCVTQ?oc=5",
     "f": "Crunchyroll",
     "d": "2026-11-29T08:00:00.000Z"
+   },
+   {
+    "t": "[Latinoamérica] Elenco y staff para el doblaje latino de Black Clover temporada 2 - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZE9VLURpNVB0dXBUcVg3TFdUeS1NREZ3eThzdjltYmNfTHhuWG5lV1NudXVmUzJiWXNWOXgzQ3NuT0RWMXZzaGJkS1MzMFRER3g5akZSOF9PRmpDUzFoOGVCcFpUUk1PbU1jQktOeGZGd0FyVVlmZWVfTlJxWjhZS0hwcDgxeTJPRkNsTUNVSVYtYnJMXzhRZDhUTHdHQVNCdGhaVGdR?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-10-24T07:00:00.000Z"
    },
    {
     "t": "Black Clover Season 2 estrena sus videos de opening y ending sin créditos | #Anime #BlackClover #Shonen - MultiAnime.com.mx",
@@ -1033,12 +1039,6 @@
     "d": "2026-10-20T15:01:53.000Z"
    },
    {
-    "t": "[Latinoamérica] Elenco y staff para el doblaje latino de Black Clover temporada 2 - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZE9VLURpNVB0dXBUcVg3TFdUeS1NREZ3eThzdjltYmNfTHhuWG5lV1NudXVmUzJiWXNWOXgzQ3NuT0RWMXZzaGJkS1MzMFRER3g5akZSOF9PRmpDUzFoOGVCcFpUUk1PbU1jQktOeGZGd0FyVVlmZWVfTlJxWjhZS0hwcDgxeTJPRkNsTUNVSVYtYnJMXzhRZDhUTHdHQVNCdGhaVGdR?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-10-24T07:00:00.000Z"
-   },
-   {
     "t": "Black Clover Season 2 presenta una nueva imagen antes de su estreno en octubre | #Anime #BlackClover #Shonen - MultiAnime.com.mx",
     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVWhLbUw5WTZuTHB0ZmtMRnQyaFlwanI5LTNGREFDYno3cHZyOE81U3BISG5jU2RoMEdzODlMYVNSVU5aY0tXNi1lLW5taE9odzJuWUFqakJ6WF9jclFJR3BKVjRKSWR3ZTdfSElpNWhjUDROUExlUnZ0TTBiMlRfZ0RqRGR4Sk5HNV9LWVI3WEZ2aGVhRzJIaV9tdU1ZMWktWms1M1hqLTFWYWFCY2JQeERGZGhPTWVjM2g1dExURWFpaU5MNnBnM0NvUTgyQTQ0QlRKSWpLclY?oc=5",
     "f": "MultiAnime.com.mx",
@@ -1049,6 +1049,12 @@
     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWTVIaGx1b0dvSmZMejB2Sl9MODNrdmFHMTJFUW9DNFJDdjZwV2dVbTlYY2ViYTlRcTN6d0piY29iTjk5MUFlblJGNjE0YWpiV0JhSUxocUljSDdWM2xqdXRkRURRU2N1dXZCVUZxdk0tOGdDY0ctaW40ckR0Ry04dXp3VjdPVDB5RFdqNGVYUC1HTlhmSkZUTkJ4Rlg0VnhPU1E0NFBNTlR2U1hDYm1uSjhqdnZiZ2pyTUphTFVNRQ?oc=5",
     "f": "MultiAnime.com.mx",
     "d": "2026-10-18T07:00:00.000Z"
+   },
+   {
+    "t": "Black Clover Season 2 Makes History as Magna vs. Dante Breaks IMDb Records - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfcEQ2SHRhVFBLeTFMWHprMm9hWXh5RVdXMnBBb21BMnVhUjZxZGNyY1hWdmlxNk8zWm5ZNHFyWnh1LWFQNFRvRlgwZlRmSDJJS3hweFpB?oc=5",
+    "f": "IMDb",
+    "d": "2026-11-01T22:58:22.000Z"
    }
   ],
   "196333": [
@@ -1133,9 +1139,9 @@
     "d": "2026-11-03T08:00:00.000Z"
    },
    {
-    "t": "Hiiragi-san Chi no Kyuuketsu Jijou, la historia de una familia de vampiros, será anime - Universo Nintendo",
+    "t": "Hiiragi-san Chi no Kyuuketsu Jijou, la historia de una familia de vampiros, será anime - universo-nintendo.com.mx",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalRqX1lZY2NwUUFneUU5UFB1aklUSW5Eb2p2RlVxU2IzdkJuSDg3emNtR0tjVk9pejlvcTRIanlqaUVVYWRrYXotMkZVRUhDMlJmTExONHhfZ3hTRlRrV3VqajFheTZzVVhXck4xYUpRY2Rnb2RYd2lqQlpCS1U0YVVzek01a1BHZUlzelpjUE1GZUlvYU1qcVJtOA?oc=5",
-    "f": "Universo Nintendo",
+    "f": "universo-nintendo.com.mx",
     "d": "2026-10-30T07:00:00.000Z"
    },
    {
@@ -1195,10 +1201,10 @@
     "d": "2026-11-29T08:00:00.000Z"
    },
    {
-    "t": "Bride of the Barrier Master presenta tráiler principal, visual, nuevas voces y tema de apertura | #Anime #BrideOfTheBarrierMaster #Netflix - MultiAnime.com.mx",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHRva3VpTWhoZFdSdlh6ZU1STEdPVlcxSHgya2Rfa1FtSHZvNU5hU1NEOGh1MW1xT2FaeHlkcnZVMGY0b0ZTT0E4SFMwUUFFRWpWaF9SRHJLdWxlWDNxa2dQamJfcmNNSEtBM0VEQzlGQnlfMEdlUlhocTN2bnA0RjB0TWFRSHFXeTNpZTBaZ2F2akVvMWxZeTRqX25LVHppMDlRTGlmbw?oc=5",
+    "t": "Bride of the Barrier Master revela nuevo tráiler, más cast y estreno en Netflix para enero de 2027 | #Anime #Netflix #Fantasy #TROYCA - MultiAnime.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSzdUNWQ1SDRpQWVtT05hSmZ3WVRlYVpqYzlBUzBDc1NZZzhnOExEdXRVV19LSFJEZGVUVTlhZDVLeGVON09vd2RiTUxOQkhkNkVKdkhsbExjRmJZemtleTFrTExmYkh6VW9iSm1kcFZUVmh0eTBsQVBhUlR1cjAyN09HdnAxSEt4bFdKUTVfdGVVdklzOEczMmZlMTRvMGF0T3ZkeEpNZFhFTXB3eUZjcWYzR0JxQTdEcEVjN1lKcTIxN010SXdwMlhWX2lLaWxuZFhyVWVFYXlMdFlNSU9ueHdnQ2I0ekd6QXhCYm9zcV9Pc2JVVUcw?oc=5",
     "f": "MultiAnime.com.mx",
-    "d": "2026-11-21T08:00:00.000Z"
+    "d": "2026-09-21T07:00:00.000Z"
    }
   ],
   "197620": [
@@ -1335,6 +1341,12 @@
     "d": "2026-12-11T08:00:00.000Z"
    },
    {
+    "t": "Kenshi Yonezu Releases The Apothecary Diaries: The Late Lady's Treasure Animated Music Video - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzZUZWZ3o3WGY1eDFkZ1N0WG50akQzSXpSOXNHQzJyQUg4TUVhaHlqOW5pUnJESGhGNk9NS3RzcXJPQU9odGNvTFJPajl5SGNhNFR0cWMwLXpfVkxEam5IQUcyVlA3dw?oc=5",
+    "f": "IMDb",
+    "d": "2026-12-14T17:50:48.000Z"
+   },
+   {
     "t": "Maomao al estilo de “Frieren”, “Detective Conan” y más: el proyecto previo a la película de “The Apothecary Diaries” - El Comercio Perú",
     "u": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOSFNxNGJxNTVrNXhKR0NHQjc0MThhSFpSR05JVG9RbkJLaFRDVlhCSG9LT0ZKSWd6SXN1RlFJN3R5am14bEU2Y0JJeXlNWFFlX2lvdGxGcWtQSk1yaUNTNC1abW54M1pHQktKTlpnN0Fwb19leXJfVWpvMjdqN2JfVldoNGl4VHdGWExWSnFXMlVBVTR6MnBZSnZzU0p6REN5cEx5LUIyMmtaZ01Sc01ZcndXQ29xeFVPS0o3NndqUUIwMEZQMjMzVzlyMTZya2w5RXFMcEhXTUVtTTJrSFZzX0dPTDJRLVltenEyQUFzTWVMS2tTd0dGZGd6a2gxTzhpLXBtelpZem9JellLR25KdGpFRUktRlVNMm1KU081T09WNXg5cVk2QTVRUV9ObXpDNWRzRzlVOUZoRWJickFWc3Y0ZmRKYWNGUlUyag?oc=5",
     "f": "El Comercio Perú",
@@ -1351,12 +1363,6 @@
     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0VIX1hHa3k1OGtkbE1MRXRycU84YmRJT1lGcFZna0ZsaUZIMFRKdkhIY0hESHpyWHR5cGZfaVExQmtRclVkeS00cEZoRkFfclR1enVxcnJydmJHVGtiZFN3S1RldUhDb0pSTDkyTlVGOVktSlJFd3dILWtaX1ptY0pQNlVzbjBZb09NN1FrUGE?oc=5",
     "f": "Change.org",
     "d": "2026-08-04T07:00:00.000Z"
-   },
-   {
-    "t": "Película de Los Diarios de la Boticaria llegará a cines de Latinoamérica - Alerta Geek",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEZrQnpWUWFteFZYcy10c1BINE9raFdGRThfcHc0RkhjYVNPMDNRZ3U3cjBWYzkxZHRDRkw3SUtzX1hOZDNnWExRWExocTZya3hBYmc5NDRkMS1HUlpKRXNyTmRFRHVhc1o1WWpidHBRWXZDZ1NFa3dlTk1nRGlKUnFRWjdrY0JZZVhQSDROcDEyOW41N3Z3alBvOHh2RmJUR0cyeTFGZEhlTnJTcU5rU3ln0gG6AUFVX3lxTE1JUE1SWDF5amVKWEttdms1cTZPOHZqdzZ4YXVUdElKWjlpQnFnRTg5eTZEZzZ6SjJTSlhtVnpua1ZDbXctU3Z6SFhsdWhhanRPUlFfQm5wcjI2NjdobVdqS0N6VWtLZThzWFQxRi14ZkxaTXRScUNHeDM0Q29NRVNXeXdRRmU4REJjNi1lQWI0eWI2UjN1Q1c1dWloRE5maEp0VnJ5a2ZUS21mdEJWa3pBSk5zUmhrblZ5Zw?oc=5",
-    "f": "Alerta Geek",
-    "d": "2026-10-08T07:00:00.000Z"
    },
    {
     "t": "The Apothecary Diaries: The Late Lady’s Treasure estrena imagen y un tráiler con el tema musical de Kenshi Yonezu - Crunchyroll",
@@ -1579,12 +1585,6 @@
     "d": "2026-12-11T20:13:21.000Z"
    },
    {
-    "t": "'One Punch Man' muestra a sus protagonistas en la temporada 3 y prepara sus esperados mejores episodios - Vandal",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMTN6TDFLLTZTcHJfbUczeGh3T3lEY3NqNmdKcDhYMlAybXhoVmxaS1BWZENmaEJuR0t5NWYtR2VtTGNQZkVXdlpvWmRJcEF4cVB3UWQ3Y1dwSjVHalc2eW0ycjNSc3piTEhiM2pZeFhWdGdjd1JwYW1WdDhDRzlVWGt3czR3LTA2TlNteVN4MkJwbkFpUjJpWU55LWtmWjhnT24tODRBYWFWSkEyV1A1dVdMZFVtLW8zVEpuWFZabm9Gb2l6R2FsZk15TjBQY2NzZUlENEIzMFRzeUFXSWszVDZn0gHnAUFVX3lxTE11SEJ6NmFITENiQWJ0VXUzTzN3dFI5dUhCZTMwR2FCX3ltekRnc1VHck5ydmdFNnlYYlYtdktXWm1WZUJJWVN2dndtWTA4WEozbUhIbHRqYm9Nd1VOOE0tcExCOTE0U25lSUwxTmZnMDFIS1JyOS1rQnI3VjhYaWhKMGN6WFNsb0lfeUw1dlNsX2dmbktORDUtWWNtcU96bFA0RVBVWk5Ndi1PQ19YOGtUSjZvNXdGLVFPNWp2Vng5QjRwSk1abVhzeEw4a1ltQkViNHA2ZE1BUGVXYlh2UU9SWVJyVEpvUQ?oc=5",
-    "f": "Vandal",
-    "d": "2026-11-09T08:00:00.000Z"
-   },
-   {
     "t": "Nabe ni Tama o Ukenagara Food Travel Anime Sets January 2027 Premiere - IMDb",
     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZ2RORzNMYnZYMTNra1pGZTgzanV3ajQ2UDYtMTdJbFJ3dEFQMUVNeHVLX2ZxcGhWOEZuSnEzekZ2VEJuZC0wNUpSZnFEck1uaEdpaWZzQlllYVI2OU40WmRkTHFwZw?oc=5",
     "f": "IMDb",
@@ -1625,16 +1625,16 @@
     "d": "2026-09-29T07:00:00.000Z"
    },
    {
+    "t": "Full Clearing Another World under a Goddess with Zero Believers confirma estreno, nueva imagen y más cast para octubre | #Anime #Isekai #ZeroBelievers - MultiAnime.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMmQ0YjhfMHY3UnRUVXdnRjNUYUtNUGdrZHZCVDA1YTRYcWNCTV9zdC1MVmpYUFZqcXJsT2czV0hQMEZJQ3o3Ny05OFJhc3MyOFBiM1c0OTczRGY2MmhGNVV5am05TU1VOUc5NGF0Q3lsMXJDaHZjamFoRWlUU3pUVDNqRjVpQ2VxQkk4cUQtVVp1OFpRSHY5b1NReHlGN1U0LTJSMzZXMHhDV2xPUjJVSVJfNVRDdktxU0ZjZkVTcXNhMkEtZ1VjNzB3Q0RkLW4zYy0tZmJYdExHNjdmYXdNRnlUMXBlZFp6VVZVdllVSzYwMHVFanNtbFlsM0htRFZsNFRXWTlUZExRWkNNSHJF?oc=5",
+    "f": "MultiAnime.com.mx",
+    "d": "2026-09-04T07:00:00.000Z"
+   },
+   {
     "t": "Full Clearing Another World under a Goddess with Zero Believers anuncia su fecha de estreno y más - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRV9FMmlBQ1hwc0FTZ05CN0JkcDdURDFJWmRTMS1ZM2pMejE5dkV5R0ktelVMWUZlRkozT2tRaVktT3FBeVVvSXlJRjZENzh6R1ZlTlA0V2oxYV81MXp2c01Yb1NSbVMxNk5CazAwTlNzMTFUeU4zQ2NRWVlDNjl6Vmtkb0trLUFTSVBub1ZsSm9TYm1LUFdMeEo1azFYVXdyakhKenZ0cFN2ZHgyQWRJSWdnTjU4ajhiWE0zNlA5S0FJZUY2SGZhTkp2cVlWNGJGbDV5Q1prXy1Wak1KMmFCZXQ5cnFNNmZCNC1IdUxhQlRWTHl5d1BZN2ptbldXdw?oc=5",
     "f": "Crunchyroll",
     "d": "2026-09-04T07:00:00.000Z"
-   },
-   {
-    "t": "Full Clearing Another World under a Goddess with Zero Believers revela nuevo tráiler - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVo4SVB4SGJQMFhQNndKSmszbkt2XzNCYlBublluUGdwU29fb1VhWjFkYW5wTTRXRHJ4R1lNSFpLbTNibjRoWXJsaW4wSzhYbFY4ZktrdWQ5MXBBWXZBenRBMm9WY2txNzc5X1JzNk9pa25JaHRvLTZwZm01bXVkYklCYmRRdDBIY255QkJGaTB3Z1A0MHVubDVQeWhGYUpqaXhRQUxHcThMTm9mdDBiNGNKSVR5aXAzbFFHMHBOUFMxcWpreW5JYnVtZlVUdThRNnc?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-10-17T07:00:00.000Z"
    },
    {
     "t": "El anime de Full Clearing Another World under a Goddess with Zero Believers fija su estreno para octubre - HERO Network",
@@ -1655,6 +1655,12 @@
     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlRrZkRVTVFNcVlSQlBXUmt0LTQtM1RKekJsZ2xaaDJiSm1CSTNZZjFGN2NwRVg4aEZqaEZoU19wVGYzSHJGMHlYSEctcmJYNTQ1MzZGUjVaYjJZV21NdkY0VVh5dDYwRzJiZmpnN0RYQUZnd1VZUXhtQ0tGVVV5Sg?oc=5",
     "f": "Crunchyroll",
     "d": "2026-10-09T07:00:00.000Z"
+   },
+   {
+    "t": "Firefly Wedding llega al anime con una historia de romance y peligro - Entorno Informativo",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBOcWdjMHVjcDl6VjB5Skoyb29MM2FnZnBtNjd3YjYxdDRkUnVSMTRTaE5UUVp1U0ZpNzNmenlOakQyd0d2UmZvbmRuZTdzSE1HaUQxU1pPdWRTbXhUczcyWWdDMXhQUDZaeXZYRVNsTVBmZU5LQy1MVElUTTZsT1lMMDFJRkcxRmRGYjRySGdSVEF6RUZINjVfTGFSRnZwTHZGYzl3?oc=5",
+    "f": "Entorno Informativo",
+    "d": "2026-12-17T16:52:49.000Z"
    },
    {
     "t": "Firefly Wedding episodio 12: cuándo sale el final y dónde verlo en México | #Anime #FireflyWedding #RomanceAnime - MultiAnime.com.mx",
@@ -1691,12 +1697,6 @@
     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tVU5JeXlNYmRnQ3I3YVdNLU5YRU1lNEpMaURhU2o3V0MtVlNjZzBZR1ZRYk5Cc2dUU3ljV2JRZ0ZnWmlaODhRZEltODhTMHhiU0QzZVliaHpVYzlKUzJnYTV5T1duQQ?oc=5",
     "f": "Ramen Para Dos",
     "d": "2026-11-28T08:00:00.000Z"
-   },
-   {
-    "t": "Conozcan la hora exacta para el estreno de Firefly Wedding en Crunchyroll - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXNEeUtSVV9EczU5bzFyLTFHTGtlcTRrbGd6Vk01cEdTZjZzcEdvd21sb0lSVGtHMGstTENrOFVFTHJ0TlRuUXlGT1JJSTRteWxlWTFLbmVIWGZjeG5wVUNTdk1xWDF0dWFaYTNEZHozdXNKdE42Vnh1ZDRpVk53bkZ1WFBOSS1FbE9tLXd0X0ZNZ21SM0YxUTFWX1pGRVFPOGoteA?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-10-06T07:00:00.000Z"
    }
   ],
   "206401": [
@@ -1757,6 +1757,12 @@
     "d": "2026-12-20T19:37:30.000Z"
    },
    {
+    "t": "Dragon Ball Super Beerus recicla las viñetas del manga de Akira Toriyama y las adapta en el nuevo combate de Goku y Freezer - Hobbyconsolas",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaDNWcVhYMld0X1FDQlcyTzdkN2ZJem5scjBXNDVudmRNMjc1QTN6MXNLUklWVkF3RXdFaV9nXzZxVWk3MWdQMkRDWGQwUnZRUlU1VnNuY1JUblN3SFFOZlBSQWpRMlBVczdqRXhJaUV5aS1VaEk1RWR2cU5iTVRsdDBuSHgwUzZScjFkREIwb1JjZGJRVlo4blNKbkxjTEtRR0x4UVdJRkpDZVdiXzZCSWNVdWZxQWlLaDlYQ015NFJmY2RGb3p5eHVZV19pZ0tmd0Z5XzRua0RYRHpZNXJrcjluRGV5bmtYU3pCV3VObw?oc=5",
+    "f": "Hobbyconsolas",
+    "d": "2026-12-21T08:00:00.000Z"
+   },
+   {
     "t": "Dragon Ball Super: Beerus episodio 12: cuándo sale y dónde verlo en México | #Anime #DragonBallSuper #Beerus - MultiAnime.com.mx",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3ktUmdnQ3JPdU9SWnVveEZNV0RJQmJ6YzBWQlAxWkYtemsxUGVkZl81Zm5Wei1hTW1SX3A4NU1OTTNpX3c5SlR0U2ZxMS1zNTNZenY2amNOSHA5UU1TdUJscjBYNE0yTUdIWGdwdHg1aHY2THJRQmNTTU1BR3psNVUtV1FPRGRUWWVlNzZYSk5GSE5zODZJZzRaRQ?oc=5",
     "f": "MultiAnime.com.mx",
@@ -1769,22 +1775,16 @@
     "d": "2026-12-20T04:00:03.000Z"
    },
    {
-    "t": "El episodio 12 de 'Dragon Ball Super: Beerus' se despide de Freezer con el mejor Vegeta en Super Saiyan Blue de todo el anime - Areajugones",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUZZUmY1dl8tT09NZndZZ3hxYmVfTmlwSVlfQk5SOEtEbjN4aHpXbUJvTExxWGNyU3hVaWQyQXhrdGdwMzJ1Y0M2Uzg1WktEOG15NW9TRHUwZGFaSFBaYWtTTGN6WjZnY19ENUJPQVJqOUdhTEpSUEVoaUVTYlRiX01aRm5mLUVnYnh6REZVUldEazNBdTdkaWNuajNzd2ZiQWVhSzZ3c1ZyOVJCYTQ0TFZGWFN4LUliVC1ydTUzQ19FWVk0SUZ6N2VhTkxtcks0eHpNemVWY2ZmOURYZkFkaDdYYkFiUFRZQ0tMQmJnRdIB9AFBVV95cUxQZ2FxNWItdG9COTRfMXg1QnRKVWRGRXZSMmcybW5lWW85VWdmeDcwOGdKSUx6bjgxSzNCNGpvaWU1YUNpZTQxX2tnYjgxanJKYzRteXpPcVByZkg3MW53d3BibGNxUWxieFgtNW0ydXIzbFd0QTFMWnZ3eXRQem1fR2RLaTZBQmV6U1FQN2MtTDl6V0oxSHZ4d21uWWJ1UWZRTllCM3h5MEVtcnFSNlRNVVROUWVid3ZsYThCOW9sOVNQSWhGVV82UTVLb1BtdS0zaW9USG9MWElxZTZ0N2JTbkpfNVNfV3RuRzQ2QklGXy10X0RJ?oc=5",
-    "f": "Areajugones",
-    "d": "2026-12-20T19:42:56.000Z"
-   },
-   {
-    "t": "Toei Animation elimina una escena de Freezer del capítulo 9 de Dragon Ball Super Beerus, pero nosotros te la mostramos - Hobbyconsolas",
-    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX3lYbjR0R3F5azVCRmNEUE9jWExWQXRoWjY5dDFPY2F3NGNxVmhwb0lPTmNXYmVCdHpVYUFaNjEzMzNBdUx6SXZDN1BYTVJsMllLQzNhaDJBOEUxMW5qTTlQOGd2bkpVQVRkTnN5dUdxQjJvMXhVMjJid1hscm92YUFvaVZ3Qk5rRXVWeUp4OEo5U0wyMHhWV1BtZXRkRTN4ZXpvRlRyMTBRVHljOFpDbm1yWE5BcUppdzRqeXRyU1JkY2Vaa0pXLTFwMnVpSUw3YVNqQ1EwN0J5VG1VbjFueGFCYmZTZ1pteHRzT0hmZE8?oc=5",
-    "f": "Hobbyconsolas",
-    "d": "2026-12-17T08:00:00.000Z"
-   },
-   {
     "t": "Vegeta enfrenta a Freezer Dorado: fecha de estreno, hora y link para ver Episodio 11 de “Dragon Ball Super: Beerus” - El Comercio Perú",
     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVVFSUV1S2JnQ0JwX283NUpZWFItNExTSzZWTm0xcE9VRnlHRW9ac1pDNUlWRGJSRWFjTHNlNy03LUV5ZDZZU2dEN19SWFNtRjRBSU92cTlrTTFGV3RjZkpXSFZoQ0NTbWtmckxDbmc2bTFHSGxLMEJCaXhOTUFxZXlQTV9MdFB6czlFUEdQU3ZpRVM0QVN3bDdCSEVjRWlMb2Q0TzNsUDV6b0l3V1FiZERuVUFiOGFaREZpODVEVUt0T1BXRjRlS3VUV2MzY0hYdXJJVG42VHppaTBickE?oc=5",
     "f": "El Comercio Perú",
     "d": "2026-12-19T14:00:00.000Z"
+   },
+   {
+    "t": "El episodio 12 de 'Dragon Ball Super: Beerus' se despide de Freezer con el mejor Vegeta en Super Saiyan Blue de todo el anime - Areajugones",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYUZZUmY1dl8tT09NZndZZ3hxYmVfTmlwSVlfQk5SOEtEbjN4aHpXbUJvTExxWGNyU3hVaWQyQXhrdGdwMzJ1Y0M2Uzg1WktEOG15NW9TRHUwZGFaSFBaYWtTTGN6WjZnY19ENUJPQVJqOUdhTEpSUEVoaUVTYlRiX01aRm5mLUVnYnh6REZVUldEazNBdTdkaWNuajNzd2ZiQWVhSzZ3c1ZyOVJCYTQ0TFZGWFN4LUliVC1ydTUzQ19FWVk0SUZ6N2VhTkxtcks0eHpNemVWY2ZmOURYZkFkaDdYYkFiUFRZQ0tMQmJnRdIB9AFBVV95cUxQZ2FxNWItdG9COTRfMXg1QnRKVWRGRXZSMmcybW5lWW85VWdmeDcwOGdKSUx6bjgxSzNCNGpvaWU1YUNpZTQxX2tnYjgxanJKYzRteXpPcVByZkg3MW53d3BibGNxUWxieFgtNW0ydXIzbFd0QTFMWnZ3eXRQem1fR2RLaTZBQmV6U1FQN2MtTDl6V0oxSHZ4d21uWWJ1UWZRTllCM3h5MEVtcnFSNlRNVVROUWVid3ZsYThCOW9sOVNQSWhGVV82UTVLb1BtdS0zaW9USG9MWElxZTZ0N2JTbkpfNVNfV3RuRzQ2QklGXy10X0RJ?oc=5",
+    "f": "Areajugones",
+    "d": "2026-12-20T19:42:56.000Z"
    },
    {
     "t": "Dragon Ball Super: Beerus muestra el primer avance oficial del próximo arco del anime, pero confirma el regreso de un personaje muy criticado - Yahoo",
@@ -1843,10 +1843,10 @@
     "d": "2026-10-19T07:00:00.000Z"
    },
    {
-    "t": "Nia Liston: The Merciless Maiden revela opening de Tsunomaki Watame y nueva imagen - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzZxUDg0cVBXY3gwMlJsekR3RHc0YWc4TnhFSkdHN04tcW4tSkg3cUt2SmhPeVpwSXJrb3hJQXE1N2R1NnNpU3ZxMWVjNmZFWEc5eER2WDBMUHNhaFRKaDNrV3A4ZU9Jek0zY3ZqUHlsYlRTUWdRanNudWxwME1HenpUQ1Y3TFR0UFZocEU1RGJhMnN1QjJncWdoRWRpQ3VIU1hYVnFIb0YtZFlI?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-08-12T07:00:00.000Z"
+    "t": "Nia Liston confirma tres nuevas voces japonesas antes de su estreno - jeu.video",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHBkQkFGUklGUVlNWW01SmpmMUx4Y0dCdE90aGk1RWQtRUloQUJiTGFpVjVsYTRzaWczVFUtU1FxdUsySUxPNXFsQlBfSGswQklzemgwREh4Q2thMTBlRGJ3Q3pTUWFCdi0xWURzYjlpeVp0QzZNLWQ4dnFUZnNBR1RDMA?oc=5",
+    "f": "jeu.video",
+    "d": "2026-08-28T07:00:00.000Z"
    }
   ],
   "207191": [
@@ -2017,10 +2017,10 @@
     "d": "2026-10-06T07:00:00.000Z"
    },
    {
-    "t": "So What's Wrong with Getting Reborn as a Goblin? estrena opening y ending sin créditos - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlMzNS1vMWtWc013b0ZtVjc5X05Ob0dvUFZ4YTJ5eFBLQjVhSkZQTG9RdUpXX0FHT09hQnBIdC0zd1JHQ1pUUjdoSEc1YTdZNmNCMmxNaDRJbEZsT2FEcExTQmNpakV6cG96alhmSkhHMHBvVThyelRpQUwxQ0E2am5KaHJxakFaSVFManpOSHFuMHUzb2NaMUd4dHRlOXp1WHdQWXROR2tJWTZfcmRpZnlTM0lVME4tYW9UcnRHUkpXcUN6dHZr?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-10-22T07:00:00.000Z"
+    "t": "So What's Wrong with Getting Reborn as a Goblin: el anime se estrena en Japón el 5 de octubre - jeu.video",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlNjemNlZW1LTFBtZmhZLVRVaUY0LXptR1hsSzBCTVFZS2U3Q0QwYUQ2RVFOcUdjaXRvLXRzZFY2ZXdoRDJQWUU3TUtkTnBUZFRROHF5S01HRG4zeGNHdmJ3ZGRlbzl4MHhIemU4Q0NmdVNZMmozbUY3Nms0bXA4WGxsbjlHNFpReWJTRlM0RXdRVHBCMVN5aF9RNlFRLXVULXE2eW5WaEQ?oc=5",
+    "f": "jeu.video",
+    "d": "2026-09-11T07:00:00.000Z"
    },
    {
     "t": "So What’s Wrong with Getting Reborn as a Goblin? episodio 11: a qué hora verlo en México | #Anime #Tengobu #Crunchyroll - MultiAnime.com.mx",
@@ -2029,10 +2029,10 @@
     "d": "2026-12-07T08:00:00.000Z"
    },
    {
-    "t": "So What's Wrong with Getting Reborn as a Goblin: el anime se estrena en Japón el 5 de octubre - jeu.video",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlNjemNlZW1LTFBtZmhZLVRVaUY0LXptR1hsSzBCTVFZS2U3Q0QwYUQ2RVFOcUdjaXRvLXRzZFY2ZXdoRDJQWUU3TUtkTnBUZFRROHF5S01HRG4zeGNHdmJ3ZGRlbzl4MHhIemU4Q0NmdVNZMmozbUY3Nms0bXA4WGxsbjlHNFpReWJTRlM0RXdRVHBCMVN5aF9RNlFRLXVULXE2eW5WaEQ?oc=5",
-    "f": "jeu.video",
-    "d": "2026-09-11T07:00:00.000Z"
+    "t": "So What's Wrong with Getting Reborn as a Goblin? estrena opening y ending sin créditos - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlMzNS1vMWtWc013b0ZtVjc5X05Ob0dvUFZ4YTJ5eFBLQjVhSkZQTG9RdUpXX0FHT09hQnBIdC0zd1JHQ1pUUjdoSEc1YTdZNmNCMmxNaDRJbEZsT2FEcExTQmNpakV6cG96alhmSkhHMHBvVThyelRpQUwxQ0E2am5KaHJxakFaSVFManpOSHFuMHUzb2NaMUd4dHRlOXp1WHdQWXROR2tJWTZfcmRpZnlTM0lVME4tYW9UcnRHUkpXcUN6dHZr?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-10-22T07:00:00.000Z"
    },
    {
     "t": "Tensei Goblin dakedo Shitsumon Aru? tiene fecha de estreno y opening - Universo Nintendo",
@@ -2093,6 +2093,12 @@
     "d": "2026-11-24T08:00:00.000Z"
    },
    {
+    "t": "Nisemono no Renkinjutsushi tiene tráiler, reparto y equipo revelados - Universo Nintendo",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWdGaTBDN1ZsTk9Fak9xRGQ5UDJhYmdONmdraW1iUDBLNlJfUTVHeGRLclFDZjRiWE02U1dSenhTY0JWZ3RCTS1LcEx2RXpDSXpBdkFJY0hNNXQ0S2I5WHFldFBvYXZ5bDV1VVhrVmFDYmh5Z3JEQ2ZpQ1ltZHlwTl9oaFA2VkNXNmpFU3YwVmZfc2U1Sk80UE05QjJ5T2VHWktmQUtZcw?oc=5",
+    "f": "Universo Nintendo",
+    "d": "2026-09-26T07:00:00.000Z"
+   },
+   {
     "t": "Even the Student Council Has Its Holes! Anime Reveals Arisu Terui Cast - IMDb",
     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXbkRJOTJfUmV2U0FBY1dQSWotVEpGVFdzRXFvZ0hFSV9MOXA0dGdaNFBEeHlhd3otNjVsbHdsNnFVVlVUdEk0MTFtNGtPd2VEMFE?oc=5",
     "f": "IMDb",
@@ -2105,36 +2111,30 @@
     "d": "2026-10-08T07:00:00.000Z"
    },
    {
-    "t": "Nisemono no Renkinjutsushi tiene tráiler, reparto y equipo revelados - Universo Nintendo",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWdGaTBDN1ZsTk9Fak9xRGQ5UDJhYmdONmdraW1iUDBLNlJfUTVHeGRLclFDZjRiWE02U1dSenhTY0JWZ3RCTS1LcEx2RXpDSXpBdkFJY0hNNXQ0S2I5WHFldFBvYXZ5bDV1VVhrVmFDYmh5Z3JEQ2ZpQ1ltZHlwTl9oaFA2VkNXNmpFU3YwVmZfc2U1Sk80UE05QjJ5T2VHWktmQUtZcw?oc=5",
-    "f": "Universo Nintendo",
-    "d": "2026-09-26T07:00:00.000Z"
-   },
-   {
     "t": "Magical Buffs: The Support Caster is Stronger Than He Realized! se estrena en enero de 2027 - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkhNdnhVYWhNa3BGS0dJdEdYWW5zcklhOTFUemdVdEhfRlR3a0NqREEtRXFKYWhWTDBsMVhic01RZ3dDOHRqc2VkWFhFaFB3clBhR3h0TEw4TzlJXzhLYmNjZ29fYW1zNHl2eTZxZFJ4TmIxX0FBVF9kOUctSDJXaFdleFg0a2RjLXpFc28yZlZBbEZqREFvWnFKenp0SkNXYkszTjNSZ0x6Vkk?oc=5",
     "f": "Crunchyroll",
     "d": "2026-10-08T07:00:00.000Z"
    },
    {
-    "t": "Aquí están las series que tendrán doblaje en la Temporada de Anime Invierno 2027 - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3lVSmpOZHhlTHRzeXoxNFJEUTBHYXM0ZjVxX3VaaDcxZ2htT3ltcTYtQVhyRDhjVGY1azBBYTJFdHA0QjI2QlFWajdjSFVUWXh4UlQwd0dQMzcwVFpHbEJmM0h6Z3Z4c3EwZXRJNnU1T3FLVEc2OFBRWmw1Q2ZqSHNLYTlRWHJyN2k5UGJ3VnNmcFNza1hPQkgzRy00Q0x1WUhBVEx3?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-12-15T17:01:00.000Z"
+    "t": "Magical Buffs: fecha de estreno del anime y nuevo tráiler con Mori Calliope | #Anime #MagicalBuffs #MoriCalliope - MultiAnime.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmhpdUFZbW1ZRmwzQlB2aDRRLUl4TkpyWUM3Zlp0M3h3T05YeGxYMUZpOGo3SzRNbnJLVnRSN2pvZG5hbGU3MGxoRXRmYlBPLWdXNVNxWnRUWUV2MWZHQjNPY2ZxNm04cm42S2JFN3h6WU8tS0x3akFDb2tkaTBTU3RGeGRJM3piZzJCNHVxS0hpazExZGxHbUFfaFgwaXNBUEE?oc=5",
+    "f": "MultiAnime.com.mx",
+    "d": "2026-12-07T08:00:00.000Z"
    }
   ],
   "210199": [
-   {
-    "t": "The Fable Season 2 Anime Trailer Previews Okamoto’s Ending Song - IMDb",
-    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1R0RDdUg4VERfemFIN3N4V1JoWk5qYkNxUGR1S1FNNWFVbEJZbjdvT2V0VzJWQU5xNjF4YlVxV3ZYdHFTRUpkS3B2NWtjOTBjQlE?oc=5",
-    "f": "IMDb",
-    "d": "2026-12-17T19:47:16.000Z"
-   },
    {
     "t": "The Fable muestra fragmento de su ending con OKAMOTO en un nuevo tráiler de su temporada 2 - Crunchyroll",
     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHNhakxxczdLSDJDcThvV3VEUXc1UXhkWHNjdXBFT3pLYUxzdnhwX0xkdHJfZTBCdVFFTHNybUlRWFVQN1VUUmJ0eXN3WHBLTmhFSVA2Z0xxWlJZR1ZmcmdtSFNBTkdCaW1ZWC1qM1YyMVVvWjFadUFpWk11X2J2V2tROE8wQ0oxcW5sQllDR2tlVENpOXQ5YUlXY1pJSUE?oc=5",
     "f": "Crunchyroll",
     "d": "2026-12-17T21:27:00.000Z"
+   },
+   {
+    "t": "The Fable Season 2 Anime Trailer Previews Okamoto’s Ending Song - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1R0RDdUg4VERfemFIN3N4V1JoWk5qYkNxUGR1S1FNNWFVbEJZbjdvT2V0VzJWQU5xNjF4YlVxV3ZYdHFTRUpkS3B2NWtjOTBjQlE?oc=5",
+    "f": "IMDb",
+    "d": "2026-12-17T19:47:16.000Z"
    },
    {
     "t": "The Fable muestra fragmento de su opening con Reol en un nuevo tráiler de su temporada 2 - Crunchyroll",
@@ -2161,10 +2161,10 @@
     "d": "2026-11-29T08:00:00.000Z"
    },
    {
-    "t": "‘Phony’ Episode 8 Release Date, Time and Where to Watch the Finale - IMDb",
-    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80MS1oeThjcTRyVzY0TkthM3VhdVgycVVjaVUyQVhsNEF3am1zaEhlbERlYm1DWkdCdHpBWmt2SlotZ1pMQTJvc0paZDNvLWVkSEE?oc=5",
+    "t": "Disney+ to Stream Telenovela ‘Family Secrets’ Episodes Early in Portugal Under Deal With Tvi - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KcldFZ0ZHb0U0Q3YyVDhZdi0zTDFCV1ZGckNKTlY4bVVHR1JaTFNiblc5UWNhOXN4TW4yY0VEMC1OZE9VWmpQci1vNDgzdHZzbkU5Tk1ZZzlaNU9HOHRqb0hGZHpFNDVWcWc?oc=5",
     "f": "IMDb",
-    "d": "2026-12-17T17:28:37.000Z"
+    "d": "2026-12-09T16:41:07.000Z"
    },
    {
     "t": "The Fable Season 2 Anime Prepares for the Holidays with New Visual - Crunchyroll",
@@ -2275,28 +2275,28 @@
     "d": "2026-10-05T07:00:00.000Z"
    },
    {
-    "t": "Crunchyroll’s Overgeared Anime Proves J.C. Staff Can Deliver Great Action Animation Despite One-Punch Man’s Animation Controversy - IMDb",
-    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Rd1g1dDBxMGZPZ09oT0FCR1UzbDBnZUJUMXJGNk10THJVcENFOXV0YVpMZERja19nOEo1Qm5fbkVNYmJ4T2ZEdDlUQi1fcXV6dGc?oc=5",
-    "f": "IMDb",
-    "d": "2026-12-15T12:40:54.000Z"
-   },
-   {
     "t": "Si te gusta 'Solo Leveling' y 'Sword Art Online', este anime nos lleva de aventuras por una realidad virtual y me ha enganchado desde el primer episodio - Espinof",
     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORkdSSjdINlpMejNHN1NfNEQ0VlZCU3ItN1Y5eFFHT2tUbVY0QU9zSE9NaWU2Ty1rRk1tTVJsRW43Q2Y4RXVUczd5OUZjMkt5UmVaMGJiY3JjUEVtbmlvc0l4SUxqVVNXSTNWZTFrLXA0RVhYcllxTXUxbE5weUFBNmdGZ2lMSWxIelh4dFJ6anJLWHRzaHZNUFJld1VNbFN5dldPM1BBZUlPUTRZY0RjOXNjOF9yS3NOeENMR0dMb3V4ZEpOMXBHQzRmTGFWYVZHQ2xCblc4N242cENJYi10c09ISUYxZEJ30gHuAUFVX3lxTE5uaXVlYXlydF9oQUJoN1dJSnRtRmlFZzdkZTJHeklVMy1SOWtRUWtlcFppVEVCVHVzakdDbDlKZFJFeFh6S25OYXhCUS1SWjlCVl9GaktMMUc0cnpZaHBfSDl5NFpXRlFuREMzaF96UDI1emRNSWpMY2RtenBhWGczLTZtcGxjRkJnRUpaRThIQmFKOVlvNU5PTUNkek9KOF9oUDdkbVo3c2hJcVN2VzR2SGp2UEhiMjJiSXMtSVdLcFZGeTNXcEtGOV82eHdIX3JLMlh4eGdrbEkxUmZXWXlReHFJbnVfS3phZnQ3MFE?oc=5",
     "f": "Espinof",
     "d": "2026-10-05T07:00:00.000Z"
    },
    {
-    "t": "Crítica de la primera temporada de Overgeared en Crunchyroll - NextGame.es",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOTBLY1lMTDJzaWdmOVpCcmg0VUZycUpjeDhZTkd5Wk5ucm1waXR6ZHhYQkxpeHp2UGNIOExrZlZaOUZQRkROallhMDV3VUUycmtFdm1MZ2RwQ3dxdDlOQU0wV2xpZEN0X05yX3pGS2EydTRuU2tSUVVLUzJjLTZvVg?oc=5",
-    "f": "NextGame.es",
-    "d": "2026-12-15T02:23:00.000Z"
+    "t": "Crunchyroll’s Overgeared Anime Proves J.C. Staff Can Deliver Great Action Animation Despite One-Punch Man’s Animation Controversy - IMDb",
+    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Rd1g1dDBxMGZPZ09oT0FCR1UzbDBnZUJUMXJGNk10THJVcENFOXV0YVpMZERja19nOEo1Qm5fbkVNYmJ4T2ZEdDlUQi1fcXV6dGc?oc=5",
+    "f": "IMDb",
+    "d": "2026-12-15T12:40:54.000Z"
    },
    {
     "t": "Guía de episodios de “Overgeared”: fecha y hora de estreno de cada capítulo del anime de Crunchyroll - El Comercio Perú",
     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSThXdTFLVXB6Mk9JMkdHNVlmR3ppWXhaVWdKem42S2JZN3pMUUpDY2FESEJudlhNajdRazBBbkw0eVZTNmNwNU82UWJOSUNTc3ZLSHZwWktvOVVmc1QwTjFpLTJxQVl6aFEyWDktTlVUcmxwVTlPU19XWUVOb25lX2luOXJ2dTB5ZkRaUFVMNWlUeGMyakhxSUR6N0FzRE5FNlpKRUVxbWNFYWk5R2UzcVhsZVNmNExlc2U0N0xEOFp1ZTNpd296V3c0QWQ3eDA5M21tZGpndzczMGdqWUJDWEg2aUtLRVNjdVpoNW54Yw?oc=5",
     "f": "El Comercio Perú",
     "d": "2026-10-01T07:00:00.000Z"
+   },
+   {
+    "t": "Crítica de la primera temporada de Overgeared en Crunchyroll - NextGame.es",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOTBLY1lMTDJzaWdmOVpCcmg0VUZycUpjeDhZTkd5Wk5ucm1waXR6ZHhYQkxpeHp2UGNIOExrZlZaOUZQRkROallhMDV3VUUycmtFdm1MZ2RwQ3dxdDlOQU0wV2xpZEN0X05yX3pGS2EydTRuU2tSUVVLUzJjLTZvVg?oc=5",
+    "f": "NextGame.es",
+    "d": "2026-12-15T02:23:00.000Z"
    },
    {
     "t": "Overgeared se estrenará el 2 de octubre - Ramen Para Dos",
@@ -2369,16 +2369,16 @@
     "d": "2026-12-20T07:23:48.000Z"
    },
    {
-    "t": "Akane-banashi lanza un nuevo tráiler de su segunda temporada - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUc5a3QtWGc3a0pMZnRPbWZzd1NUdjFJcmc0T2p1dGNjTXVyT1lUWm5SZ2JvbFY3UTFibTFfNl9lLU1wZEJsTl9RaENYa05ZZ2JqbnhEeFpDZGtQclBVQmUyVk96MGs4Mjlyb191LUdKZlBmLUdrWGhhc1JmaG9JSlBpdjZYMUpEUFg0SW1UR2NOZzdWRDFZWjdLOWptZ004N181VUx2TUE5N0tvQXc?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-10-25T07:00:00.000Z"
-   },
-   {
     "t": "Akane-banashi Season 2 llegará a Netflix en todo el mundo el 10 de enero | #Anime #AkaneBanashi #Netflix - MultiAnime.com.mx",
     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHFxbUFCdzRldUU4Q2RTdS0wbVBwODhfdU9NS05zM3JCOFoyTHFrMmVkalZLSkQwcTlSc0V2OXNpc2xLNTJSUVlFRzEzRHplZ1NsUGEyeV9rZW1LUTlSMzVSZW1aMmtvdEVuVDhEQldhYk13ZUw1RnUtUGJocGtRaG9aWHpSdzE5MWVDcm5VZTFpRWxRRGxteGpsYlRzcWVZSXZpbGFaZlZaZU5FVDV4cW5sUGlqWHpZbG5rOHR5d2cxY2tMT1gtYU51LVRnVmwxMEw4?oc=5",
     "f": "MultiAnime.com.mx",
     "d": "2026-12-04T10:01:27.000Z"
+   },
+   {
+    "t": "Akane-banashi lanza un nuevo tráiler de su segunda temporada - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUc5a3QtWGc3a0pMZnRPbWZzd1NUdjFJcmc0T2p1dGNjTXVyT1lUWm5SZ2JvbFY3UTFibTFfNl9lLU1wZEJsTl9RaENYa05ZZ2JqbnhEeFpDZGtQclBVQmUyVk96MGs4Mjlyb191LUdKZlBmLUdrWGhhc1JmaG9JSlBpdjZYMUpEUFg0SW1UR2NOZzdWRDFZWjdLOWptZ004N181VUx2TUE5N0tvQXc?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-10-25T07:00:00.000Z"
    },
    {
     "t": "Akane-banashi Temporada 2 confirma su estreno para el 9 de enero - Crunchyroll",
@@ -2413,12 +2413,6 @@
     "d": "2026-12-01T08:00:00.000Z"
    },
    {
-    "t": "Fool Night: cuando hasta el aire se convierte en un negocio - La Izquierda Diario",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1BLVThnNWxDUVl6aTFFaXEyakhHQnczLUlfY0EzUHM3MmEzdFFtcThuVjhjV2Q4emdST1JTSWI2STQ2aWxONXd2b2NRX1FtNlV6TDU2ZXAwLWpoYUlpdjFzX3dET1VkVDByalQ5WGF5cmQ5Y1RISm9rclpDM0tTZFFMU05JOTV2S0o4R3dBd2NMdGc5OWxZ?oc=5",
-    "f": "La Izquierda Diario",
-    "d": "2026-12-15T12:55:16.000Z"
-   },
-   {
     "t": "¿Cuánto durará el anime Fool Night? - Universo Nintendo",
     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUt1amVuc2hRLVRPTVF5NlV2QWQ1eHlOSG5VVEk3dDM2M1ZWLWdnai1fNjRpTEZUUnZESnN4MHFuUkVlTXlfN1p2ZkxIYnlrV01mU1c1bXdLZWpJU1JOWFEycUd5WTJsM3l2MV90cWc0MmlocHZPU3lROFZaUlF3Xw?oc=5",
     "f": "Universo Nintendo",
@@ -2435,6 +2429,12 @@
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXdpdWVsLWZyT18tcHVCRW4xV3hGTjg3RXZwQWNyUlB4TWpjaEV3X2RvaUhyQno5VVlVWkZqV3ZyTXFyclQwSllfQTY4ZVJQZExaQ3VIMkpkV1RwOUVCY3ViRTZqYjZEVEp2bUJYWU1KcWZqU04yTzY3ZmI3UUdxeGhGZ0pRZnU2M0RzWm5yZm9KcDZibWtiZmVYLVU?oc=5",
     "f": "Chic Magazine",
     "d": "2026-12-04T08:00:00.000Z"
+   },
+   {
+    "t": "Fool Night: cuando hasta el aire se convierte en un negocio - La Izquierda Diario",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc1BLVThnNWxDUVl6aTFFaXEyakhHQnczLUlfY0EzUHM3MmEzdFFtcThuVjhjV2Q4emdST1JTSWI2STQ2aWxONXd2b2NRX1FtNlV6TDU2ZXAwLWpoYUlpdjFzX3dET1VkVDByalQ5WGF5cmQ5Y1RISm9rclpDM0tTZFFMU05JOTV2S0o4R3dBd2NMdGc5OWxZ?oc=5",
+    "f": "La Izquierda Diario",
+    "d": "2026-12-15T12:55:16.000Z"
    }
   ],
   "213497": [
@@ -2649,10 +2649,10 @@
     "d": "2026-12-17T15:01:00.000Z"
    },
    {
-    "t": "Spirit Circle estrena su opening con Girls Archives.: cuándo sale «ZendaiMimon» y dónde ver el anime en México | #Anime #SpiritCircle #GirlsArchives - MultiAnime.com.mx",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkp0cTIwSnVWTXVaTDVPWVBCTjg5bUNTNTBNaldjbE5uMk1HcGRZREMwSnhKdkd5dnN3RFFPUW42Tk83X0Y0NnNsYktIUGN6d3p6UXl5b2VBczcySl9xdWZsUVhLVDdtNU9SbFgwTU9KZk1UVXdtcHdNM0x6WW9kaEJLNlJHbllmb3AwMHN4aVJFSFQ2a3pnRWw1cVhHdXlmbEh4eFFQREU?oc=5",
-    "f": "MultiAnime.com.mx",
-    "d": "2026-12-17T10:35:04.000Z"
+    "t": "¡Prepárense para disfrutar de Spirit Circle, la magnífica obra de Satoshi Mizukami! - Crunchyroll",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnpSaV93OTZsaTFZMGdRM01WbzZSTGZVai1kQlNxX19hdUNrdHVhcjVrbDJYTEVuWE5EN0FjX3FyVU8xa0F1Z0dFNi11OFRBR09ESzMxRERtMkw1YjU2S3liNURPeWFSVmkxbXF0RVlrWkJ0QU85T3pGamtlRElBWDh4Z20yajBXSFdfNDkxcWtFVkxz?oc=5",
+    "f": "Crunchyroll",
+    "d": "2026-11-19T08:00:00.000Z"
    },
    {
     "t": "Spirit Circle, último anime de Satō, suma a Kana Asumi - voiceoverherald.com",
@@ -2661,10 +2661,10 @@
     "d": "2026-12-08T08:00:00.000Z"
    },
    {
-    "t": "¡Prepárense para disfrutar de Spirit Circle, la magnífica obra de Satoshi Mizukami! - Crunchyroll",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnpSaV93OTZsaTFZMGdRM01WbzZSTGZVai1kQlNxX19hdUNrdHVhcjVrbDJYTEVuWE5EN0FjX3FyVU8xa0F1Z0dFNi11OFRBR09ESzMxRERtMkw1YjU2S3liNURPeWFSVmkxbXF0RVlrWkJ0QU85T3pGamtlRElBWDh4Z20yajBXSFdfNDkxcWtFVkxz?oc=5",
-    "f": "Crunchyroll",
-    "d": "2026-11-19T08:00:00.000Z"
+    "t": "Spirit Circle estrena su opening con Girls Archives.: cuándo sale «ZendaiMimon» y dónde ver el anime en México | #Anime #SpiritCircle #GirlsArchives - MultiAnime.com.mx",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkp0cTIwSnVWTXVaTDVPWVBCTjg5bUNTNTBNaldjbE5uMk1HcGRZREMwSnhKdkd5dnN3RFFPUW42Tk83X0Y0NnNsYktIUGN6d3p6UXl5b2VBczcySl9xdWZsUVhLVDdtNU9SbFgwTU9KZk1UVXdtcHdNM0x6WW9kaEJLNlJHbllmb3AwMHN4aVJFSFQ2a3pnRWw1cVhHdXlmbEh4eFFQREU?oc=5",
+    "f": "MultiAnime.com.mx",
+    "d": "2026-12-17T10:35:04.000Z"
    },
    {
     "t": "Spirit Circle tiene fecha de estreno y tráiler con su opening - Universo Nintendo",
