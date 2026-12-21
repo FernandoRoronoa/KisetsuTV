@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:18:59.328Z",
+ "generado": "2026-12-21T23:42:13.426Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -40,8 +40,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1800057600,
-    "conHora": false
+    "ts": 1800122400,
+    "conHora": true
    },
    "episodios": 1,
    "duracion": 120
@@ -60,8 +60,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1788912000,
-    "conHora": false
+    "ts": 1788960600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -100,8 +100,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1801094400,
-    "conHora": false
+    "ts": 1801155600,
+    "conHora": true
    },
    "episodios": 1,
    "duracion": 130
@@ -120,8 +120,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792589400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -145,8 +145,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792602000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -172,8 +172,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784678400,
-    "conHora": false
+    "ts": 1784734200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -241,8 +241,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790985600,
-    "conHora": false
+    "ts": 1791045000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -321,8 +321,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791331200,
-    "conHora": false
+    "ts": 1791393300,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -363,8 +363,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792602000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -390,8 +390,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783209600,
-    "conHora": false
+    "ts": 1783265460,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -423,8 +423,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790899200,
-    "conHora": false
+    "ts": 1790960400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -448,8 +448,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784419200,
-    "conHora": false
+    "ts": 1784473260,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -476,8 +476,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792595700,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -522,8 +522,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784160000,
-    "conHora": false
+    "ts": 1784217600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -576,8 +576,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1787270400,
-    "conHora": false
+    "ts": 1787328000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -617,8 +617,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784678400,
-    "conHora": false
+    "ts": 1784740800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -643,8 +643,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783123200,
-    "conHora": false
+    "ts": 1783170000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -678,8 +678,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791676800,
-    "conHora": false
+    "ts": 1791730860,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -704,8 +704,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1787961600,
-    "conHora": false
+    "ts": 1788013800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -749,8 +749,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791072000,
-    "conHora": false
+    "ts": 1791122400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -903,8 +903,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783123200,
-    "conHora": false
+    "ts": 1783170060,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -932,8 +932,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1785024000,
-    "conHora": false
+    "ts": 1785049200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -960,8 +960,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783036800,
-    "conHora": false
+    "ts": 1783092600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1010,8 +1010,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792589400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1043,8 +1043,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784332800,
-    "conHora": false
+    "ts": 1784390400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1068,8 +1068,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1793404800,
-    "conHora": false
+    "ts": 1793469600,
+    "conHora": true
    },
    "plataformas": [
     "oceanveil",
@@ -1092,8 +1092,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792281600,
-    "conHora": false
+    "ts": 1792314000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1177,8 +1177,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1788912000,
-    "conHora": false
+    "ts": 1788960600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1203,8 +1203,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792108800,
-    "conHora": false
+    "ts": 1792162800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1228,8 +1228,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792454400,
-    "conHora": false
+    "ts": 1792479660,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
@@ -1269,8 +1269,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792195200,
-    "conHora": false
+    "ts": 1792249200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1303,8 +1303,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783123200,
-    "conHora": false
+    "ts": 1783180800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1402,8 +1402,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791849600,
-    "conHora": false
+    "ts": 1791907200,
+    "conHora": true
    },
    "plataformas": [
     "crunchyroll",
@@ -1418,6 +1418,16 @@
    "estado": "Upcoming",
    "jpn": {
     "ts": 1799244000,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1799244060,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1799244060,
     "conHora": true
    }
   },
@@ -1537,8 +1547,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783468800,
-    "conHora": false
+    "ts": 1783512060,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1564,8 +1574,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790985600,
-    "conHora": false
+    "ts": 1791039600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1588,8 +1598,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783728000,
-    "conHora": false
+    "ts": 1783791000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1631,8 +1641,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1803168000,
-    "conHora": false
+    "ts": 1803186000,
+    "conHora": true
    },
    "episodios": 1,
    "duracion": 118
@@ -1755,8 +1765,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784419200,
-    "conHora": false
+    "ts": 1784469600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1879,8 +1889,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1793923200,
-    "conHora": false
+    "ts": 1793966460,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -1940,8 +1950,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792368000,
-    "conHora": false
+    "ts": 1792420200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2023,8 +2033,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792713600,
-    "conHora": false
+    "ts": 1792742400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2075,8 +2085,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792886400,
-    "conHora": false
+    "ts": 1792938660,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2099,8 +2109,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792713600,
-    "conHora": false
+    "ts": 1792771200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2134,8 +2144,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790812800,
-    "conHora": false
+    "ts": 1790857860,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2159,8 +2169,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1787702400,
-    "conHora": false
+    "ts": 1787763600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2192,8 +2202,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1794441600,
-    "conHora": false
+    "ts": 1794499200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2217,8 +2227,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784160000,
-    "conHora": false
+    "ts": 1784217600,
+    "conHora": true
    },
    "plataformas": [
     "netflix",
@@ -2287,8 +2297,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791244800,
-    "conHora": false
+    "ts": 1791300600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2313,8 +2323,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1789603200,
-    "conHora": false
+    "ts": 1789608600,
+    "conHora": true
    },
    "plataformas": [
     "oceanveil"
@@ -2368,8 +2378,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1798588800,
-    "conHora": false
+    "ts": 1798650000,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2484,8 +2494,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1791072000,
-    "conHora": false
+    "ts": 1791124200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2528,8 +2538,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1787097600,
-    "conHora": false
+    "ts": 1787158800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2562,8 +2572,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790985600,
-    "conHora": false
+    "ts": 1791046800,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
@@ -2585,8 +2595,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1783900800,
-    "conHora": false
+    "ts": 1783951200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2621,8 +2631,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1785888000,
-    "conHora": false
+    "ts": 1785949200,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2645,8 +2655,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1784419200,
-    "conHora": false
+    "ts": 1784449800,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2679,8 +2689,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790294400,
-    "conHora": false
+    "ts": 1790323260,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
@@ -2726,8 +2736,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1786147200,
-    "conHora": false
+    "ts": 1786172460,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
@@ -2761,8 +2771,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1785628800,
-    "conHora": false
+    "ts": 1785686400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2785,8 +2795,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792540800,
-    "conHora": false
+    "ts": 1792587660,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2811,8 +2821,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1797638400,
-    "conHora": false
+    "ts": 1797647400,
+    "conHora": true
    },
    "plataformas": [
     "oceanveil"
@@ -2834,8 +2844,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1792627200,
-    "conHora": false
+    "ts": 1792688400,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2860,8 +2870,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790985600,
-    "conHora": false
+    "ts": 1791039600,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2884,8 +2894,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790467200,
-    "conHora": false
+    "ts": 1790519460,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -2932,8 +2942,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1795651200,
-    "conHora": false
+    "ts": 1795680060,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
@@ -2945,7 +2955,7 @@
    "ruta": "sudachi-no-maoujou",
    "estado": "Upcoming",
    "jpn": {
-    "ts": 1799073000,
+    "ts": 1798727400,
     "conHora": true
    }
   },
@@ -2967,8 +2977,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1800576000,
-    "conHora": false
+    "ts": 1800604860,
+    "conHora": true
    },
    "plataformas": [
     "apple",
@@ -3000,8 +3010,8 @@
    },
    "dub": {
     "existe": true,
-    "ts": 1790812800,
-    "conHora": false
+    "ts": 1790868600,
+    "conHora": true
    },
    "plataformas": [
     "netflix"
