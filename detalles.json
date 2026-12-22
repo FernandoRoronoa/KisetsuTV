@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T11:41:35.773Z",
+ "generado": "2026-12-22T18:18:13.043Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1505,7 +1505,7 @@
   },
   "198727": {
    "ruta": "chitose-kun-wa-ramune-bin-no-naka-part-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791900000,
     "conHora": true
@@ -1710,7 +1710,7 @@
   },
   "200294": {
    "ruta": "choujun-choujou-senpai",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791295200,
     "conHora": true
@@ -1962,6 +1962,7 @@
     "apple",
     "crunchyroll"
    ],
+   "episodios": 10,
    "duracion": 23
   },
   "204060": {
@@ -2290,7 +2291,7 @@
   },
   "207329": {
    "ruta": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791298800,
     "conHora": true
