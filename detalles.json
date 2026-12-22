@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:18:13.043Z",
+ "generado": "2026-12-22T23:22:11.267Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -3183,6 +3183,10 @@
    "estado": "Upcoming",
    "episodios": 12,
    "duracion": 24
+  },
+  "221444": {
+   "ruta": "oshi-no-ichizu-sugiru-shuuchaku-wo-watashi-wa-mada-shiranai",
+   "estado": "Upcoming"
   }
  }
 }
