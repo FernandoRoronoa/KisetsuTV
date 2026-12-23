@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-22T23:22:11.267Z",
+ "generado": "2026-12-23T10:38:26.420Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
-  "197620": {
-   "y": 2027,
-   "m": 1,
-   "d": 8,
-   "ts": 1799366400,
-   "ruta": "sekiro-no-defeat",
-   "titulo": "Sekiro: No Defeat"
+  "202282": {
+   "y": 2026,
+   "m": 12,
+   "d": 23,
+   "ts": 1798012800,
+   "ruta": "disney-twisted-wonderland-episode-of-savanaclaw",
+   "titulo": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw"
   },
   "209661": {
    "y": 2027,

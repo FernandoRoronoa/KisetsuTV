@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T23:22:11.267Z",
+ "generado": "2026-12-23T10:38:26.420Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -663,6 +663,14 @@
   "185657": {
    "ruta": "skip-to-loafer-2nd-season",
    "estado": "Upcoming"
+  },
+  "185697": {
+   "ruta": "arcanadea",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1799512200,
+    "conHora": true
+   }
   },
   "185756": {
    "ruta": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
@@ -1856,13 +1864,27 @@
    "duracion": 24
   },
   "202282": {
-   "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
-   "estado": "Upcoming",
+   "ruta": "disney-twisted-wonderland-episode-of-savanaclaw",
+   "estado": "Ongoing",
    "jpn": {
-    "ts": 1799847000,
+    "ts": 1798012800,
     "conHora": true
    },
-   "episodios": 12
+   "sub": {
+    "existe": true,
+    "ts": 1798012860,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1798012860,
+    "conHora": true
+   },
+   "plataformas": [
+    "disney"
+   ],
+   "episodios": 8,
+   "duracion": 25
   },
   "202503": {
    "ruta": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -2707,14 +2729,6 @@
   "210945": {
    "ruta": "majo-to-youhei",
    "estado": "Upcoming"
-  },
-  "211070": {
-   "ruta": "pen-to-wappa-to-jijitsukon",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1799510400,
-    "conHora": true
-   }
   },
   "211258": {
    "ruta": "around-40-kenja-no-isekai-seikatsu-nikki",
