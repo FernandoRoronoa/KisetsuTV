@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T17:35:58.562Z",
+ "generado": "2026-12-23T22:08:50.203Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -773,7 +773,8 @@
    "jpn": {
     "ts": 1798986600,
     "conHora": true
-   }
+   },
+   "episodios": 13
   },
   "186742": {
    "ruta": "toaru-anbu-no-item",
@@ -1443,7 +1444,7 @@
    "ruta": "sekiro-no-defeat",
    "estado": "Upcoming",
    "jpn": {
-    "ts": 1799366400,
+    "ts": 1799242200,
     "conHora": true
    },
    "episodios": 8
@@ -1881,6 +1882,7 @@
     "conHora": true
    },
    "plataformas": [
+    "hulu",
     "disney"
    ],
    "episodios": 8,
@@ -2736,7 +2738,8 @@
    "jpn": {
     "ts": 1799065800,
     "conHora": true
-   }
+   },
+   "episodios": 13
   },
   "211304": {
    "ruta": "megane-tokidoki-yankee-kun",
