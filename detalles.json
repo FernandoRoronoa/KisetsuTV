@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T22:08:50.203Z",
+ "generado": "2026-12-24T16:39:23.938Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -495,7 +495,12 @@
    },
    "sub": {
     "existe": true,
-    "ts": 1798185600,
+    "ts": 1798124400,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1798124400,
     "conHora": true
    },
    "plataformas": [
@@ -510,7 +515,7 @@
   },
   "180136": {
    "ruta": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1783005960,
     "conHora": true
@@ -1262,6 +1267,7 @@
     "crunchyroll",
     "youtube"
    ],
+   "episodios": 12,
    "duracion": 23
   },
   "195604": {
@@ -2855,7 +2861,7 @@
   },
   "212503": {
    "ruta": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791476880,
     "conHora": true
@@ -2943,6 +2949,10 @@
    "ruta": "saikyou-mahoushi-no-inton-keikaku",
    "estado": "Upcoming"
   },
+  "213131": {
+   "ruta": "koiseyo-mayakashi-tenshi-domo",
+   "estado": "Upcoming"
+  },
   "213360": {
    "ruta": "akane-banashi-2nd-season",
    "estado": "Upcoming",
@@ -3021,7 +3031,7 @@
   },
   "213805": {
    "ruta": "koori-no-jouheki-2nd-season",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1790866560,
     "conHora": true
