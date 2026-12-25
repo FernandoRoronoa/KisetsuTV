@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T16:39:23.938Z",
+ "generado": "2026-12-25T15:44:10.301Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -783,7 +783,7 @@
   },
   "186742": {
    "ruta": "toaru-anbu-no-item",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791036000,
     "conHora": true
@@ -2133,7 +2133,7 @@
   },
   "205909": {
    "ruta": "hotaru-no-yomeiri",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791556200,
     "conHora": true
