@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T20:54:36.563Z",
+ "generado": "2026-12-26T00:44:06.773Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -337,6 +337,11 @@
    "estado": "Upcoming",
    "jpn": {
     "ts": 1798819200,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1798821000,
     "conHora": true
    }
   },
@@ -993,6 +998,10 @@
     "ts": 1799586000,
     "conHora": true
    }
+  },
+  "188889": {
+   "ruta": "ma-no-mono-tachi-wa-kuwadateru",
+   "estado": "Upcoming"
   },
   "188892": {
    "ruta": "kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai-2nd-season",
