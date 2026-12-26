@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T00:44:06.773Z",
+ "generado": "2026-12-26T13:45:40.655Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1261,7 +1261,7 @@
   },
   "195571": {
    "ruta": "shuiro-no-kamen",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791621000,
     "conHora": true
