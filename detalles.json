@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T13:45:40.655Z",
+ "generado": "2026-12-26T18:27:20.772Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1079,7 +1079,7 @@
   },
   "191656": {
    "ruta": "seitokai-ni-mo-ana-wa-aru",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791041400,
     "conHora": true
@@ -1281,7 +1281,7 @@
   },
   "195604": {
    "ruta": "black-clover-2nd-season",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791036000,
     "conHora": true
@@ -1586,7 +1586,7 @@
   },
   "199007": {
    "ruta": "zombie-sagashitemasu",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791037800,
     "conHora": true
@@ -3097,6 +3097,10 @@
    "ruta": "kusunoki-san-wa-koukou-debut-ni-shippaishiteiru",
    "estado": "Upcoming"
   },
+  "214380": {
+   "ruta": "kidou-senshi-gundam-rg-xarx-zero",
+   "estado": "Upcoming"
+  },
   "214461": {
    "ruta": "shin-no-seijo-de-aru-watashi-wa-tsuihou-saremashita-dakara-kono-kuni-wa-mou-owari-desu",
    "estado": "Upcoming",
@@ -3203,10 +3207,6 @@
   },
   "220722": {
    "ruta": "kuru-hi-mo-neko-me-waku",
-   "estado": "Upcoming"
-  },
-  "220877": {
-   "ruta": "sumida-penguin-renai-hakusho",
    "estado": "Upcoming"
   },
   "221292": {
