@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T22:14:50.774Z",
+ "generado": "2026-12-27T14:49:24.127Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -755,7 +755,7 @@
   },
   "186541": {
    "ruta": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791117000,
     "conHora": true
@@ -1307,11 +1307,6 @@
   "195787": {
    "ruta": "unmei-no-makimodoshi",
    "estado": "Upcoming"
-  },
-  "195881": {
-   "ruta": "fanren-xiu-xian-zhuan-movie",
-   "estado": "Upcoming",
-   "episodios": 1
   },
   "196017": {
    "ruta": "grow-up-show-himawari-no-circus-dan",
@@ -2118,7 +2113,7 @@
   },
   "205896": {
    "ruta": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791729000,
     "conHora": true
@@ -3007,7 +3002,7 @@
   },
   "213657": {
    "ruta": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791705600,
     "conHora": true
@@ -3185,11 +3180,20 @@
   },
   "219548": {
    "ruta": "spirit-circle",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
-    "ts": 1798381800,
+    "ts": 1798362000,
     "conHora": true
    },
+   "sub": {
+    "existe": true,
+    "ts": 1798362060,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
    "episodios": 18
   },
   "220167": {
@@ -3222,6 +3226,10 @@
   },
   "221444": {
    "ruta": "oshi-no-ichizu-sugiru-shuuchaku-wo-watashi-wa-mada-shiranai",
+   "estado": "Upcoming"
+  },
+  "221650": {
+   "ruta": "shuiro-no-kamen-part-2",
    "estado": "Upcoming"
   }
  }
