@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T14:49:24.127Z",
+ "generado": "2026-12-27T22:53:46.692Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -3103,6 +3103,10 @@
     "ts": 1799589600,
     "conHora": true
    }
+  },
+  "214483": {
+   "ruta": "odoru-sennen-kazoku",
+   "estado": "Upcoming"
   },
   "214484": {
    "ruta": "senren-banka",
