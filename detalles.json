@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:53:46.692Z",
+ "generado": "2026-12-28T02:28:22.437Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -864,7 +864,7 @@
   },
   "187316": {
    "ruta": "gensou-suikoden",
-   "estado": "Ongoing",
+   "estado": "Delayed",
    "jpn": {
     "ts": 1791037800,
     "conHora": true
@@ -2230,7 +2230,7 @@
   },
   "206814": {
    "ruta": "dragon-ball-super-beerus",
-   "estado": "Ongoing",
+   "estado": "Delayed",
    "jpn": {
     "ts": 1791728160,
     "conHora": true
@@ -2891,7 +2891,7 @@
   },
   "212799": {
    "ruta": "marronnier-oukoku-no-shichinin-no-kishi",
-   "estado": "Ongoing",
+   "estado": "Delayed",
    "jpn": {
     "ts": 1791019500,
     "conHora": true
