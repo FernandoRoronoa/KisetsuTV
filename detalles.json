@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T02:28:22.437Z",
+ "generado": "2026-12-28T10:16:10.468Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -673,14 +673,6 @@
   "185657": {
    "ruta": "skip-to-loafer-2nd-season",
    "estado": "Upcoming"
-  },
-  "185697": {
-   "ruta": "arcanadea",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1799512200,
-    "conHora": true
-   }
   },
   "185756": {
    "ruta": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
@@ -3199,6 +3191,14 @@
     "crunchyroll"
    ],
    "episodios": 18
+  },
+  "219621": {
+   "ruta": "hagure-idol-jigoku-hen",
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1798992300,
+    "conHora": true
+   }
   },
   "220167": {
    "ruta": "hidan-no-aria-corto",
