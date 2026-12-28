@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T10:16:10.468Z",
+ "generado": "2026-12-28T20:51:31.403Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1969,7 +1969,7 @@
   },
   "204011": {
    "ruta": "psyren",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791208800,
     "conHora": true
