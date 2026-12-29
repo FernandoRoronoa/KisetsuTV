@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T20:51:31.403Z",
+ "generado": "2026-12-29T11:22:46.824Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -198,25 +198,6 @@
    },
    "episodios": 1,
    "duracion": 71
-  },
-  "160803": {
-   "ruta": "mahou-shoujo-ikusei-keikaku-restart",
-   "estado": "Finished",
-   "jpn": {
-    "ts": 1791219600,
-    "conHora": true
-   },
-   "sub": {
-    "existe": true,
-    "ts": 1791221400,
-    "conHora": true
-   },
-   "plataformas": [
-    "oceanveil",
-    "youtube"
-   ],
-   "episodios": 12,
-   "duracion": 24
   },
   "169579": {
    "ruta": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2",
@@ -1928,6 +1909,30 @@
     "amazon"
    ],
    "duracion": 23
+  },
+  "203473": {
+   "ruta": "kyoufu-collector",
+   "estado": "Finished",
+   "jpn": {
+    "ts": 1791643500,
+    "conHora": true
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1791652500,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1792862100,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "episodios": 12,
+   "duracion": 25
   },
   "203490": {
    "ruta": "uchi-no-otouto-domo-ga-sumimasen",
