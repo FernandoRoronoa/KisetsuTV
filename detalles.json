@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T14:01:00.008Z",
+ "generado": "2026-12-30T20:39:37.949Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1873,11 +1873,21 @@
   },
   "202503": {
    "ruta": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
     "ts": 1798642800,
     "conHora": true
-   }
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1798646400,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "duracion": 24
   },
   "202564": {
    "ruta": "kakunaru-ue-wa",
