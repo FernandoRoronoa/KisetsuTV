@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T11:22:46.824Z",
+ "generado": "2026-12-30T14:01:00.008Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -108,7 +108,7 @@
   },
   "152677": {
    "ruta": "tantei-wa-mou-shindeiru-season-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791376200,
     "conHora": true
@@ -994,7 +994,7 @@
   },
   "189123": {
    "ruta": "tantei-wa-mou-shindeiru-season-2",
-   "estado": "Ongoing",
+   "estado": "Finished",
    "jpn": {
     "ts": 1791376200,
     "conHora": true
