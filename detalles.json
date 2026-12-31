@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T20:39:37.949Z",
+ "generado": "2026-12-31T16:18:09.381Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -2997,11 +2997,27 @@
   },
   "213497": {
    "ruta": "sudachi-no-maoujou",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
     "ts": 1798727400,
     "conHora": true
-   }
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1798727460,
+    "conHora": true
+   },
+   "dub": {
+    "existe": true,
+    "ts": 1798727460,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll",
+    "youtube",
+    "bilibili"
+   ]
   },
   "213655": {
    "ruta": "lona",
