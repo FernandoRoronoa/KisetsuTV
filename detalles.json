@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T13:46:36.917Z",
+ "generado": "2027-01-01T18:12:29.144Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -176,7 +176,7 @@
   },
   "174427": {
    "ruta": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
     "ts": 1798819200,
     "conHora": true
@@ -1996,6 +1996,10 @@
   },
   "217330": {
    "ruta": "tensei-shitara-slime-datta-ken-clayman-revenge",
+   "estado": "Upcoming"
+  },
+  "217434": {
+   "ruta": "mushoku-tensei-iii-isekai-ittara-honki-dasu-part-2",
    "estado": "Upcoming"
   },
   "217457": {
