@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T10:11:24.225Z",
+ "generado": "2027-01-01T13:46:36.917Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -1391,7 +1391,7 @@
   },
   "207782": {
    "ruta": "odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
     "ts": 1798810200,
     "conHora": true
