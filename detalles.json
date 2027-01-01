@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T02:37:34.919Z",
+ "generado": "2027-01-01T10:11:24.225Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -515,14 +515,6 @@
   "187918": {
    "ruta": "houkago-kitaku-biyori",
    "estado": "Upcoming"
-  },
-  "188546": {
-   "ruta": "ore-to-yuu-nii",
-   "estado": "Upcoming",
-   "jpn": {
-    "ts": 1799586000,
-    "conHora": true
-   }
   },
   "188889": {
    "ruta": "ma-no-mono-tachi-wa-kuwadateru",
