@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:12:29.144Z",
+ "generado": "2027-01-01T23:35:49.606Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -185,7 +185,13 @@
     "existe": true,
     "ts": 1798821000,
     "conHora": true
-   }
+   },
+   "plataformas": [
+    "youtube",
+    "oceanveil",
+    "bilibili"
+   ],
+   "duracion": 24
   },
   "174871": {
    "ruta": "haikyuu-movie-vs-chiisana-kyojin",
@@ -1395,7 +1401,17 @@
    "jpn": {
     "ts": 1798810200,
     "conHora": true
-   }
+   },
+   "sub": {
+    "existe": true,
+    "ts": 1798813800,
+    "conHora": true
+   },
+   "plataformas": [
+    "apple",
+    "crunchyroll"
+   ],
+   "duracion": 24
   },
   "208025": {
    "ruta": "dark-summoner-to-dekiteiru",
