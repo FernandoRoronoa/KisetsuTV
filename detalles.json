@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T03:40:27.338Z",
+ "generado": "2027-01-02T17:11:03.197Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -2000,7 +2000,7 @@
   },
   "217011": {
    "ruta": "neko-to-ryuu-2nd-season",
-   "estado": "Upcoming",
+   "estado": "Ongoing",
    "jpn": {
     "ts": 1798893000,
     "conHora": true
