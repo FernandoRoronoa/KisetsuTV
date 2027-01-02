@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T23:35:49.606Z",
+ "generado": "2027-01-02T03:40:27.338Z",
  "fuente": "AnimeSchedule",
  "nota": "Pistas de emisión por anime de AniList. ts = instante UTC; conHora dice si la hora es fiable.",
  "anime": {
@@ -358,7 +358,11 @@
   },
   "184072": {
    "ruta": "yuru-camp-4",
-   "estado": "Upcoming"
+   "estado": "Upcoming",
+   "jpn": {
+    "ts": 1806537600,
+    "conHora": true
+   }
   },
   "184141": {
    "ruta": "boukyaku-battery-tv-2nd-season",

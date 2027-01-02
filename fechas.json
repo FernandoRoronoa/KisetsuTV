@@ -1,8 +1,16 @@
 {
- "generado": "2027-01-01T23:35:49.606Z",
+ "generado": "2027-01-02T03:40:27.338Z",
  "fuente": "AnimeSchedule",
  "nota": "Fechas que AniList todavía no confirma. ts = instante UTC; y/m/d = fecha japonesa.",
  "fechas": {
+  "184072": {
+   "y": 2027,
+   "m": 4,
+   "d": 1,
+   "ts": 1806537600,
+   "ruta": "yuru-camp-4",
+   "titulo": "Yuru Camp△ SEASON 4"
+  },
   "209661": {
    "y": 2027,
    "m": 1,
